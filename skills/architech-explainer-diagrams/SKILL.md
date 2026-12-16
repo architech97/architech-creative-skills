@@ -28,4 +28,7 @@ Diagrams that build on screen while the voice explains them, drawn from numbers 
 
 ## Scope
 
+The Video Editor also ships `scripts/manim_explainer.py` with three generic beats (plan to 3D, version timeline, diagram build) and their compositing commands. Use those for a quick insert; use this skill when the diagram carries project numbers, which its scenes compute from the source.
+
+
 Exact 2D and simple 3D geometry. Photoreal or lit 3D belongs to the 2D/3D Render skill; kinetic type, pen strokes and Lottie overlays to the Motion Graphics skill; cutting and captions to the Video Editor skill.

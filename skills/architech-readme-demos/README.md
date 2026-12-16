@@ -16,6 +16,8 @@ the README's "See it in motion" section, write its alt text, run the media check
 and put it on a branch with a draft pull request. Don't merge.
 ```
 
+The Video Editor's `scripts/make_demo_gif.mjs` makes the same kind of GIF with an optional dither and an automatic retry when the file is over its limit. Either encoder is fine; check the result with `scripts/check_readme_media.py`.
+
 ## Credits
 
 Original writing and code, using [gifenc](https://github.com/mattdesl/gifenc) (MIT) and [FFmpeg](https://ffmpeg.org/) (LGPL or GPL, depending on the build). The process-breakdown format credits [NullMotion](https://github.com/blixvip/NullMotion) (MIT) for the idea.

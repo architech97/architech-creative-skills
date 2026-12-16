@@ -13,6 +13,10 @@ Public repositories that are useful for motion-graphic inserts, transitions and 
 | [Remotion](https://www.remotion.dev/) | React-based programmatic video rendering for captions, kinetic type, UI mockups | Remotion licence (free for individuals and small teams; check for company use) |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Fast local Whisper speech recognition with word timestamps | MIT |
 | [FFmpeg](https://ffmpeg.org/) | Cutting, compositing, filters, loudness, encoding | LGPL/GPL depending on build |
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | Plays Lottie JSON animations; used through `@remotion/lottie` for doodle layers | MIT |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Programmatic explainer animations: diagrams, timelines, step-by-step builds | MIT |
+| [mattdesl/gifenc](https://github.com/mattdesl/gifenc) | Small GIF encoder for README demo GIFs | MIT |
+| [jonobr1/two.js](https://github.com/jonobr1/two.js), [konvajs/konva](https://github.com/konvajs/konva) | Optional alternatives for drawing strokes; Remotion SVG is the default | MIT |
 
 ## Credits
 - The realism blocks in [generation-prompts.md](generation-prompts.md) follow the widely shared advice to describe how a shot was captured and to name the failures to avoid (skin texture, motivated light, natural motion, identity consistency, natural colour). It is paraphrased and generalised here.

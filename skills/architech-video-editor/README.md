@@ -8,7 +8,9 @@ Short vertical reels, Shorts, explainers and walkthroughs, from script and voice
 - Python 3.9+ with Pillow and numpy.
 - faster-whisper for word timestamps (`pip install faster-whisper`); it downloads a speech model on first run, and `small.en` is a good default on a CPU.
 - Fonts you may use, for example Caveat for doodle notes and Montserrat, Jost or Inter for captions (all SIL Open Font License).
-- Optional: Remotion for kinetic type and motion-graphic cards; your own video, avatar, voice and image tools for new footage, which may cost credits.
+- Optional: Remotion for kinetic type and motion-graphic cards, Lottie doodles (`@remotion/lottie`) and self-drawing strokes.
+- Optional: Manim Community in its own virtual environment for explainer beats.
+- Optional: Node 18+ with gifenc and pngjs for README demo GIFs, or the ffmpeg `palettegen` fallback; your own video, avatar, voice and image tools for new footage, which may cost credits.
 
 ## Example prompt
 

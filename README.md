@@ -81,7 +81,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </details>
 
 <details>
-<summary><b>Inside Video Editor</b>: 11 references, 7 scripts</summary>
+<summary><b>Inside Video Editor</b>: 12 references, 12 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -95,6 +95,9 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [words_qa.py](skills/architech-video-editor/scripts/words_qa.py), [captions_ass.py](skills/architech-video-editor/scripts/captions_ass.py) | Speech check against the script, then styled captions |
 | [doodle_overlay.py](skills/architech-video-editor/scripts/doodle_overlay.py), [contact_sheet.sh](skills/architech-video-editor/scripts/contact_sheet.sh) | Transparent pen overlays and a frame grid for review |
 | [loudness_check.sh](skills/architech-video-editor/scripts/loudness_check.sh), [loudnorm_2pass.sh](skills/architech-video-editor/scripts/loudnorm_2pass.sh), [export_delivery.sh](skills/architech-video-editor/scripts/export_delivery.sh) | Measure, normalise to -14 LUFS and export |
+| [animation-extensions.md](skills/architech-video-editor/references/animation-extensions.md) | Optional Lottie doodles, self-drawing strokes, Manim beats and README GIFs |
+| [lottie_doodles.py](skills/architech-video-editor/scripts/lottie_doodles.py), [LottieDoodle.tsx](skills/architech-video-editor/scripts/remotion/LottieDoodle.tsx), [DrawOnStroke.tsx](skills/architech-video-editor/scripts/remotion/DrawOnStroke.tsx) | White-pen doodles as Lottie JSON, and doodle strokes timed to words |
+| [manim_explainer.py](skills/architech-video-editor/scripts/manim_explainer.py), [make_demo_gif.mjs](skills/architech-video-editor/scripts/make_demo_gif.mjs) | Transparent Manim beats for the cut, and a README demo GIF |
 
 </details>
 

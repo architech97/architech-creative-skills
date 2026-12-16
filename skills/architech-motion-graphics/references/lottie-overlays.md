@@ -1,5 +1,7 @@
 # Lottie overlays
 
+**Scope.** This page and `scripts/LottieCue.tsx` cover any Lottie overlay in a motion-graphic insert, placed by cue frame at a top-left position for a set number of frames. For white-pen Lottie doodles inside a reel, use the Video Editor's `scripts/lottie_doodles.py`, which writes original doodle JSON, and `scripts/remotion/LottieDoodle.tsx`, which places a doodle by its centre from a start time in seconds and sizes its sequence to the animation. The sourcing and house rules below apply to both.
+
 Lottie files are vector animations stored as JSON: icons, loaders, sparkles, small diagrams. `@remotion/lottie` plays them frame by frame inside a render, so they stay in sync with the edit and render the same every time.
 
 ## Use

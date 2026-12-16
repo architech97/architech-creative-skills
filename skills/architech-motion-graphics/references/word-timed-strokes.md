@@ -1,5 +1,7 @@
 # Word-timed pen strokes
 
+**Scope.** This page and `scripts/StrokeWord.tsx` are for general motion-graphic inserts: a stroke placed at a frame from the cue table, drawn with `evolvePath`. For white-pen doodles inside a reel (dotted lines revealed by a mask, arrowheads, the doodle drop shadow, start times in seconds read straight from the word list), use the Video Editor's `scripts/remotion/DrawOnStroke.tsx` and its [animation extensions](../../architech-video-editor/references/animation-extensions.md). Pick one per project; both are frame-driven and follow the same timing rule.
+
 A white line that draws itself the moment a word is spoken: an underline, a circle around a window, an arrow to the entrance. The trick is old and simple. Give the path a dash as long as the whole path, then slide the dash offset from the full length to zero.
 
 ## Steps
