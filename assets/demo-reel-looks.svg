@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Three house looks for reels</title>
+  <desc id="d">Three vertical phone frames play the same line, Light moves through stone, captioned word by word in the three house looks. Doodle is dark green with a white pen circle and mint highlight. Monograph is warm paper with a caption band and a brass highlight. Grid is night with a drafting grid and a brass highlight. A progress line runs along the top of each, and a meter reads minus 14 LUFS.</desc>
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f3eee6" stroke-opacity=".07"/></pattern>
+    <pattern id="g2" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#f3eee6" stroke-opacity=".04"/></pattern>
+    <style>
+      .bar{transform:scaleX(0);animation:bar 6s linear infinite}
+      .pen{fill:none;stroke:#f5f7f4;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:pen 6s ease-in-out infinite}
+      .w1{animation:w1 6s steps(1) infinite}.w2{animation:w2 6s steps(1) infinite}.w3{animation:w3 6s steps(1) infinite}.w4{animation:w4 6s steps(1) infinite}
+      .mint .w1,.mint .w2,.mint .w3,.mint .w4{--hi:#5fe3b0;--lo:#f5f7f4}
+      .brass .w1,.brass .w2,.brass .w3,.brass .w4{--hi:#b98d5c;--lo:#f3eee6}
+      .ink .w1,.ink .w2,.ink .w3,.ink .w4{--hi:#795333;--lo:#2a2420}
+      .w1,.w2,.w3,.w4{fill:var(--lo)}
+      @keyframes bar{to{transform:scaleX(1)}}
+      @keyframes pen{0%,25%{stroke-dashoffset:1}45%,100%{stroke-dashoffset:0}}
+      @keyframes w1{0%{fill:var(--hi)}22%,100%{fill:var(--lo)}}
+      @keyframes w2{0%{fill:var(--lo)}22%{fill:var(--hi)}44%,100%{fill:var(--lo)}}
+      @keyframes w3{0%{fill:var(--lo)}44%{fill:var(--hi)}66%,100%{fill:var(--lo)}}
+      @keyframes w4{0%{fill:var(--lo)}66%{fill:var(--hi)}}
+      .meter{transform-box:fill-box;transform-origin:left;animation:meter 1.6s ease-in-out infinite alternate}
+      @keyframes meter{from{transform:scaleX(.78)}to{transform:scaleX(.9)}}
+      @media (prefers-reduced-motion: reduce){.bar{animation:none;transform:scaleX(.6)}.pen{animation:none;stroke-dashoffset:0}.w1,.w2,.w3,.w4{animation:none}.meter{animation:none}}
+      .serif{font-family:'Cormorant Garamond','Iowan Old Style','Palatino Linotype',Georgia,'Times New Roman',serif}.sans{font-family:Jost,'Avenir Next',Futura,'Segoe UI',Helvetica,Arial,sans-serif}
+    </style>
+  </defs>
+  <rect width="1280" height="420" fill="#171311"/>
+  <rect width="1280" height="420" fill="url(#g2)"/>
+
+  <!-- Doodle -->
+  <g transform="translate(220 34)">
+    <rect width="160" height="300" rx="18" fill="#0e1412" stroke="#78877f" stroke-opacity=".5"/>
+    <rect width="160" height="300" rx="18" fill="url(#g)"/>
+    <rect x="14" y="16" width="132" height="2" fill="#f5f7f4" fill-opacity=".15"/>
+    <rect class="bar" x="14" y="16" width="132" height="2" fill="#5fe3b0" style="transform-origin:14px 0"/>
+    <path d="M40 176l40-54 40 54zM54 176v30h52v-30" fill="none" stroke="#78877f" stroke-width="1.6"/>
+    <path pathLength="1" class="pen" d="M80 98c34 0 52 26 46 60-6 32-46 46-76 30-28-16-26-62 4-82 10-6 18-8 26-8"/>
+    <text xml:space="preserve" class="sans mint" x="80" y="252" text-anchor="middle" font-size="16" font-weight="600"><tspan class="w1">Light</tspan> <tspan class="w2">moves</tspan></text>
+    <text xml:space="preserve" class="sans mint" x="80" y="274" text-anchor="middle" font-size="16" font-weight="600"><tspan class="w3">through</tspan> <tspan class="w4">stone</tspan></text>
+  </g>
+  <text class="serif" x="300" y="372" text-anchor="middle" fill="#f3eee6" font-size="24">Doodle</text>
+  <text class="sans" x="300" y="394" text-anchor="middle" fill="#cfc5b8" font-size="12">White pen, mint words</text>
+
+  <!-- Monograph -->
+  <g transform="translate(560 34)">
+    <rect width="160" height="300" rx="18" fill="#f3eee6" stroke="#d9cdbd"/>
+    <rect x="14" y="16" width="132" height="2" fill="#2a2420" fill-opacity=".12"/>
+    <rect class="bar" x="14" y="16" width="132" height="2" fill="#b98d5c" style="transform-origin:14px 0"/>
+    <rect x="14" y="36" width="132" height="170" fill="#d9cdbd"/>
+    <path d="M14 206l44-60 30 34 24-20 34 46z" fill="#2a2420" fill-opacity=".18"/>
+    <rect x="22" y="44" width="56" height="2" fill="#795333"/>
+    <rect x="10" y="232" width="140" height="52" fill="#ebe4d8"/>
+    <text xml:space="preserve" class="serif ink" x="80" y="254" text-anchor="middle" font-size="19" font-weight="600"><tspan class="w1">Light</tspan> <tspan class="w2">moves</tspan></text>
+    <text xml:space="preserve" class="serif ink" x="80" y="276" text-anchor="middle" font-size="19" font-weight="600"><tspan class="w3">through</tspan> <tspan class="w4">stone</tspan></text>
+  </g>
+  <text class="serif" x="640" y="372" text-anchor="middle" fill="#f3eee6" font-size="24">Monograph</text>
+  <text class="sans" x="640" y="394" text-anchor="middle" fill="#cfc5b8" font-size="12">Paper band, brass words</text>
+
+  <!-- Grid -->
+  <g transform="translate(900 34)">
+    <rect width="160" height="300" rx="18" fill="#171311" stroke="#5b514a"/>
+    <rect width="160" height="300" rx="18" fill="url(#g)"/>
+    <rect x="14" y="16" width="132" height="2" fill="#f3eee6" fill-opacity=".15"/>
+    <rect class="bar" x="14" y="16" width="132" height="2" fill="#b98d5c" style="transform-origin:14px 0"/>
+    <g fill="none" stroke="#b98d5c" stroke-width="1.4"><path d="M40 190v-70l40-24 40 24v70z"/><path d="M60 190v-34h40v34M30 190h100"/></g>
+    <g fill="#b98d5c"><circle cx="40" cy="120" r="2.5"/><circle cx="120" cy="120" r="2.5"/><circle cx="80" cy="96" r="2.5"/></g>
+    <text xml:space="preserve" class="sans brass" x="80" y="252" text-anchor="middle" font-size="14" font-weight="500" letter-spacing=".8"><tspan class="w1">LIGHT</tspan> <tspan class="w2">MOVES</tspan></text>
+    <text xml:space="preserve" class="sans brass" x="80" y="274" text-anchor="middle" font-size="14" font-weight="500" letter-spacing=".8"><tspan class="w3">THROUGH</tspan> <tspan class="w4">STONE</tspan></text>
+  </g>
+  <text class="serif" x="980" y="372" text-anchor="middle" fill="#f3eee6" font-size="24">Grid</text>
+  <text class="sans" x="980" y="394" text-anchor="middle" fill="#cfc5b8" font-size="12">Drafting grid, brass words</text>
+
+  <!-- loudness -->
+  <g transform="translate(1110 150)">
+    <text class="sans" x="0" y="0" fill="#cfc5b8" font-size="11" letter-spacing="1.5">LOUDNESS</text>
+    <rect x="0" y="12" width="120" height="6" fill="#f3eee6" fill-opacity=".1"/>
+    <rect class="meter" x="0" y="12" width="120" height="6" fill="#b98d5c"/>
+    <text class="serif" x="0" y="52" fill="#f3eee6" font-size="28">-14 LUFS</text>
+  </g>
+  <g transform="translate(70 150)">
+    <text class="sans" x="0" y="0" fill="#cfc5b8" font-size="11" letter-spacing="1.5">ONE SCRIPT</text>
+    <text class="serif" x="0" y="34" fill="#f3eee6" font-size="28">3 looks</text>
+  </g>
+</svg>
