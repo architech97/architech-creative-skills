@@ -46,7 +46,7 @@ Render verifies a still against the source scene. Video Editor takes only that s
 
 ## Install
 
-Download a skill zip from the [latest release](https://github.com/architech97/architech-creative-skills/releases/latest), or build them yourself. Each zip already holds the shared rules and the licence.
+Build a self-contained zip for each skill. Each zip holds the skill, the shared rules and the licence.
 
 ```bash
 git clone https://github.com/architech97/architech-creative-skills
