@@ -5,7 +5,7 @@ description: ArchiTECH Video Editor. Plan, edit, caption and check short vertica
 
 # ArchiTECH Video Editor
 
-A narrated story, cut to the words, that a stranger understands in one watch and that tells the truth. Lead with what the viewer came to see; keep a cut, graphic or sound only if it improves clarity, emotion, pacing, continuity or proof. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+A narrated story, cut to the words, that a stranger understands in one watch and that tells the truth. Lead with what the viewer came to see; keep a cut, graphic or sound only if it improves clarity, emotion, pacing, continuity or proof. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 

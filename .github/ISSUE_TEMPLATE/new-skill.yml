@@ -1,0 +1,35 @@
+name: Skill idea
+description: Suggest a new design skill or a big change to an existing one
+labels: ["skill idea"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Design area
+      placeholder: e.g. packaging design, motion for UI, interior renders
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: What should the agent be able to do?
+      description: Describe the job and a prompt you would actually type.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: What could the skill run or check?
+      description: A script, a checker or a worked example that proves the output is right.
+  - type: textarea
+    id: references
+    attributes:
+      label: References and licences
+      description: Links to projects or guides that inspired the idea, with their licences.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This idea and its examples contain no private names, client work or credentials.
+          required: true

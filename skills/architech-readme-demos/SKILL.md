@@ -5,7 +5,7 @@ description: ArchiTECH README Demos. Make small, honest demo media for a reposit
 
 # ArchiTECH README Demos
 
-Show the thing working in a few seconds, at a size that loads on a phone, without pretending it does more than it does. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+Show the thing working in a few seconds, at a size that loads on a phone, without pretending it does more than it does. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 

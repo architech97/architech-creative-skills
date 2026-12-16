@@ -1,0 +1,25 @@
+# Evals
+
+Two kinds of checks keep the skills honest.
+
+## Smoke test (automatic)
+
+```bash
+python3 evals/run_smoke.py            # from the repository root
+CHROME_PATH=/path/to/chrome python3 evals/run_smoke.py   # also run the design QA check with an installed Chrome
+```
+
+Runs every helper script on the examples bundled in the skills and compares exit codes and key output. Checks whose tools are missing (python-pptx, Node, Playwright) are skipped and reported as skipped.
+
+## Behaviour evals (scored)
+
+[evals.json](evals.json) lists two prompts per skill, each with the behaviour a good answer shows. Give the prompt to an agent with the skill installed, then mark each expected check as pass or fail, by hand or with your own grader. A skill change should not lower its score.
+
+| Field | Meaning |
+| --- | --- |
+| `skill` | Folder name of the skill under test |
+| `id` | Short, stable name for the eval |
+| `prompt` | What to send to the agent |
+| `expect` | Checks a good response passes |
+
+Add two evals for every new skill (see [CONTRIBUTING.md](../CONTRIBUTING.md)).

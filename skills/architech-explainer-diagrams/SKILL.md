@@ -5,7 +5,7 @@ description: ArchiTECH Explainer Diagrams. Build short, geometry-exact animated 
 
 # ArchiTECH Explainer Diagrams
 
-Diagrams that build on screen while the voice explains them, drawn from numbers rather than by eye, so what the viewer sees is what the drawing says. Shared rules on consent, truth, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+Diagrams that build on screen while the voice explains them, drawn from numbers rather than by eye, so what the viewer sees is what the drawing says. Shared rules on consent, truth, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 

@@ -5,7 +5,7 @@ description: ArchiTECH Motion Graphics. Build code-made motion graphics that ren
 
 # ArchiTECH Motion Graphics
 
-Graphics that explain, timed to the voice and drawn by code, so the same frame number always gives the same picture. Shared rules on consent, truth, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+Graphics that explain, timed to the voice and drawn by code, so the same frame number always gives the same picture. Shared rules on consent, truth, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 

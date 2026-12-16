@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this pack. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - draft, not yet released
+
+### Added
+
+- Six design skills: Graphic Design, Data Visualisation, Presentations, App Design, Frontend Build and 3D Animation, each with tested helpers and worked examples.
+- Searchable design data: 16 styles, 16 palettes and 15 open-licence font pairings behind `design_search.py`.
+- A headless-browser design QA linter (`design_qa.mjs`) for contrast, touch targets, overflow, type scale and generic-look tells.
+- `evals/`: 26 behaviour evals (two per skill) and a smoke test that runs every helper on the bundled examples.
+- One-line install with `npx skills add`, plus plugin marketplace manifests (`.claude-plugin/` and `.codex-plugin/`).
+- A README skill index, gallery and animated overview built from the pack's own output; CONTRIBUTING guide, issue and pull request templates.
+- Motion and media skills from the earlier preview: Motion Graphics, Explainer Diagrams, Shot Direction and README Demos, plus the video editor's animation extensions.
+
+### Changed
+
+- Every skill now carries its own copy of the shared rules (`references/architech-house.md`, kept in sync by `scripts/sync_shared.py`), so each installs on its own.
+- Links between skills were replaced by skill names, which keeps standalone installs free of broken links.
+- `check_bundle.py` now checks 13 skills, both manifests and the shared-rule copies.

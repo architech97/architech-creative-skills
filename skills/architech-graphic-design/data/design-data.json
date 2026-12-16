@@ -1,0 +1,739 @@
+{
+ "about": "Original curated design data for the ArchiTECH skills. Palettes and descriptions are original; every font listed is free under the SIL Open Font License 1.1 via Google Fonts.",
+ "version": "1.0.0",
+ "styles": [
+  {
+   "id": "quiet-luxury",
+   "name": "Quiet luxury",
+   "summary": "Warm neutrals, generous space, a serif display face and one metallic accent; restraint signals quality.",
+   "use_for": [
+    "architecture",
+    "hospitality",
+    "jewellery",
+    "portfolio"
+   ],
+   "mood": [
+    "calm",
+    "premium",
+    "warm"
+   ],
+   "avoid": [
+    "Too many accents",
+    "Gold gradients",
+    "Busy textures"
+   ]
+  },
+  {
+   "id": "swiss-grid",
+   "name": "Swiss grid",
+   "summary": "Strict column grid, flush-left sans type, big numerals, asymmetric balance and flat colour.",
+   "use_for": [
+    "reports",
+    "posters",
+    "dashboards",
+    "signage"
+   ],
+   "mood": [
+    "rational",
+    "clear",
+    "confident"
+   ],
+   "avoid": [
+    "Centred everything",
+    "Decorative fonts",
+    "Drop shadows"
+   ]
+  },
+  {
+   "id": "editorial",
+   "name": "Editorial",
+   "summary": "Magazine rhythm: large serif headlines, pull quotes, full-bleed photography and tight captions.",
+   "use_for": [
+    "case studies",
+    "blogs",
+    "long reads",
+    "annual reports"
+   ],
+   "mood": [
+    "literate",
+    "considered"
+   ],
+   "avoid": [
+    "Stock photos",
+    "Walls of text without hierarchy"
+   ]
+  },
+  {
+   "id": "brutalist-web",
+   "name": "Raw brutalist",
+   "summary": "Exposed structure, system fonts, hard borders, high contrast and visible grids; honest and loud.",
+   "use_for": [
+    "portfolios",
+    "studios",
+    "events"
+   ],
+   "mood": [
+    "bold",
+    "raw",
+    "playful"
+   ],
+   "avoid": [
+    "Accidental mess passed off as style",
+    "Low contrast"
+   ]
+  },
+  {
+   "id": "soft-minimal",
+   "name": "Soft minimal",
+   "summary": "Off-white surfaces, rounded corners, soft shadows, one calm accent and plenty of air.",
+   "use_for": [
+    "apps",
+    "SaaS",
+    "wellness"
+   ],
+   "mood": [
+    "friendly",
+    "calm"
+   ],
+   "avoid": [
+    "Grey-on-grey text",
+    "Identical cards everywhere"
+   ]
+  },
+  {
+   "id": "dark-technical",
+   "name": "Dark technical",
+   "summary": "Near-black background, mono details, thin rules, one luminous accent and precise data.",
+   "use_for": [
+    "developer tools",
+    "AI products",
+    "engineering"
+   ],
+   "mood": [
+    "precise",
+    "modern"
+   ],
+   "avoid": [
+    "Neon overload",
+    "Purple gradients by default"
+   ]
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint",
+   "summary": "Drafting grid, line drawings, dimension strings, white or brass on deep blue or charcoal.",
+   "use_for": [
+    "architecture",
+    "engineering",
+    "explainers"
+   ],
+   "mood": [
+    "technical",
+    "crafted"
+   ],
+   "avoid": [
+    "Fake technical clutter",
+    "Unlabelled dimensions"
+   ]
+  },
+  {
+   "id": "material-honest",
+   "name": "Material honest",
+   "summary": "Real material photography (stone, timber, linen) carries the page; type stays small and quiet.",
+   "use_for": [
+    "architecture",
+    "interiors",
+    "furniture"
+   ],
+   "mood": [
+    "tactile",
+    "natural"
+   ],
+   "avoid": [
+    "Over-processed renders",
+    "Text over busy textures"
+   ]
+  },
+  {
+   "id": "bold-colour-block",
+   "name": "Colour block",
+   "summary": "Large flat fields of two or three saturated colours with oversized type.",
+   "use_for": [
+    "campaigns",
+    "events",
+    "social"
+   ],
+   "mood": [
+    "energetic",
+    "young"
+   ],
+   "avoid": [
+    "More than three colours",
+    "Low-contrast pairs"
+   ]
+  },
+  {
+   "id": "retro-print",
+   "name": "Retro print",
+   "summary": "Riso-like limited inks, grain, offset misregistration and chunky display type.",
+   "use_for": [
+    "posters",
+    "music",
+    "food",
+    "social"
+   ],
+   "mood": [
+    "nostalgic",
+    "warm",
+    "playful"
+   ],
+   "avoid": [
+    "Fake grain on everything",
+    "Unreadable small text"
+   ]
+  },
+  {
+   "id": "data-first",
+   "name": "Data first",
+   "summary": "Numbers lead: big figures, small multiples, direct labels and muted context colours.",
+   "use_for": [
+    "dashboards",
+    "reports",
+    "investor decks"
+   ],
+   "mood": [
+    "credible",
+    "clear"
+   ],
+   "avoid": [
+    "3D charts",
+    "Rainbow palettes",
+    "Legends far from data"
+   ]
+  },
+  {
+   "id": "hand-drawn",
+   "name": "Hand-drawn notes",
+   "summary": "Single-stroke doodles, arrows and handwritten notes over clean photography or video.",
+   "use_for": [
+    "reels",
+    "explainers",
+    "education"
+   ],
+   "mood": [
+    "personal",
+    "warm"
+   ],
+   "avoid": [
+    "Doodles covering faces or captions",
+    "Too many marks"
+   ]
+  },
+  {
+   "id": "glass-depth",
+   "name": "Layered depth",
+   "summary": "Translucent layers, blur and subtle parallax used sparingly to show hierarchy.",
+   "use_for": [
+    "apps",
+    "product pages"
+   ],
+   "mood": [
+    "modern",
+    "airy"
+   ],
+   "avoid": [
+    "Blur everywhere",
+    "Text on low-contrast glass"
+   ]
+  },
+  {
+   "id": "monochrome-photo",
+   "name": "Monochrome photo",
+   "summary": "Black-and-white photography, one accent colour, large captions; drama from light and shadow.",
+   "use_for": [
+    "architecture",
+    "portraits",
+    "exhibitions"
+   ],
+   "mood": [
+    "dramatic",
+    "timeless"
+   ],
+   "avoid": [
+    "Crushed blacks hiding detail"
+   ]
+  },
+  {
+   "id": "playful-geometric",
+   "name": "Playful geometric",
+   "summary": "Simple shapes, bright primaries, bouncy motion and rounded sans type.",
+   "use_for": [
+    "kids",
+    "education",
+    "consumer apps"
+   ],
+   "mood": [
+    "fun",
+    "approachable"
+   ],
+   "avoid": [
+    "Childish type for adult audiences"
+   ]
+  },
+  {
+   "id": "corporate-clean",
+   "name": "Clean corporate",
+   "summary": "Neutral sans, blue or green accent, clear hierarchy, consistent icons and lots of white space.",
+   "use_for": [
+    "B2B",
+    "finance",
+    "healthcare"
+   ],
+   "mood": [
+    "trustworthy",
+    "clear"
+   ],
+   "avoid": [
+    "Generic stock people",
+    "Jargon headlines"
+   ]
+  }
+ ],
+ "palettes": [
+  {
+   "id": "brass-paper",
+   "name": "Brass on paper",
+   "colors": {
+    "background": "#f3eee6",
+    "text": "#2a2420",
+    "accent": "#795333",
+    "support": "#b98d5c",
+    "muted": "#5b514a"
+   },
+   "tags": [
+    "warm",
+    "premium",
+    "architecture"
+   ]
+  },
+  {
+   "id": "brass-night",
+   "name": "Brass at night",
+   "colors": {
+    "background": "#171311",
+    "text": "#f3eee6",
+    "accent": "#c9a36a",
+    "support": "#7a5c3a",
+    "muted": "#b8ab9c"
+   },
+   "tags": [
+    "dark",
+    "premium",
+    "architecture"
+   ]
+  },
+  {
+   "id": "concrete",
+   "name": "Concrete",
+   "colors": {
+    "background": "#e9e8e4",
+    "text": "#1f2124",
+    "accent": "#3d5a80",
+    "support": "#98a6b5",
+    "muted": "#55595e"
+   },
+   "tags": [
+    "cool",
+    "rational",
+    "architecture"
+   ]
+  },
+  {
+   "id": "terracotta",
+   "name": "Terracotta",
+   "colors": {
+    "background": "#f6efe7",
+    "text": "#2b1f1a",
+    "accent": "#a4492c",
+    "support": "#e0a07e",
+    "muted": "#6b5a50"
+   },
+   "tags": [
+    "warm",
+    "mediterranean",
+    "hospitality"
+   ]
+  },
+  {
+   "id": "olive-linen",
+   "name": "Olive and linen",
+   "colors": {
+    "background": "#f1efe6",
+    "text": "#24271f",
+    "accent": "#56633a",
+    "support": "#a3ad7f",
+    "muted": "#5e6152"
+   },
+   "tags": [
+    "natural",
+    "calm",
+    "interiors"
+   ]
+  },
+  {
+   "id": "ink-blue",
+   "name": "Ink blue",
+   "colors": {
+    "background": "#f7f7f4",
+    "text": "#14213d",
+    "accent": "#1d4ed8",
+    "support": "#93c5fd",
+    "muted": "#4b5563"
+   },
+   "tags": [
+    "trustworthy",
+    "corporate",
+    "clear"
+   ]
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint",
+   "colors": {
+    "background": "#0f2742",
+    "text": "#eaf2fb",
+    "accent": "#f2c14e",
+    "support": "#4f83cc",
+    "muted": "#a9bdd6"
+   },
+   "tags": [
+    "technical",
+    "dark",
+    "engineering"
+   ]
+  },
+  {
+   "id": "forest",
+   "name": "Forest",
+   "colors": {
+    "background": "#0f1a14",
+    "text": "#e8efe9",
+    "accent": "#7fb38a",
+    "support": "#2f5d43",
+    "muted": "#a4b5aa"
+   },
+   "tags": [
+    "dark",
+    "natural",
+    "sustainability"
+   ]
+  },
+  {
+   "id": "sand-sea",
+   "name": "Sand and sea",
+   "colors": {
+    "background": "#faf6ee",
+    "text": "#1c2b33",
+    "accent": "#1f6f78",
+    "support": "#e3c08d",
+    "muted": "#56636a"
+   },
+   "tags": [
+    "coastal",
+    "fresh",
+    "hospitality"
+   ]
+  },
+  {
+   "id": "charcoal-signal",
+   "name": "Charcoal and signal",
+   "colors": {
+    "background": "#121212",
+    "text": "#f5f5f5",
+    "accent": "#ff5a36",
+    "support": "#3a3a3a",
+    "muted": "#a3a3a3"
+   },
+   "tags": [
+    "bold",
+    "dark",
+    "tech"
+   ]
+  },
+  {
+   "id": "mono-paper",
+   "name": "Monochrome paper",
+   "colors": {
+    "background": "#ffffff",
+    "text": "#111111",
+    "accent": "#111111",
+    "support": "#d4d4d4",
+    "muted": "#525252"
+   },
+   "tags": [
+    "minimal",
+    "editorial"
+   ]
+  },
+  {
+   "id": "plum-cream",
+   "name": "Plum and cream",
+   "colors": {
+    "background": "#fbf7f2",
+    "text": "#2a1b2e",
+    "accent": "#6d2e67",
+    "support": "#d8b4d0",
+    "muted": "#5f5363"
+   },
+   "tags": [
+    "luxury",
+    "fashion",
+    "beauty"
+   ]
+  },
+  {
+   "id": "mint-graphite",
+   "name": "Mint and graphite",
+   "colors": {
+    "background": "#f4f8f6",
+    "text": "#1e2421",
+    "accent": "#127a5b",
+    "support": "#9fd8c3",
+    "muted": "#56605b"
+   },
+   "tags": [
+    "fresh",
+    "health",
+    "apps"
+   ]
+  },
+  {
+   "id": "sunset-block",
+   "name": "Sunset block",
+   "colors": {
+    "background": "#fff4e6",
+    "text": "#2d1b12",
+    "accent": "#c2410c",
+    "support": "#facc15",
+    "muted": "#6b4f3f"
+   },
+   "tags": [
+    "energetic",
+    "campaign",
+    "food"
+   ]
+  },
+  {
+   "id": "night-data",
+   "name": "Night data",
+   "colors": {
+    "background": "#0b1020",
+    "text": "#e6e9f2",
+    "accent": "#5eead4",
+    "support": "#334155",
+    "muted": "#94a3b8"
+   },
+   "tags": [
+    "dark",
+    "data",
+    "tech"
+   ]
+  },
+  {
+   "id": "stone-sage",
+   "name": "Stone and sage",
+   "colors": {
+    "background": "#ece9e2",
+    "text": "#262622",
+    "accent": "#5f7a61",
+    "support": "#c7c2b4",
+    "muted": "#5c5a52"
+   },
+   "tags": [
+    "calm",
+    "architecture",
+    "landscape"
+   ]
+  }
+ ],
+ "fonts": [
+  {
+   "id": "cormorant-jost",
+   "display": "Cormorant Garamond",
+   "text": "Jost",
+   "note": "Elegant high-contrast serif headlines with a geometric sans for text.",
+   "tags": [
+    "luxury",
+    "architecture",
+    "editorial"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "fraunces-inter",
+   "display": "Fraunces",
+   "text": "Inter",
+   "note": "Soft, characterful serif display with a neutral workhorse sans.",
+   "tags": [
+    "editorial",
+    "friendly",
+    "product"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "playfair-source",
+   "display": "Playfair Display",
+   "text": "Source Sans 3",
+   "note": "Classic magazine contrast; easy to read in long text.",
+   "tags": [
+    "editorial",
+    "hospitality"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "dm-serif-dm-sans",
+   "display": "DM Serif Display",
+   "text": "DM Sans",
+   "note": "Matched family feel; good for landing pages and decks.",
+   "tags": [
+    "product",
+    "presentations"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "space-grotesk-inter",
+   "display": "Space Grotesk",
+   "text": "Inter",
+   "note": "Technical but warm; suits tools and AI products.",
+   "tags": [
+    "tech",
+    "dashboards",
+    "developer"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "ibm-plex",
+   "display": "IBM Plex Sans",
+   "text": "IBM Plex Mono",
+   "note": "One superfamily with a mono for data and code.",
+   "tags": [
+    "technical",
+    "data",
+    "engineering"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "archivo-black-archivo",
+   "display": "Archivo Black",
+   "text": "Archivo",
+   "note": "Heavy grotesque headlines for posters and campaigns.",
+   "tags": [
+    "bold",
+    "campaign",
+    "social"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "libre-baskerville-lato",
+   "display": "Libre Baskerville",
+   "text": "Lato",
+   "note": "Bookish and trustworthy; good for reports.",
+   "tags": [
+    "reports",
+    "corporate",
+    "education"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "syne-manrope",
+   "display": "Syne",
+   "text": "Manrope",
+   "note": "Expressive display with a clean modern text face.",
+   "tags": [
+    "studio",
+    "portfolio",
+    "creative"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "eb-garamond-work-sans",
+   "display": "EB Garamond",
+   "text": "Work Sans",
+   "note": "Old-style serif warmth with a friendly sans.",
+   "tags": [
+    "heritage",
+    "culture",
+    "editorial"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "bebas-neue-roboto",
+   "display": "Bebas Neue",
+   "text": "Roboto",
+   "note": "Condensed all-caps headlines for thumbnails and video titles.",
+   "tags": [
+    "video",
+    "thumbnails",
+    "social"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "outfit-outfit",
+   "display": "Outfit",
+   "text": "Outfit",
+   "note": "Single geometric family in several weights; simple and modern.",
+   "tags": [
+    "apps",
+    "SaaS",
+    "minimal"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "instrument-serif-inter",
+   "display": "Instrument Serif",
+   "text": "Inter",
+   "note": "Narrow contemporary serif for refined headlines.",
+   "tags": [
+    "portfolio",
+    "luxury",
+    "editorial"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "josefin-sans-lora",
+   "display": "Josefin Sans",
+   "text": "Lora",
+   "note": "Vintage geometric caps over a calm text serif.",
+   "tags": [
+    "hospitality",
+    "food",
+    "boutique"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  },
+  {
+   "id": "jetbrains-mono-inter",
+   "display": "Inter",
+   "text": "JetBrains Mono",
+   "note": "Clean UI sans with a legible code face.",
+   "tags": [
+    "developer",
+    "docs",
+    "technical"
+   ],
+   "licence": "SIL Open Font License 1.1 (Google Fonts)"
+  }
+ ]
+}

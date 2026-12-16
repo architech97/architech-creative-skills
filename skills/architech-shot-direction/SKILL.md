@@ -5,7 +5,7 @@ description: ArchiTECH Shot Direction. Direct AI video generation for architectu
 
 # ArchiTECH Shot Direction
 
-One shot, one job, written like a camera report: what is in frame, what moves, what the camera does, when, and what must not change. Shared rules on consent, truth, credits, scale and the verification record are in [the house rules](../../shared/architech-house.md).
+One shot, one job, written like a camera report: what is in frame, what moves, what the camera does, when, and what must not change. Shared rules on consent, truth, credits, scale and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 

@@ -5,7 +5,7 @@ description: ArchiTECH 2D/3D Render. Produce or review architectural images and 
 
 # ArchiTECH 2D/3D Render
 
-The source design is fixed; AI adds only realism, light, materials and atmosphere. A polished image is not evidence of an accurate building. Shared rules on consent, labelling, voice, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+The source design is fixed; AI adds only realism, light, materials and atmosphere. A polished image is not evidence of an accurate building. Shared rules on consent, labelling, voice, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## 1. Choose the output mode
 

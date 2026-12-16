@@ -1,47 +1,69 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="ArchiTECH Creative Skills. A brass line drawing of a classical facade draws itself on a dark drafting grid, beside the line: faithful renders, honest films, calm interfaces.">
+  <img src="assets/hero-demo.svg" width="100%" alt="Animated loop: the ArchiTECH Creative Skills title, then real outputs made by the pack's own scripts (a line chart, two generated slides, two camera-path plans and word-timed motion frames), then a grid of the 13 skills and the one-line install command.">
 </p>
 
+<h1 align="center">ArchiTECH Creative Skills</h1>
+
+<p align="center"><b>One open pack of design skills for AI agents: video, motion, 3D, rendering, graphics, charts, slides, UI, apps and frontend.</b><br>Every skill ships with tested scripts, worked examples and a check before anything is called done.</p>
+
 <p align="center">
-  <a href="#the-three-skills">Skills</a> &nbsp;·&nbsp;
-  <a href="#motion-and-media-skills">Motion</a> &nbsp;·&nbsp;
-  <a href="#see-it-in-motion">Demos</a> &nbsp;·&nbsp;
+  <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
+  <img alt="13 skills" src="https://img.shields.io/badge/skills-13-2a2420">
+  <img alt="32 helper scripts" src="https://img.shields.io/badge/helper%20scripts-32-2a2420">
+  <a href="https://agentskills.io/specification"><img alt="Agent Skills standard" src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-795333"></a>
+</p>
+
+```bash
+npx skills add architech97/architech-creative-skills
+```
+
+<p align="center">
+  <a href="#all-skills">All skills</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#gallery">Gallery</a> &nbsp;·&nbsp;
+  <a href="#why-this-pack">Why this pack</a> &nbsp;·&nbsp;
   <a href="#try-it">Try it</a> &nbsp;·&nbsp;
-  <a href="#how-they-work-together">Workflow</a> &nbsp;·&nbsp;
   <a href="#principles">Principles</a> &nbsp;·&nbsp;
   <a href="#questions">Questions</a> &nbsp;·&nbsp;
-  <a href="#licence">Licence</a>
+  <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
-<!-- architech-docs-motion:v1 -->
-Render, edit and design with evidence at every hand-off.
+## All skills
 
-<details>
-<summary><b>Pick a starting point</b></summary>
+Thirteen independent [Agent Skills](https://agentskills.io/specification) from ArchiTECH Design, an architecture and design practice. Install all of them or only the ones you need; each folder carries everything it uses.
 
-**Render → Edit → Design**
-
-- [Choose a skill: 2D/3D Render](skills/architech-2d-3d-render/SKILL.md)
-- [Choose a skill: Video Editor](skills/architech-video-editor/SKILL.md)
-- [Choose a skill: UI/UX Design](skills/architech-ui-ux-design/SKILL.md)
-- [Motion Graphics](skills/architech-motion-graphics/SKILL.md), [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md), [Shot Direction](skills/architech-shot-direction/SKILL.md), [README Demos](skills/architech-readme-demos/SKILL.md)
-- [The three skills](#the-three-skills)
-- [See it in motion](#see-it-in-motion)
-- [Install](#install)
-
-</details>
-<!-- /architech-docs-motion:v1 -->
-
-Seven independent [Agent Skills](https://agentskills.io/specification) from ArchiTECH Design, an architecture and design practice. They take a creative brief from source assets to a deliverable someone else can verify, Three core skills render, edit and design; four motion and media skills feed them graphics, diagrams, generated shots and demo media. They share one way of working: the approved design is the source of truth, pictures say what they are, and nothing goes live without the owner's yes.
-
-They work with Claude Code, Cursor, Codex and any agent that reads `SKILL.md` folders.
+| Area | Skill | Use it when you want | Tested helpers |
+| --- | --- | --- | --- |
+| Video | [Video Editor](skills/architech-video-editor/SKILL.md) | Narrated reels, Shorts, explainers and walkthroughs cut to the words, with captions, doodles, sound and exports | Speech QA, captions, loudness, delivery |
+| Motion | [Motion Graphics](skills/architech-motion-graphics/SKILL.md) | Code-made titles, pen strokes on the spoken word, Lottie overlays and transitions | Word cues, Remotion components |
+| Motion | [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) | Animated diagrams where every number is computed: areas, sections, sun angles, phasing | Manim beats |
+| 3D | [3D Animation](skills/architech-3d-animation/SKILL.md) | Fly-throughs, orbits, turntables, exploded and build sequences | Camera paths, Blender turntable |
+| 3D | [2D/3D Render](skills/architech-2d-3d-render/SKILL.md) | Faithful photoreal renders, rendered drawings and boards from a model or drawing | Side-by-side QA, headless Blender |
+| Generated media | [Shot Direction](skills/architech-shot-direction/SKILL.md) | Time-coded prompts for generated shots that keep a building or a person exact | Beat checker |
+| Graphics | [Graphic Design](skills/architech-graphic-design/SKILL.md) | Posters, social posts, covers, brand marks and icon sets | Contrast and type scale, grids, style and palette search |
+| Graphics | [Data Visualisation](skills/architech-data-visualisation/SKILL.md) | Honest charts and infographics with a headline that states the finding | CSV to SVG charts |
+| Slides | [Presentations](skills/architech-presentations/SKILL.md) | Pitch, review and lecture decks with one idea per slide | Outline to PPTX |
+| Web | [UI/UX Design](skills/architech-ui-ux-design/SKILL.md) | Sites and portfolios that look designed on purpose, audit first | Nine craft passes, DESIGN.md |
+| Apps | [App Design](skills/architech-app-design/SKILL.md) | Mobile flows and screens that feel native and cover every state | Screen-spec linter |
+| Web | [Frontend Build](skills/architech-frontend-build/SKILL.md) | Approved designs built as accessible, fast code with tokens and dark mode | Tokens to CSS, headless design QA |
+| Docs | [README Demos](skills/architech-readme-demos/SKILL.md) | Small, honest demo GIFs and animated SVG for repositories | Media checker, GIF encoder |
 
 <p align="center">
-  <b>7</b> skills &nbsp;·&nbsp; <b>67</b> prompt templates &nbsp;·&nbsp; <b>17</b> tested helper scripts &nbsp;·&nbsp; <b>1</b> shared rulebook &nbsp;·&nbsp; <b>0</b> trackers
+  <b>13</b> skills &nbsp;·&nbsp; <b>50</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>26</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
-## The three skills
+## Why this pack
+
+| | This pack | Typical prompt-only skill packs |
+| --- | --- | --- |
+| Scope | The whole design pipeline, from render and film to slides, apps and code | Usually one area, often web UI |
+| Proof | Scripts that run: charts, decks, grids, camera paths, contrast, design QA | Advice in Markdown |
+| Honesty | Pictures say what they are; renders never change the design | Rarely addressed |
+| Checks | A design QA linter, a bundle checker, smoke tests and evals | Few or none |
+| Safety | Every skill stops at a draft until you say yes | Varies |
+| Licence | MIT, with every inspiration credited | Varies |
+
+## Core skills: render, edit, design
 
 <table>
   <tr>
@@ -63,7 +85,7 @@ They work with Claude Code, Cursor, Codex and any agent that reads `SKILL.md` fo
   </tr>
 </table>
 
-Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) live once, in [shared/architech-house.md](shared/architech-house.md). Each skill folder also has a README with its requirements and example prompts.
+Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
 <summary><b>Inside 2D/3D Render</b>: 4 references, 3 scripts</summary>
@@ -115,6 +137,79 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [credits-and-tools.md](skills/architech-ui-ux-design/references/credits-and-tools.md) | Sources and tool licences |
 
 </details>
+
+## Design skills: graphics, charts, slides, apps, code and 3D motion
+
+Six skills cover the rest of a design studio's output. Each has a tested script and a worked example in its `examples/` folder.
+
+<details>
+<summary><b>Inside Graphic Design</b></summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [layout-and-typography.md](skills/architech-graphic-design/references/layout-and-typography.md), [colour-and-brand.md](skills/architech-graphic-design/references/colour-and-brand.md), [formats-and-art-direction.md](skills/architech-graphic-design/references/formats-and-art-direction.md) | Grids and type scales, colour roles and brand sheets, format sizes, safe zones and art direction |
+| [palette_check.py](skills/architech-graphic-design/scripts/palette_check.py), [layout_grid.py](skills/architech-graphic-design/scripts/layout_grid.py) | WCAG contrast with the nearest passing shade, modular type scales, and SVG layout grids |
+| [design_search.py](skills/architech-graphic-design/scripts/design_search.py), [design-data.json](skills/architech-graphic-design/data/design-data.json) | Search 16 styles, 16 palettes and 15 open-licence font pairings; palette contrast reported |
+
+</details>
+
+<details>
+<summary><b>Inside Data Visualisation</b></summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [chart-choice.md](skills/architech-data-visualisation/references/chart-choice.md), [honest-charts.md](skills/architech-data-visualisation/references/honest-charts.md) | Which chart for which question, and the rules that keep a chart honest |
+| [svg_chart.py](skills/architech-data-visualisation/scripts/svg_chart.py) | CSV to an accessible SVG bar, horizontal bar or line chart with a finding headline, units and source |
+
+</details>
+
+<details>
+<summary><b>Inside Presentations</b></summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [deck-narrative.md](skills/architech-presentations/references/deck-narrative.md), [slide-grammar.md](skills/architech-presentations/references/slide-grammar.md) | Deck stories for pitches, reviews and lectures, and a grammar of slide types with an outline format |
+| [build_deck.py](skills/architech-presentations/scripts/build_deck.py), [outline.json](skills/architech-presentations/examples/outline.json) | JSON outline to an editable PPTX with speaker notes and image placeholders |
+
+</details>
+
+<details>
+<summary><b>Inside App Design</b></summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [platform-patterns.md](skills/architech-app-design/references/platform-patterns.md), [flows-and-states.md](skills/architech-app-design/references/flows-and-states.md) | iOS and Android navigation, sizes and controls; flows with tap counts and every screen state |
+| [screen_spec_check.py](skills/architech-app-design/scripts/screen_spec_check.py), [screen-spec.json](skills/architech-app-design/examples/screen-spec.json) | Lints a screen spec for target and text sizes, contrast, primary actions and missing states |
+
+</details>
+
+<details>
+<summary><b>Inside Frontend Build</b></summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [tokens-and-components.md](skills/architech-frontend-build/references/tokens-and-components.md), [build-checks.md](skills/architech-frontend-build/references/build-checks.md) | A token file format, build order and component states; checks before a draft pull request |
+| [tokens_to_css.py](skills/architech-frontend-build/scripts/tokens_to_css.py), [tokens.json](skills/architech-frontend-build/examples/tokens.json) | Tokens to CSS custom properties for light and dark, with an optional Tailwind theme and a contrast check |
+| [design_qa.mjs](skills/architech-frontend-build/scripts/design_qa.mjs), [qa-sample.html](skills/architech-frontend-build/examples/qa-sample.html) | Headless-browser QA at phone and desktop widths: contrast, targets, overflow, type scale and generic-look tells |
+
+</details>
+
+<details>
+<summary><b>Inside 3D Animation</b></summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [camera-moves.md](skills/architech-3d-animation/references/camera-moves.md), [blender-animation-pipeline.md](skills/architech-3d-animation/references/blender-animation-pipeline.md) | Shot lists, camera moves, speed and comfort limits; scene setup, render passes and encoding |
+| [camera_path.py](skills/architech-3d-animation/scripts/camera_path.py), [turntable_blender.py](skills/architech-3d-animation/scripts/turntable_blender.py) | Eased orbit, walk, crane and dolly keyframes with a plan preview; a headless Blender turntable |
+
+</details>
+
 
 ## Motion and media skills
 
@@ -171,6 +266,25 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </p>
 <p align="center"><sub><b>UI/UX.</b> Audit first, then design: the generic tells go, real work comes first.</sub></p>
 
+## Gallery
+
+Every image below was made by the pack's own scripts from the sample data in each skill's `examples/` folder. Sample data is illustrative.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/gallery/chart-energy.svg" width="100%" alt="Line chart titled 'Energy use fell by about 39% after the retrofit', with a muted before line and a brass after line, labelled directly, sample data."><br><sub><b>Data Visualisation.</b> <code>svg_chart.py</code>, line chart with a finding headline</sub></td>
+    <td width="50%" valign="top"><img src="assets/gallery/chart-rooms.svg" width="100%" alt="Dark horizontal bar chart titled 'The living room is about 40% of the floor area', with the living room bar highlighted in brass, sample data."><br><sub><b>Data Visualisation.</b> <code>svg_chart.py</code>, dark theme with one highlight</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/gallery/deck-slide.svg" width="100%" alt="Two-up slide on a paper background titled 'Scheme B keeps the oak', comparing scheme A and scheme B in two short columns."><br><sub><b>Presentations.</b> <code>build_deck.py</code>, a two-up slide from a JSON outline</sub></td>
+    <td valign="top"><img src="assets/gallery/camera-orbit.svg" width="48%" alt="Plan preview of an eased 60-degree camera orbit around a target, with view direction ticks and a 5 metre scale bar."> <img src="assets/gallery/camera-walk.svg" width="48%" alt="Plan preview of an eye-height camera walk through three points with a turn, view direction ticks and a scale bar."><br><sub><b>3D Animation.</b> <code>camera_path.py</code>, orbit and walk checked in plan</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/gallery/explainer-frame.svg" width="40%" alt="Vertical explainer frame: a room outline with 4.20 m and 3.60 m dimensions and the computed area 15.1 square metres in brass, labelled schematic."><br><sub><b>Explainer Diagrams.</b> Manim beat with the area computed in the scene</sub></td>
+    <td valign="top"><img src="assets/hero-demo.svg" width="100%" alt="The animated overview loop from the top of this page."><br><sub><b>README Demos.</b> This page's hero: animated SVG built from the renders above</sub></td>
+  </tr>
+</table>
+
 ## How they work together
 
 <p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="From source to final. Render, edit and design with evidence at every hand-off. Render, Edit, Design."></p>
@@ -213,39 +327,54 @@ Every loop ends in a check, and nothing past the last box happens without the ow
 
 ## Install
 
-Build a self-contained zip for each skill. Each zip holds the skill, the shared rules and the licence.
+**Any agent that supports Agent Skills** (uses the open [skills](https://github.com/vercel-labs/skills) installer):
+
+```bash
+npx skills add architech97/architech-creative-skills                                   # pick skills interactively
+npx skills add architech97/architech-creative-skills --skill architech-graphic-design  # one skill
+npx skills add architech97/architech-creative-skills -g                                # for every project
+```
+
+<details>
+<summary><b>Claude Code plugin</b></summary>
+<br>
+
+```text
+/plugin marketplace add architech97/architech-creative-skills
+/plugin install architech-creative-skills@architech-creative-skills
+```
+
+Or copy folders from `skills/` into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
+
+</details>
+
+<details>
+<summary><b>Codex</b></summary>
+<br>
+
+The repository includes a Codex plugin manifest at `.codex-plugin/plugin.json`. Add the repository as a plugin source, or copy folders from `skills/` into the skills directory Codex documents.
+
+</details>
+
+<details>
+<summary><b>Cursor and other agents</b></summary>
+<br>
+
+Copy folders from `skills/` into `.cursor/skills/` (or your agent's skills folder), then mention the skill in your request. Agents without native skill support can read a folder's Markdown and follow `SKILL.md`.
+
+</details>
+
+<details>
+<summary><b>Zips</b></summary>
+<br>
 
 ```bash
 git clone https://github.com/architech97/architech-creative-skills
 cd architech-creative-skills
-python3 scripts/build_skill_zips.py        # writes dist/<skill>.zip
+python3 scripts/build_skill_zips.py        # writes dist/<skill>.zip, one self-contained zip per skill
 ```
 
-<details>
-<summary><b>Claude Code</b></summary>
-<br>
-
-Unzip into `~/.claude/skills/` to use a skill everywhere, or into `.claude/skills/` inside one project. Start a new session and ask for the skill by name.
-
 </details>
-
-<details>
-<summary><b>Cursor</b></summary>
-<br>
-
-Unzip into `.cursor/skills/` in the project, then mention the skill in your request.
-
-</details>
-
-<details>
-<summary><b>Codex and other agents</b></summary>
-<br>
-
-Put the folder in the skills directory your agent documents. If it doesn't load skills natively, attach the folder's Markdown files and ask it to follow `SKILL.md`.
-
-</details>
-
-Copying a folder straight from `skills/` also works when `shared/` sits two levels above it, as it does here.
 
 ## Try it
 
@@ -291,6 +420,38 @@ from words.json, as a transparent 1080x1920 overlay. Show me stills at each cue 
 
 </details>
 
+<details>
+<summary><b>Graphics</b>: a poster with no brand yet</summary>
+
+```text
+Use the ArchiTECH Graphic Design skill. Make an A3 poster for an open studio on 14 March. We have
+no brand yet: search the design data for a calm, premium style, palette and font pairing, check
+every text colour, and show me the grid before the final layout.
+```
+
+</details>
+
+<details>
+<summary><b>Slides</b>: a review deck that ends with a decision</summary>
+
+```text
+Use the ArchiTECH Presentations skill. Turn notes.md into a seven-slide design review deck with
+action titles and speaker notes, build the PPTX, and end on the decision we need from the client.
+```
+
+</details>
+
+<details>
+<summary><b>Frontend</b>: build and check a page</summary>
+
+```text
+Use the ArchiTECH Frontend Build skill. Build the case-study page from the approved design, generate
+the CSS from tokens, run the design QA at phone and desktop widths, fix every failure, and open a
+draft pull request with the screenshots.
+```
+
+</details>
+
 Tell the assistant the audience, the goal, the source assets or revision, what must not change, and whether you want a plan, a draft, a local test or an export.
 
 ## Principles
@@ -308,19 +469,29 @@ Tell the assistant the audience, the goal, the source assets or revision, what m
 
 ```text
 architech-creative-skills/
-├── shared/architech-house.md        rules every skill shares
-├── skills/
-│   ├── architech-2d-3d-render/       SKILL.md, 4 references, 3 scripts
-│   ├── architech-video-editor/       SKILL.md, 11 references, 7 scripts
-│   ├── architech-ui-ux-design/       SKILL.md, 9 references
-│   ├── architech-motion-graphics/    SKILL.md, 6 references, 3 scripts
-│   ├── architech-explainer-diagrams/ SKILL.md, 2 references, 1 script
-│   ├── architech-shot-direction/     SKILL.md, 2 references, 1 script
-│   └── architech-readme-demos/       SKILL.md, 2 references, 2 scripts
+├── shared/architech-house.md          rules every skill shares (copied into each skill)
+├── skills/                            13 self-contained skills
+│   ├── architech-video-editor/         12 references, 12 scripts
+│   ├── architech-motion-graphics/      6 references, 3 scripts
+│   ├── architech-explainer-diagrams/   2 references, 1 script
+│   ├── architech-3d-animation/         2 references, 2 scripts
+│   ├── architech-2d-3d-render/         4 references, 3 scripts
+│   ├── architech-shot-direction/       2 references, 1 script
+│   ├── architech-graphic-design/       3 references, 3 scripts
+│   ├── architech-data-visualisation/   2 references, 1 script
+│   ├── architech-presentations/        2 references, 1 script
+│   ├── architech-ui-ux-design/         9 references
+│   ├── architech-app-design/           2 references, 1 script
+│   ├── architech-frontend-build/       2 references, 2 scripts
+│   └── architech-readme-demos/         2 references, 2 scripts
+├── evals/                             behaviour evals and a smoke test for the scripts
 ├── scripts/
-│   ├── check_bundle.py              static checks, including a no-repeat check
-│   └── build_skill_zips.py          self-contained zips in dist/
-└── assets/                          the animated graphics on this page
+│   ├── check_bundle.py                 static checks, including a no-repeat check
+│   ├── sync_shared.py                  copies the shared rules into every skill
+│   └── build_skill_zips.py             self-contained zips in dist/
+├── .claude-plugin/marketplace.json     plugin marketplace manifest
+├── .codex-plugin/plugin.json           Codex plugin manifest
+└── assets/                            the graphics and gallery on this page
 ```
 
 </details>
@@ -363,11 +534,11 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, the shared rules link, local links, and that no substantial line appears twice anywhere in the bundle. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs every helper on the bundled examples, and [evals/evals.json](evals/evals.json) holds 26 behaviour evals, two per skill, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 
-The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. No private files, client or employer work, media, fonts or component code are included.
+The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. The design skills added later are original too: the font pairings use typefaces under the [SIL Open Font License 1.1](https://openfontlicense.org/), the deck builder uses [python-pptx](https://github.com/scanny/python-pptx) (MIT), the design QA linter runs on [Playwright](https://github.com/microsoft/playwright) (Apache-2.0), and the ideas of searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides), with none of their text, data or code reused. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 

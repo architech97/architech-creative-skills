@@ -125,7 +125,7 @@ ffmpeg -i demo_source.mp4 -filter_complex "fps=12,scale=480:-2:flags=lanczos,spl
 
 Keep README GIFs short (about 5-12 s), under about 5 MB, and check them at full size for banding, colour shifts and readability of text.
 
-Related skills: [Motion Graphics](../../architech-motion-graphics/SKILL.md), [Explainer Diagrams](../../architech-explainer-diagrams/SKILL.md), [README Demos](../../architech-readme-demos/SKILL.md).
+Related skills in the same pack: architech-motion-graphics, architech-explainer-diagrams and architech-readme-demos.
 
 ## Checking animated graphics
 - Render a PNG sequence (`npx remotion render src/Root.tsx ID out_dir --sequence --image-format=png`) when you need to compare frames exactly. Consecutive frames of an H.264 export differ slightly even on held frames because of encoding; compare lossless frames before calling that flicker.

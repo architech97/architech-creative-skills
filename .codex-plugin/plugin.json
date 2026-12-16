@@ -1,0 +1,29 @@
+{
+  "name": "architech-creative-skills",
+  "version": "1.0.0",
+  "description": "Thirteen design skills for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
+  "author": {
+    "name": "ArchiTECH Design",
+    "url": "https://github.com/architech97"
+  },
+  "homepage": "https://github.com/architech97/architech-creative-skills",
+  "repository": "https://github.com/architech97/architech-creative-skills",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "video-editing",
+    "motion-graphics",
+    "3d",
+    "rendering",
+    "ui-ux",
+    "presentations",
+    "data-visualization",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ArchiTECH Creative Skills",
+    "shortDescription": "Design skills for video, motion, 3D, graphics, slides, UI and frontend",
+    "category": "Design"
+  }
+}
