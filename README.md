@@ -13,6 +13,24 @@
   <a href="#licence">Licence</a>
 </p>
 
+<!-- architech-docs-motion:v1 -->
+Render, edit and design with evidence at every hand-off.
+
+<details>
+<summary><b>Pick a starting point</b></summary>
+
+**Render → Edit → Design**
+
+- [Choose a skill: 2D/3D Render](skills/architech-2d-3d-render/SKILL.md)
+- [Choose a skill: Video Editor](skills/architech-video-editor/SKILL.md)
+- [Choose a skill: UI/UX Design](skills/architech-ui-ux-design/SKILL.md)
+- [The three skills](#the-three-skills)
+- [See it in motion](#see-it-in-motion)
+- [Install](#install)
+
+</details>
+<!-- /architech-docs-motion:v1 -->
+
 Three independent [Agent Skills](https://agentskills.io/specification) from ArchiTECH Design, an architecture and design practice. They take a creative brief from source assets to a deliverable someone else can verify, and they share one way of working: the approved design is the source of truth, pictures say what they are, and nothing goes live without the owner's yes.
 
 They work with Claude Code, Cursor, Codex and any agent that reads `SKILL.md` folders.
@@ -112,10 +130,17 @@ Rules all three share (consent, truth and labelling, voice, colour and type, the
 
 ## How they work together
 
+<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="From source to final. Render, edit and design with evidence at every hand-off. Render, Edit, Design."></p>
+
+<details>
+<summary>Original Render → Video → Site diagram</summary>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
   <img src="assets/workflow.svg" width="100%" alt="Workflow: a brass dot travels from Render, where the still is checked against the source, to Video, where it is cut to the words, to Site, where it is placed in a calm case study.">
 </picture>
+
+</details>
 
 Render verifies a still against the source scene. Video Editor takes only that still and its source record into a captioned cut. UI/UX Design places it in a responsive case study with a still fallback and reduced-motion support. Each skill also works alone.
 
