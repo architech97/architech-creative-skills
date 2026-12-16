@@ -1,0 +1,22 @@
+# ArchiTECH Video Editor
+
+Short vertical reels, Shorts, explainers and walkthroughs, from script and voiceover to a checked master and a review copy. Start with [SKILL.md](SKILL.md).
+
+## Requirements
+
+- ffmpeg and ffprobe 5 or newer, with libx264 and libass.
+- Python 3.9+ with Pillow and numpy.
+- faster-whisper for word timestamps (`pip install faster-whisper`); it downloads a speech model on first run, and `small.en` is a good default on a CPU.
+- Fonts you may use, for example Caveat for doodle notes and Montserrat, Jost or Inter for captions (all SIL Open Font License).
+- Optional: Remotion for kinetic type and motion-graphic cards; your own video, avatar, voice and image tools for new footage, which may cost credits.
+
+## Example prompt
+
+```text
+Edit a 45-second vertical reel about [topic] from the clips in clips/ and the voiceover in vo.wav.
+Script: script.txt. Look: doodle.
+Follow the ArchiTECH Video Editor skill: cut to the word timestamps, add kinetic captions and
+white-pen doodles on key words, mix music and effects under the voice at about -14 LUFS,
+run the QA checklist, and give me the review copy, a contact sheet, the QA results and draft
+post copy for YouTube Shorts, Instagram and X. Don't upload anything.
+```

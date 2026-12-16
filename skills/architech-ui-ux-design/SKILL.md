@@ -1,0 +1,44 @@
+---
+name: architech-ui-ux-design
+description: ArchiTECH UI/UX Design. Design, redesign or audit websites, architecture and design-studio portfolios, product sites for design tools, dashboards and app UIs so they look deliberately designed, not AI-generated. Covers locking a DESIGN.md brand system, an audit-first review with brand conformance and nine craft passes, a calm monograph house style, page playbooks with real product UI, demos on sample data and hidden empty slots, purposeful motion, accessibility and performance, browser verification, and changes through approval and draft pull requests. Use it whenever someone wants a site, page, screen, design system or DESIGN.md designed, polished, critiqued or "made less AI-looking", even if they only say "make my site better".
+---
+
+# ArchiTECH UI/UX Design
+
+The brand is the source of truth, not the tool. Make the next useful action clear and let the real work carry the page; the test for every decision is whether a careful designer, working slowly, would have made it on purpose. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+
+## Rules
+
+1. **Start from a locked DESIGN.md.** If the project has none, draft one and get it approved first ([design-system.md](references/design-system.md)); with no brand at all, start from the [house style](references/house-style.md). Outside themes and kits lend a specific pattern only where their terms allow, and never replace a locked look.
+2. **Audit first, then change only what was approved.**
+3. **Draft pull requests only**, following [review-pr-workflow.md](references/review-pr-workflow.md).
+4. **Show the real product.** Real screenshots or dialogs rendered from source, never an imitation; hide private paths; sample data is fine and labelled.
+5. **Hide empty slots.** No "Coming soon" boxes.
+6. **Don't remove content unless asked.** Improve by rewording, reordering or restyling; keep the owner's decisions and say which ones you left on purpose.
+7. **One writer per file.** Shared chrome (header, footer, global CSS) is coordinated before anyone edits it.
+8. **Verify visually before saying done**, with the matrix in [ui-qa.md](references/ui-qa.md).
+
+## Workflow
+
+1. **Orient.** Read DESIGN.md, the README and brand notes. Note the stack, routes and shared files. Identify the user, the main task and the outcome, and record what must survive: routes, media, anchors, forms, permissions, navigation, saved data, wording the owner chose. Capture the baseline commit and screenshots. Use real content, at real length.
+2. **Lock the system.** An existing DESIGN.md is locked; a new one is derived from the existing site, logo and the owner's stated preferences, never from a ready-made theme.
+3. **Audit, no edits.** Run [anti-slop-audit.md](references/anti-slop-audit.md) (brand conformance, nine craft passes, content and honesty) plus [accessibility-performance.md](references/accessibility-performance.md). Deliver the report and ask which findings to fix.
+4. **Plan.** For each approved finding: files, before and after, what must stay, and the writer. Anything that would change the brand is a proposal, not a change.
+5. **Build on a branch,** smallest diff first, in the project's own stack and components. Page patterns are in [page-structure.md](references/page-structure.md) and motion in [motion-interaction.md](references/motion-interaction.md). Give each interface a job: a portfolio runs selected work, project, evidence, related work or contact; a professional tool runs orient, inspect, act, then understand the result or recover. Run the build, tests and linters.
+6. **Verify** with ui-qa.md, then open the draft PR and report done, verified, proposed and blocked.
+
+## Modes
+
+| Request | Mode | What happens |
+|---|---|---|
+| "Review, audit, check" | Audit | Steps 1-3; report only |
+| "Fix, polish, improve" | Polish | Audit, approval, then approved items inside the locked system |
+| "Redesign" a branded site | Redesign within brand | Keep brand, content and wiring; propose structural changes, apply after approval |
+| "Build a new site" with no brand | New build | DESIGN.md first, approved, then build |
+| "Build a new dashboard or app" | New app | DESIGN.md first; a component library may be the base ([credits-and-tools.md](references/credits-and-tools.md)) |
+
+## Build rules
+
+- Breakpoints from the content, not device names. Equal projects get stable columns, matching image frames and aligned captions; a featured span is a decision, not a fix for a broken grid. Test real title wrapping, mixed images, missing media and odd counts.
+- Native semantic controls with every state that applies: default, hover, focus-visible, pressed, selected, disabled, loading, empty, error and success. Distinguish no data, no filter matches and a failed fetch; keep input on errors and offer recovery.
+- Tokens as CSS custom properties; components use tokens, never raw values.
