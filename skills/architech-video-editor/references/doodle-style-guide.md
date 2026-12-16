@@ -58,4 +58,4 @@ ffmpeg -i cut.mp4 -i doodle_out/doodles.mov -filter_complex "[0:v][1:v]overlay=0
 ```
 Kinds: `circle`, `arrow`, `underline`, `dots`, `note`, `spark`, `heart`, `face`. Coordinates are pixels on the 1080x1920 canvas. For arrows, `w`/`h` is the vector from the tail to the tip.
 
-If you render in Remotion, the same shapes can be SVG paths animated with `pathLength={1}`, `strokeDasharray="1 1"` and `strokeDashoffset={1 - progress}`. A hand-drawn "boil" (slight frame-to-frame line wobble) is optional; see the cel-boil style in [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15).
+If you render in Remotion, the same shapes can be SVG paths animated with `pathLength={1}`, `strokeDasharray="1 1"` and `strokeDashoffset={1 - progress}`. A hand-drawn "boil" (slight frame-to-frame line wobble) is optional; see the cel-boil style in [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15). For reusable stroke components timed to word timestamps, and for Lottie doodle animations, see [animation-extensions.md](animation-extensions.md).

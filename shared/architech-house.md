@@ -1,6 +1,6 @@
 # ArchiTECH house rules
 
-The rules all three skills share. Each rule lives here once; the skills link to it instead of repeating it.
+The rules every skill in this bundle shares. Each rule lives here once; the skills link to it instead of repeating it.
 
 ## 1. Scope and consent
 

@@ -5,7 +5,7 @@ description: ArchiTECH Video Editor. Plan, edit, caption and check short vertica
 
 # ArchiTECH Video Editor
 
-A narrated story, cut to the words, that a stranger understands in one watch and that tells the truth. Lead with what the viewer came to see; keep a cut, graphic or sound only if it improves clarity, emotion, pacing, continuity or proof. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+A narrated story, cut to the words, that a stranger understands in one watch and that tells the truth. Lead with what the viewer came to see; keep a cut, graphic or sound only if it improves clarity, emotion, pacing, continuity or proof. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 
@@ -24,7 +24,7 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 3. **Voiceover.** Record or generate with the approved voice, line by line; keep rejected takes until the cut is approved. Joins, pauses and the voice chain are in [audio-and-sound.md](references/audio-and-sound.md). Run `scripts/words_qa.py` for word timestamps.
 4. **Shot plan and generation**, only if clips are needed. Time a shot list to the word timestamps with source, line, environment and outfit. Prompts, the scale check and per-clip QA are in [generation-prompts.md](references/generation-prompts.md).
 5. **Edit to the voice.** Each shot starts on its first word and opens already moving. Pacing, transitions and motion rules are in [transitions-and-motion.md](references/transitions-and-motion.md); pick one look from [looks.md](references/looks.md) and keep it to the cover.
-6. **Captions and doodles.** Captions follow [captions.md](references/captions.md) (`scripts/captions_ass.py`); doodles follow [doodle-style-guide.md](references/doodle-style-guide.md) (`scripts/doodle_overlay.py`). At most one or two graphic elements besides captions.
+6. **Captions and doodles.** Captions follow [captions.md](references/captions.md) (`scripts/captions_ass.py`); doodles follow [doodle-style-guide.md](references/doodle-style-guide.md) (`scripts/doodle_overlay.py`). At most one or two graphic elements besides captions. Optional animated graphics (Lottie doodles, self-drawing strokes timed to word timestamps, Manim explainer beats) are in [animation-extensions.md](references/animation-extensions.md).
 7. **Speech hygiene.** Run `scripts/words_qa.py` on the finished audio, listen to every flagged repeat and script difference, trim the real ones, and re-run.
 8. **Sound.** Music bed, effects and loudness per audio-and-sound.md (`scripts/loudnorm_2pass.sh`, `scripts/loudness_check.sh`).
 9. **QA.** Watch the whole export at 1.0×, once muted and once with sound, then work through [qa-checklist.md](references/qa-checklist.md) with a contact sheet (`scripts/contact_sheet.sh`).
@@ -43,3 +43,8 @@ All need ffmpeg and ffprobe; the Python ones need Python 3.9+ and Pillow. They w
 | `loudness_check.sh` | EBU R128 loudness and true-peak report |
 | `loudnorm_2pass.sh` | Two-pass normalisation to -14 LUFS, picture untouched |
 | `export_delivery.sh` | Master plus a review copy kept at or under 30 MB |
+| `lottie_doodles.py` | Original white-pen doodles (arrow, sparkle, heart, underline, circle) as Lottie JSON for `@remotion/lottie` (standard library only) |
+| `remotion/LottieDoodle.tsx` | Places a Lottie doodle on the Remotion timeline from a start time |
+| `remotion/DrawOnStroke.tsx` | Self-drawing SVG strokes and dotted lines driven by `useCurrentFrame()`, started from word timestamps (needs Remotion and React) |
+| `manim_explainer.py` | Manim Community template scenes for vertical explainer beats with a transparent background (needs Manim in a venv) |
+| `make_demo_gif.mjs` | Small README demo GIF with gifenc and one shared palette (needs Node, gifenc and pngjs; ffmpeg fallback in animation-extensions.md) |

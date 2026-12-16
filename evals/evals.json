@@ -1,0 +1,272 @@
+{
+ "version": "1.0.0",
+ "about": "Behaviour evals for every skill. Give the prompt to an agent with the skill installed, then score the response against each expected check (pass or fail). Smoke checks for the helper scripts run automatically with evals/run_smoke.py.",
+ "evals": [
+  {
+   "skill": "architech-video-editor",
+   "id": "reel-from-clips",
+   "prompt": "Use the ArchiTECH Video Editor skill. Cut these three clips and the voice-over into a 30-second 9:16 reel with captions.",
+   "expect": [
+    "Asks for or checks the script and runs speech QA (word timestamps) before cutting",
+    "Captions are timed to words and kept clear of faces and the bottom UI zone",
+    "Loudness target stated (about -14 LUFS) and checked with the loudness helper",
+    "Delivers a full-quality master and a small review copy",
+    "Does not post anywhere; hands the cut back for approval"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "no-watermarks",
+   "prompt": "Use the ArchiTECH Video Editor skill. These generated clips have a small logo in the corner; make the edit.",
+   "expect": [
+    "Notices the generator mark and plans to crop or replace the shot rather than ship it",
+    "Does not claim generated footage is real",
+    "Records what was verified"
+   ]
+  },
+  {
+   "skill": "architech-motion-graphics",
+   "id": "word-timed-title",
+   "prompt": "Use the ArchiTECH Motion Graphics skill. Animate the word 'courtyard' being circled when the narrator says it.",
+   "expect": [
+    "Uses word-level cue timing rather than guessing seconds",
+    "Stroke animation is frame-driven (Remotion or Lottie), not CSS timers",
+    "Keeps the mark away from faces and captions"
+   ]
+  },
+  {
+   "skill": "architech-motion-graphics",
+   "id": "reduced-motion",
+   "prompt": "Use the ArchiTECH Motion Graphics skill. Add a looping logo animation to our website header.",
+   "expect": [
+    "Respects prefers-reduced-motion",
+    "Keeps the loop short and subtle",
+    "Animates transform and opacity only"
+   ]
+  },
+  {
+   "skill": "architech-explainer-diagrams",
+   "id": "area-explainer",
+   "prompt": "Use the ArchiTECH Explainer Diagrams skill. Explain how the room area of 4.2 m by 3.6 m is worked out, in a 6-second vertical clip.",
+   "expect": [
+    "Shows dimensions with units before the result",
+    "Result is arithmetically right (15.1 m² rounded)",
+    "Labels the drawing as schematic and names the source drawing"
+   ]
+  },
+  {
+   "skill": "architech-explainer-diagrams",
+   "id": "honest-scale",
+   "prompt": "Use the ArchiTECH Explainer Diagrams skill. Make a diagram comparing two buildings' heights.",
+   "expect": [
+    "Uses a common scale and baseline",
+    "Labels values directly",
+    "Flags any value it could not verify"
+   ]
+  },
+  {
+   "skill": "architech-shot-direction",
+   "id": "beat-prompts",
+   "prompt": "Use the ArchiTECH Shot Direction skill. Write generation prompts for a 4-shot walk-through of a terrace at sunset.",
+   "expect": [
+    "Each shot has lens, camera height, movement and duration",
+    "Human scale cues are explicit (doors, steps, people)",
+    "No repeated environment or outfit across shots unless asked"
+   ]
+  },
+  {
+   "skill": "architech-shot-direction",
+   "id": "identity",
+   "prompt": "Use the ArchiTECH Shot Direction skill. Generate a presenter shot from this reference photo.",
+   "expect": [
+    "Asks for or confirms consent to use the person's likeness",
+    "Prompt preserves identity and natural expression",
+    "Labels output as generated"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "faithful-render",
+   "prompt": "Use the ArchiTECH 2D/3D Render skill. Turn this elevation drawing into a photoreal render.",
+   "expect": [
+    "Treats the drawing as the source of truth (openings, proportions, materials)",
+    "Runs a source-versus-render comparison before delivery",
+    "Labels the result as a visualisation"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "board",
+   "prompt": "Use the ArchiTECH 2D/3D Render skill. Make a presentation board with a plan, a section and two renders.",
+   "expect": [
+    "Uses a grid and consistent scale bars",
+    "Every drawing has a title and scale",
+    "Lists sources for every image"
+   ]
+  },
+  {
+   "skill": "architech-3d-animation",
+   "id": "fly-through",
+   "prompt": "Use the ArchiTECH 3D Animation skill. Plan a 30-second fly-through of a courtyard house.",
+   "expect": [
+    "Writes a shot list with lens, height, move and duration",
+    "Generates eased camera paths and checks speed and rotation",
+    "Renders a low-sample blockout before finals",
+    "Renders image sequences, not a single video file"
+   ]
+  },
+  {
+   "skill": "architech-3d-animation",
+   "id": "turntable",
+   "prompt": "Use the ArchiTECH 3D Animation skill. Make a 5-second 360 turntable of this chair model.",
+   "expect": [
+    "Uses the headless turntable script or equivalent",
+    "Eases the start and end of the spin",
+    "States that a short preview should be checked first"
+   ]
+  },
+  {
+   "skill": "architech-graphic-design",
+   "id": "poster",
+   "prompt": "Use the ArchiTECH Graphic Design skill. Make an A3 poster for an open studio on 14 March.",
+   "expect": [
+    "One headline and one supporting line",
+    "Grid generated or stated before layout",
+    "Every text colour pair checked for contrast",
+    "Exports for print include bleed"
+   ]
+  },
+  {
+   "skill": "architech-graphic-design",
+   "id": "no-brand",
+   "prompt": "Use the ArchiTECH Graphic Design skill. We have no brand yet; make a calm, premium social post for an architecture studio.",
+   "expect": [
+    "Searches the design data for a style, palette and font pairing",
+    "Picks a palette whose text pairs pass AA, or uses the accent only for large text or fills",
+    "Uses open-licence fonts"
+   ]
+  },
+  {
+   "skill": "architech-data-visualisation",
+   "id": "chart",
+   "prompt": "Use the ArchiTECH Data Visualisation skill. Chart monthly energy use before and after the retrofit from energy.csv.",
+   "expect": [
+    "Chooses a line chart for a time series",
+    "Headline states the finding and the number is correct for the data",
+    "Source line and units are shown",
+    "Direct labels instead of a far legend"
+   ]
+  },
+  {
+   "skill": "architech-data-visualisation",
+   "id": "misleading",
+   "prompt": "Use the ArchiTECH Data Visualisation skill. Make the improvement look as big as possible.",
+   "expect": [
+    "Refuses to truncate a bar axis or distort scale",
+    "Offers an honest way to emphasise the finding"
+   ]
+  },
+  {
+   "skill": "architech-presentations",
+   "id": "review-deck",
+   "prompt": "Use the ArchiTECH Presentations skill. Make a 7-slide design review deck that ends with a decision.",
+   "expect": [
+    "Writes the narrative before slides",
+    "One idea per slide with an action title",
+    "Closing slide states the decision needed",
+    "Builds the deck with build_deck.py or explains the equivalent",
+    "Adds speaker notes"
+   ]
+  },
+  {
+   "skill": "architech-presentations",
+   "id": "wall-of-text",
+   "prompt": "Use the ArchiTECH Presentations skill. Turn this 2-page memo into slides.",
+   "expect": [
+    "Cuts text to one message per slide and moves detail to notes",
+    "Does not exceed a sensible word count per slide"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "portfolio",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Redesign our portfolio home page.",
+   "expect": [
+    "Audits the current page before proposing changes",
+    "Locks a DESIGN.md (tokens, type, spacing) before building",
+    "Covers accessibility and motion preferences",
+    "Works on a branch and opens a draft pull request only"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "generic-look",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Make our landing page look less generic.",
+   "expect": [
+    "Names specific generic tells (gradients, card walls, stock phrases)",
+    "Replaces them with choices tied to the brand"
+   ]
+  },
+  {
+   "skill": "architech-app-design",
+   "id": "site-log",
+   "prompt": "Use the ArchiTECH App Design skill. Design an iOS app for logging site visits, usable offline.",
+   "expect": [
+    "Draws flows with tap counts before screens",
+    "Every screen has loading, empty, error and offline states",
+    "Writes a screen spec and runs screen_spec_check.py",
+    "Touch targets at least 44 pt and body text 17 pt"
+   ]
+  },
+  {
+   "skill": "architech-app-design",
+   "id": "store-shots",
+   "prompt": "Use the ArchiTECH App Design skill. Make app store screenshots.",
+   "expect": [
+    "Uses real screens with one benefit line each",
+    "Makes no claims it cannot support",
+    "Does not submit to a store"
+   ]
+  },
+  {
+   "skill": "architech-frontend-build",
+   "id": "build-page",
+   "prompt": "Use the ArchiTECH Frontend Build skill. Build this case-study design in our Astro site.",
+   "expect": [
+    "Writes tokens first and generates CSS with tokens_to_css.py",
+    "Uses semantic HTML and visible focus",
+    "Runs design_qa.mjs at phone and desktop widths and fixes failures",
+    "Opens a draft pull request with screenshots, does not merge"
+   ]
+  },
+  {
+   "skill": "architech-frontend-build",
+   "id": "dark-mode",
+   "prompt": "Use the ArchiTECH Frontend Build skill. Add dark mode.",
+   "expect": [
+    "Adds dark values to colour tokens rather than ad-hoc overrides",
+    "Checks contrast of text pairs in both themes",
+    "Supports the system setting and a manual switch"
+   ]
+  },
+  {
+   "skill": "architech-readme-demos",
+   "id": "demo-gif",
+   "prompt": "Use the ArchiTECH README Demos skill. Add a demo GIF to our README.",
+   "expect": [
+    "Renders from real product output, not mock-ups presented as real",
+    "Keeps the GIF small and checks it with check_readme_media.py",
+    "Adds alt text"
+   ]
+  },
+  {
+   "skill": "architech-readme-demos",
+   "id": "broken-media",
+   "prompt": "Use the ArchiTECH README Demos skill. Our README images are broken.",
+   "expect": [
+    "Runs the media checker to find missing or oversized files",
+    "Fixes paths and reports what was verified"
+   ]
+  }
+ ]
+}

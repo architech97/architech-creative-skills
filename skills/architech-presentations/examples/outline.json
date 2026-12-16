@@ -1,0 +1,13 @@
+{
+  "title": "Courtyard house: design review",
+  "theme": "light",
+  "slides": [
+    {"type": "title", "title": "Courtyard house", "subtitle": "Design review, stage 2", "notes": "Thank them for the site visit."},
+    {"type": "statement", "title": "The courtyard brings daylight to every room."},
+    {"type": "image", "title": "Every room opens to the court", "image": "renders/court.png", "caption": "Visualisation from the stage 2 model"},
+    {"type": "numbers", "title": "Smaller footprint, more garden", "items": [["182 m²", "gross internal area"], ["-8%", "cost against scheme A"], ["2", "build phases"]]},
+    {"type": "two-up", "title": "Scheme B keeps the oak", "left": "Scheme A removes the tree to fit the garage.", "right": "Scheme B moves the garage and keeps it."},
+    {"type": "section", "title": "Next steps", "number": "03"},
+    {"type": "closing", "title": "Decision needed: approve scheme B by 30 January."}
+  ]
+}

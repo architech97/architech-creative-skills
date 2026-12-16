@@ -1,0 +1,48 @@
+name: Bug report
+description: A skill misbehaves, a script fails, or a check is wrong
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - architech-video-editor
+        - architech-motion-graphics
+        - architech-explainer-diagrams
+        - architech-3d-animation
+        - architech-2d-3d-render
+        - architech-shot-direction
+        - architech-graphic-design
+        - architech-data-visualisation
+        - architech-presentations
+        - architech-ui-ux-design
+        - architech-app-design
+        - architech-frontend-build
+        - architech-readme-demos
+        - repository or checks
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+      placeholder: the coding agent or tool you used, and its version
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The prompt or command, and the input files if you can share them.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Script output or error
+      render: text

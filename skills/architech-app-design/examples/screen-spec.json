@@ -1,0 +1,15 @@
+{
+  "platform": "ios",
+  "screens": [
+    {
+      "name": "New visit",
+      "states": ["default", "loading", "empty", "error", "offline"],
+      "elements": [
+        {"id": "save", "role": "button", "primary": true, "width": 343, "height": 50, "text_size": 17, "fg": "#ffffff", "bg": "#795333"},
+        {"id": "add-photo", "role": "button", "width": 44, "height": 44, "label": "Add photo"},
+        {"id": "note", "role": "input", "width": 343, "height": 120, "text_size": 17, "fg": "#2a2420", "bg": "#ffffff"},
+        {"id": "hint", "role": "text", "text_size": 13, "fg": "#6f5f57", "bg": "#f3eee6"}
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ description: ArchiTECH UI/UX Design. Design, redesign or audit websites, archite
 
 # ArchiTECH UI/UX Design
 
-The brand is the source of truth, not the tool. Make the next useful action clear and let the real work carry the page; the test for every decision is whether a careful designer, working slowly, would have made it on purpose. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](../../shared/architech-house.md).
+The brand is the source of truth, not the tool. Make the next useful action clear and let the real work carry the page; the test for every decision is whether a careful designer, working slowly, would have made it on purpose. Shared rules on consent, truth, voice, colour and the verification record are in [the house rules](references/architech-house.md).
 
 ## Rules
 
