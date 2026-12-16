@@ -292,3 +292,7 @@ The workflows, templates, examples and graphics are original. The nine craft pas
 MIT for this repository's own text, code and graphics. See [LICENSE](LICENSE).
 
 <p align="center"><sub>Made by ArchiTECH Design. The graphics on this page are plain animated SVG and stay still when your system asks for reduced motion.</sub></p>
+
+<!-- architech-readme-brand -->
+<p align="center"><a href="https://architechdesign.in/"><img src=".github/architech-brand/architech-brass.png" alt="ArchiTECH Design" width="146"></a><br><a href="https://architechdesign.in/">architechdesign.in</a></p>
+<!-- /architech-readme-brand -->
