@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="#the-three-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#motion-and-media-skills">Motion</a> &nbsp;·&nbsp;
   <a href="#see-it-in-motion">Demos</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#try-it">Try it</a> &nbsp;·&nbsp;
@@ -24,6 +25,7 @@ Render, edit and design with evidence at every hand-off.
 - [Choose a skill: 2D/3D Render](skills/architech-2d-3d-render/SKILL.md)
 - [Choose a skill: Video Editor](skills/architech-video-editor/SKILL.md)
 - [Choose a skill: UI/UX Design](skills/architech-ui-ux-design/SKILL.md)
+- [Motion Graphics](skills/architech-motion-graphics/SKILL.md), [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md), [Shot Direction](skills/architech-shot-direction/SKILL.md), [README Demos](skills/architech-readme-demos/SKILL.md)
 - [The three skills](#the-three-skills)
 - [See it in motion](#see-it-in-motion)
 - [Install](#install)
@@ -31,12 +33,12 @@ Render, edit and design with evidence at every hand-off.
 </details>
 <!-- /architech-docs-motion:v1 -->
 
-Three independent [Agent Skills](https://agentskills.io/specification) from ArchiTECH Design, an architecture and design practice. They take a creative brief from source assets to a deliverable someone else can verify, and they share one way of working: the approved design is the source of truth, pictures say what they are, and nothing goes live without the owner's yes.
+Seven independent [Agent Skills](https://agentskills.io/specification) from ArchiTECH Design, an architecture and design practice. They take a creative brief from source assets to a deliverable someone else can verify, Three core skills render, edit and design; four motion and media skills feed them graphics, diagrams, generated shots and demo media. They share one way of working: the approved design is the source of truth, pictures say what they are, and nothing goes live without the owner's yes.
 
 They work with Claude Code, Cursor, Codex and any agent that reads `SKILL.md` folders.
 
 <p align="center">
-  <b>3</b> skills &nbsp;·&nbsp; <b>67</b> prompt templates &nbsp;·&nbsp; <b>10</b> tested helper scripts &nbsp;·&nbsp; <b>1</b> shared rulebook &nbsp;·&nbsp; <b>0</b> trackers
+  <b>7</b> skills &nbsp;·&nbsp; <b>67</b> prompt templates &nbsp;·&nbsp; <b>17</b> tested helper scripts &nbsp;·&nbsp; <b>1</b> shared rulebook &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## The three skills
@@ -61,7 +63,7 @@ They work with Claude Code, Cursor, Codex and any agent that reads `SKILL.md` fo
   </tr>
 </table>
 
-Rules all three share (consent, truth and labelling, voice, colour and type, the verification record, human scale) live once, in [shared/architech-house.md](shared/architech-house.md). Each skill folder also has a README with its requirements and example prompts.
+Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) live once, in [shared/architech-house.md](shared/architech-house.md). Each skill folder also has a README with its requirements and example prompts.
 
 <details>
 <summary><b>Inside 2D/3D Render</b>: 4 references, 3 scripts</summary>
@@ -111,6 +113,44 @@ Rules all three share (consent, truth and labelling, voice, colour and type, the
 
 </details>
 
+## Motion and media skills
+
+| Skill | What it does |
+| --- | --- |
+| [Motion Graphics](skills/architech-motion-graphics/SKILL.md) | Code-made graphics that render the same every time: pen strokes that draw on the spoken word, Lottie overlays, scene transitions, cards and motion-design looks. Two tested helpers and two components. |
+| [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) | Geometry-exact animated diagrams timed to the voice: dimensions and areas, plan to section, load paths, sun angles, setbacks and phasing, with every number computed in the scene. |
+| [Shot Direction](skills/architech-shot-direction/SKILL.md) | Time-coded prompts for generated shots, locks that keep a building or a person exact, video-to-video swaps, moves and restyles from a target frame, and a beat checker. |
+| [README Demos](skills/architech-readme-demos/SKILL.md) | Small, honest demo media for repositories and docs: looping GIFs, animated SVG that respects reduced motion, process breakdowns, and a media checker. |
+
+<details>
+<summary><b>Inside Motion Graphics</b>: 6 references, 3 scripts</summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [frame-driven-animation.md](skills/architech-motion-graphics/references/frame-driven-animation.md) | Interpolate, springs, timing numbers, structure and a determinism checklist |
+| [word-timed-strokes.md](skills/architech-motion-graphics/references/word-timed-strokes.md), [lottie-overlays.md](skills/architech-motion-graphics/references/lottie-overlays.md) | Lines that draw on a word, and Lottie marks played frame by frame |
+| [scene-transitions.md](skills/architech-motion-graphics/references/scene-transitions.md), [style-presets.md](skills/architech-motion-graphics/references/style-presets.md) | Clip-path and scale transitions, a four-part look brief and seven looks |
+| [credits-and-tools.md](skills/architech-motion-graphics/references/credits-and-tools.md) | Tool choice, sources and licences, and the libraries skipped |
+| [word_cues.py](skills/architech-motion-graphics/scripts/word_cues.py), [StrokeWord.tsx](skills/architech-motion-graphics/scripts/StrokeWord.tsx), [LottieCue.tsx](skills/architech-motion-graphics/scripts/LottieCue.tsx) | Word timestamps to a cue table, then the stroke and Lottie components |
+
+</details>
+
+<details>
+<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 6 references, 4 scripts</summary>
+<br>
+
+| File | What it gives the agent |
+| --- | --- |
+| [beat-catalogue.md](skills/architech-explainer-diagrams/references/beat-catalogue.md), [manim-render-and-timing.md](skills/architech-explainer-diagrams/references/manim-render-and-timing.md) | Nine diagram beats with truth checks; vertical setup, timing and rendering |
+| [explainer_beats.py](skills/architech-explainer-diagrams/scripts/explainer_beats.py) | A room-area beat whose labels are computed from the source numbers |
+| [timecoded-prompts.md](skills/architech-shot-direction/references/timecoded-prompts.md), [video-to-video-changes.md](skills/architech-shot-direction/references/video-to-video-changes.md) | Beat-by-beat prompts with locks; swap, move and restyle from a target frame |
+| [beat_prompt.py](skills/architech-shot-direction/scripts/beat_prompt.py) | Checks beat timing and locks, then prints the prompt |
+| [demo-gifs.md](skills/architech-readme-demos/references/demo-gifs.md), [readme-motion.md](skills/architech-readme-demos/references/readme-motion.md) | GIF formats, encoding and budgets; animated SVG that GitHub shows safely |
+| [frames_to_gif.mjs](skills/architech-readme-demos/scripts/frames_to_gif.mjs), [check_readme_media.py](skills/architech-readme-demos/scripts/check_readme_media.py) | Encode a looping GIF, then check sizes, SVG safety and alt text |
+
+</details>
+
 ## See it in motion
 
 <p align="center">
@@ -142,7 +182,7 @@ Rules all three share (consent, truth and labelling, voice, colour and type, the
 
 </details>
 
-Render verifies a still against the source scene. Video Editor takes only that still and its source record into a captioned cut. UI/UX Design places it in a responsive case study with a still fallback and reduced-motion support. Each skill also works alone.
+Render verifies a still against the source scene. Video Editor takes only that still and its source record into a captioned cut. UI/UX Design places it in a responsive case study with a still fallback and reduced-motion support. Motion Graphics and Explainer Diagrams make inserts the Video Editor cuts in, Shot Direction supplies generated clips with their checks, and README Demos turns finished work into repository media. Each skill also works alone.
 
 <details>
 <summary><b>The hand-off, step by step</b></summary>
@@ -238,6 +278,16 @@ what looks generic or off-brand. Don't change anything.
 
 </details>
 
+<details>
+<summary><b>Motion</b>: a pen stroke on the spoken word</summary>
+
+```text
+Use the ArchiTECH Motion Graphics skill. Underline "facade" and circle the window on "light"
+from words.json, as a transparent 1080x1920 overlay. Show me stills at each cue first.
+```
+
+</details>
+
 Tell the assistant the audience, the goal, the source assets or revision, what must not change, and whether you want a plan, a draft, a local test or an export.
 
 ## Principles
@@ -255,11 +305,15 @@ Tell the assistant the audience, the goal, the source assets or revision, what m
 
 ```text
 architech-creative-skills/
-├── shared/architech-house.md        rules all three skills share
+├── shared/architech-house.md        rules every skill shares
 ├── skills/
 │   ├── architech-2d-3d-render/       SKILL.md, 4 references, 3 scripts
 │   ├── architech-video-editor/       SKILL.md, 11 references, 7 scripts
-│   └── architech-ui-ux-design/       SKILL.md, 9 references
+│   ├── architech-ui-ux-design/       SKILL.md, 9 references
+│   ├── architech-motion-graphics/    SKILL.md, 6 references, 3 scripts
+│   ├── architech-explainer-diagrams/ SKILL.md, 2 references, 1 script
+│   ├── architech-shot-direction/     SKILL.md, 2 references, 1 script
+│   └── architech-readme-demos/       SKILL.md, 2 references, 2 scripts
 ├── scripts/
 │   ├── check_bundle.py              static checks, including a no-repeat check
 │   └── build_skill_zips.py          self-contained zips in dist/
@@ -310,7 +364,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Credits
 
-The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. Third-party tools and references keep their own licences, listed in each skill. No private files, client or employer work, media, fonts or component code are included.
+The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 

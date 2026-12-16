@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate the structure of this bundle without loading code or using a network.
 
-Checks: the three skill folders, SKILL.md frontmatter, that every reference is
+Checks: the skill folders, SKILL.md frontmatter, that every reference is
 linked and every script named in its SKILL.md, that every SKILL.md links the shared house rules,
 that local Markdown links resolve, and that no substantial line of guidance
 appears in more than one place.
@@ -12,7 +12,11 @@ from collections import defaultdict
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = {"architech-video-editor", "architech-2d-3d-render", "architech-ui-ux-design"}
+NAMES = {
+    "architech-video-editor", "architech-2d-3d-render", "architech-ui-ux-design",
+    "architech-motion-graphics", "architech-explainer-diagrams", "architech-readme-demos",
+    "architech-shot-direction",
+}
 SHARED = "../../shared/architech-house.md"
 MIN_DUP = 60  # characters; shorter lines (labels, table headers) may repeat
 directory = ROOT / "skills"
@@ -83,5 +87,5 @@ for key, where in dups.items():
 
 if issues:
     raise SystemExit("\n".join(issues))
-print(f"PASS: 3 skills, metadata, references, shared rules, local links, "
+print(f"PASS: {len(NAMES)} skills, metadata, references, shared rules, local links, "
       f"and no repeated lines across {len(pages)} Markdown files.")
