@@ -2,6 +2,18 @@
 
 This review covers the 35 skill documents in the shared shortlist: 22 upstream skill entrypoints and 13 ArchiTECH specialists. It compares their decision rules and relevant supporting documentation. It is not a security certification, runtime benchmark or review of the entire UI Skills directory. Upstream installers, hooks, services and example code were not run. No upstream text, code, themes or assets were imported for this update; existing Unslop attribution remains in the UI/UX skill.
 
+## Find a reference by job
+
+| Job | References to reach for |
+| --- | --- |
+| Web design and art direction | Frontend Design, Taste Design and Copywriting, Hallmark, Unslop |
+| UI/UX review and access | Improve UI, Baseline UI, Fixing Accessibility, Impeccable |
+| Frontend implementation | Tabler for standalone icons; 21st Build and Review or Astryx only when they fit the approved stack |
+| Exploration and design comparisons | 21st Explore and Reference; use findings as inspiration, not as a reason to add a service |
+| Motion and performance | Emil’s four motion skills, Fixing Motion Performance |
+| Diagrams and linework | Anatomy for technical explanations, Hairline Create/Adopt for accents |
+| Video, rendering, graphics and presentation | Use the [ArchiTECH specialists](../README.md#all-skills). The external shortlist is mainly web/UI; it does not replace these workflows. |
+
 ## Upstream sources and the decision
 
 | Source | Entries reviewed | Keep in ArchiTECH | Leave out of the default path |

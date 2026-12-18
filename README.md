@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/hero-demo.svg" width="100%" alt="Animated loop: the ArchiTECH Creative Skills title, then real outputs made by the pack's own scripts (a line chart, two generated slides, two camera-path plans and word-timed motion frames), then a grid of the 13 skills and the one-line install command.">
+  <img src="assets/hero-demo.svg" width="100%" alt="Animated loop: the ArchiTECH Creative Skills title, then real outputs made by the pack's own scripts (a line chart, two generated slides, two camera-path plans and word-timed motion frames), then a grid of the original 13 specialist skills and the one-line install command.">
 </p>
 
 <h1 align="center">ArchiTECH Creative Skills</h1>
 
-<p align="center"><b>One open pack of design skills for AI agents: video, motion, 3D, rendering, graphics, charts, slides, UI, apps and frontend.</b><br>Every skill ships with tested scripts, worked examples and a check before anything is called done.</p>
+<p align="center"><b>One open pack of design skills for AI agents: video, motion, 3D, rendering, graphics, charts, slides, UI, apps and frontend.</b><br>The pack includes tested helpers and worked examples, with checks tailored to each job.</p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
@@ -30,24 +30,63 @@ npx skills add architech97/architech-creative-skills
 
 ## All skills
 
-Start with [ArchiTECH Creative](skills/architech-creative/SKILL.md) for a mixed brief or an end-to-end project. For a single job, go straight to one of the thirteen specialist [Agent Skills](https://agentskills.io/specification). Each folder can be installed separately.
+Start with [ArchiTECH Creative](skills/architech-creative/SKILL.md) for a mixed brief or an end-to-end project. For a single job, go straight to one of the thirteen specialist [Agent Skills](https://agentskills.io/specification). Each folder can be installed separately. [See how the shared design tools fit these categories](docs/design-skill-review.md#find-a-reference-by-job).
 
-| Area | Skill | Use it when you want | Tested helpers |
-| --- | --- | --- | --- |
-| Start here | [ArchiTECH Creative](skills/architech-creative/SKILL.md) | Route a mixed creative brief, carry evidence between stages, and choose what to test | Routes and review methods |
-| Video | [Video Editor](skills/architech-video-editor/SKILL.md) | Narrated reels, Shorts, explainers and walkthroughs cut to the words, with captions, doodles, sound and exports | Speech QA, captions, loudness, delivery |
-| Motion | [Motion Graphics](skills/architech-motion-graphics/SKILL.md) | Code-made titles, pen strokes on the spoken word, Lottie overlays and transitions | Word cues, Remotion components |
-| Motion | [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) | Animated diagrams where every number is computed: areas, sections, sun angles, phasing | Manim beats |
-| 3D | [3D Animation](skills/architech-3d-animation/SKILL.md) | Fly-throughs, orbits, turntables, exploded and build sequences | Camera paths, Blender turntable |
-| 3D | [2D/3D Render](skills/architech-2d-3d-render/SKILL.md) | Faithful photoreal renders, rendered drawings and boards from a model or drawing | Side-by-side QA, headless Blender |
-| Generated media | [Shot Direction](skills/architech-shot-direction/SKILL.md) | Time-coded prompts for generated shots that keep a building or a person exact | Beat checker |
-| Graphics | [Graphic Design](skills/architech-graphic-design/SKILL.md) | Posters, social posts, covers, brand marks and icon sets | Contrast and type scale, grids, style and palette search |
-| Graphics | [Data Visualisation](skills/architech-data-visualisation/SKILL.md) | Honest charts and infographics with a headline that states the finding | CSV to SVG charts |
-| Slides | [Presentations](skills/architech-presentations/SKILL.md) | Pitch, review and lecture decks with one idea per slide | Outline to PPTX |
-| Web | [UI/UX Design](skills/architech-ui-ux-design/SKILL.md) | Sites and portfolios that look designed on purpose, audit first | Nine craft passes, DESIGN.md |
-| Apps | [App Design](skills/architech-app-design/SKILL.md) | Mobile flows and screens that feel native and cover every state | Screen-spec linter |
-| Web | [Frontend Build](skills/architech-frontend-build/SKILL.md) | Approved designs built as accessible, fast code with tokens and dark mode | Tokens to CSS, headless design QA |
-| Docs | [README Demos](skills/architech-readme-demos/SKILL.md) | Small, honest demo GIFs and animated SVG for repositories | Media checker, GIF encoder |
+**Browse by job:** [Web design](#web-design) · [UI/UX and app design](#uiux-and-app-design) · [Frontend development](#frontend-development) · [Video editing and shot direction](#video-editing-and-shot-direction) · [Architectural rendering and 3D animation](#architectural-rendering-and-3d-animation) · [Motion graphics and technical diagrams](#motion-graphics-and-technical-diagrams) · [Graphic design, data and presentations](#graphic-design-data-and-presentations) · [GitHub and documentation](#github-and-documentation)
+
+### Web design
+
+Structure and present a site or portfolio before deciding how to implement it.
+
+- [UI/UX Design](skills/architech-ui-ux-design/SKILL.md): Website layouts, portfolio case studies, art direction and design systems.
+
+### UI/UX and app design
+
+Work out the flow, states and accessibility. The web and app skills meet here, but neither replaces frontend implementation.
+
+- [App Design](skills/architech-app-design/SKILL.md): Native-style mobile and tablet screens, navigation and recovery states.
+- For web interaction audits, use [UI/UX Design again](skills/architech-ui-ux-design/SKILL.md): keyboard, touch, focus, responsive layout and behaviour.
+
+### Frontend development
+
+Build or fix the approved design in the project’s existing stack.
+
+- [Frontend Build](skills/architech-frontend-build/SKILL.md): Responsive HTML/CSS or framework work, tokens and browser QA.
+
+### Video editing and shot direction
+
+Separate the final cut from the creation of individual shots.
+
+- [Video Editor](skills/architech-video-editor/SKILL.md): Cuts, pacing, narration, captions, sound and delivery.
+- [Shot Direction](skills/architech-shot-direction/SKILL.md): Time-coded shot prompts, continuity, camera and identity controls.
+
+### Architectural rendering and 3D animation
+
+Keep stills and camera movement grounded in the source model.
+
+- [2D/3D Render](skills/architech-2d-3d-render/SKILL.md): Faithful 2D drawings, architectural stills and photoreal renders.
+- [3D Animation](skills/architech-3d-animation/SKILL.md): Fly-throughs, orbits, exploded views and staged builds.
+
+### Motion graphics and technical diagrams
+
+Choose graphics for a timed visual cue, and diagrams to explain how something works.
+
+- [Motion Graphics](skills/architech-motion-graphics/SKILL.md): Animated titles, pen strokes, transitions and overlays.
+- [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md): Timed plans, sections, dimensions and geometry-driven explainers.
+
+### Graphic design, data and presentations
+
+Match the format to the message: a graphic, a chart or a talk.
+
+- [Graphic Design](skills/architech-graphic-design/SKILL.md): Posters, covers, carousels, brand graphics and icons.
+- [Data Visualisation](skills/architech-data-visualisation/SKILL.md): Charts, comparison figures and annotated data.
+- [Presentations](skills/architech-presentations/SKILL.md): Editable pitch, review and lecture decks.
+
+### GitHub and documentation
+
+Show a real workflow without bloating the README.
+
+- [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
   <b>14</b> skills &nbsp;·&nbsp; <b>53</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
