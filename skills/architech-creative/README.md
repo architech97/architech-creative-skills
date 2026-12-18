@@ -12,3 +12,5 @@ A fictional studio has a plan and a model for a stair landing. It asks for a det
 4. Handoff identifies the draft artifacts, source revision, rights, provenance, checks and any unresolved measurements. Nothing posts or deploys.
 
 With only this entry skill installed, the brief, route, checks and draft handoff can still be prepared. A missing renderer or source drawing remains a named blocker, not a generated substitute.
+
+For multiple deliverables, record and check the exact package with the [production handoff guide](references/production-handoff.md). This checks declared files and records, not actual release approval.

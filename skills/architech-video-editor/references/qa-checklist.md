@@ -7,9 +7,9 @@ Run it on the exact export before anything goes for review, and again after ever
 - [ ] Lip-sync matches the exact line; the line isn't cut off; pronunciation as planned.
 - [ ] Face, hair and grooming match the reference; no morphing, extra fingers, extra people or flicker.
 - [ ] Human scale believable against doors, steps and props; camera height and perspective consistent.
-- [ ] Environment and outfit not repeated from another shot in the same video.
+- [ ] Environment, wardrobe and props match across a continuous scene; changes follow a visible story reason.
 - [ ] Architecture clips: towers, bays, windows, straight lines and tracery match the source render frame by frame.
-- [ ] No watermark, stray text or logo; background sharp.
+- [ ] No stray text or unauthorized logo; required provider marks and disclosures stay intact.
 
 ## 1. Whole cut, watched at 1.0×
 
@@ -35,12 +35,14 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 - [ ] Every caption, label and doodle note proofread, mid-animation and finished.
 - [ ] Counters and numbers land on the correct final value and hold long enough to read.
 
+- [ ] For embedded or instructional media, verify the actual selectable caption track in the target player when supported. Include speaker changes and meaningful sound cues; provide a transcript or description when the content requires it.
+
 ## 4. Visuals
 
 - [ ] Contact sheet reviewed (`scripts/contact_sheet.sh final.mp4 sheet.jpg 1`), plus stills at each cut and transition.
 - [ ] Backgrounds sharp; whips are smooth horizontal smears on stills at start, middle and end, never ghost copies.
 - [ ] Doodles timed to their words, clear of faces, captions and UI text, readable on light and dark scenes; at most one or two at a time.
-- [ ] No watermark in any frame, all four corners and edges checked.
+- [ ] Check all four corners and edges for stray overlays; never remove required provider provenance.
 - [ ] Colour consistent between shots; skin tones natural; playback at natural speed.
 - [ ] First and last frames intended; no black or frozen frames; nothing cut off on the last frame.
 
@@ -49,6 +51,7 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 - [ ] About -14 LUFS integrated, true peak at or below -1 dBTP, measured on the encoded file (`scripts/loudness_check.sh`).
 - [ ] Music and effects under the voice; no effect masks a word; the ending fades cleanly.
 - [ ] Every music and sound licence recorded.
+- [ ] Listen to the encoded master on representative stereo and mono or a phone if available; mark unverified playback honestly.
 
 ## 6. Deliverables
 

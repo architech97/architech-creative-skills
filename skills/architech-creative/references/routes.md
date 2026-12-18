@@ -16,6 +16,10 @@
 | Implement a defined design | ArchiTECH Frontend Build | Approved behavior, current stack, responsive implementation and tested states |
 | Maintainable README demo | ArchiTECH README Demos | Verified feature recording or labeled schematic, alt text, poster and compressed asset |
 
+For editorial reports, books, spec sheets or print PDFs, use the entry skill’s [document workflow](production-handoff.md#reports-booklets-and-print) directly. Presentations is for talks, not a required document tool.
+
+For a playable walkthrough, use 3D Animation for the camera/model stage and Frontend Build for an authorized interactive wrapper. Verify real controls in the destination viewer; a video of a walkthrough is not an interactive walkthrough. For an audio-only review or a caption/transcript deliverable, use the Video Editor's speech and sound checks without forcing a video export.
+
 ## Three common chains
 
 - **Model → render → film → case study:** use a persistent camera or documented viewpoint. Approve identity and landmarks before cutting; carry labels and the source record into the site. Use a diagram only to explain something the render cannot show.

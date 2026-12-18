@@ -1,0 +1,25 @@
+{
+  "schema": "architech-handoff-1",
+  "project": "Fictional landing study",
+  "revision": "r01",
+  "intended_use": "Local review fixture",
+  "artifacts": [
+    {
+      "id": "landing-note",
+      "path": "sample-note.txt",
+      "sha256": "cb065ee4a1f5b82925abb0183f9df2cd48de3b08bae401b9b2223be111e1719f",
+      "source_revision": "fixture-r01",
+      "role": "schematic caption",
+      "provenance": "original synthetic text; no dimensional claims",
+      "rights": "cleared-for-scope"
+    }
+  ],
+  "checks": [
+    {
+      "name": "caption states limitations",
+      "status": "pass",
+      "required": true,
+      "evidence": "sample-note.txt: line 1"
+    }
+  ]
+}

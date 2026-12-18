@@ -9,7 +9,7 @@
 <p align="center">
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
   <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
-  <img alt="32 helper scripts" src="https://img.shields.io/badge/helper%20scripts-32-2a2420">
+  <img alt="33 helper scripts" src="https://img.shields.io/badge/helper%20scripts-33-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills standard" src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-795333"></a>
 </p>
 
@@ -30,7 +30,7 @@ npx skills add architech97/architech-creative-skills
 
 ## All skills
 
-Start with [ArchiTECH Creative](skills/architech-creative/SKILL.md) for a mixed brief or an end-to-end project. For a single job, go straight to one of the thirteen specialist [Agent Skills](https://agentskills.io/specification). Each folder can be installed separately. [See how the shared design tools fit these categories](docs/design-skill-review.md#find-a-reference-by-job).
+Start with [ArchiTECH Creative](skills/architech-creative/SKILL.md) for a mixed brief or an end-to-end project. For a single job, go straight to one of the thirteen specialist [Agent Skills](https://agentskills.io/specification). Each folder can be installed separately. For work that spans apps, use the [production handoff guide](skills/architech-creative/references/production-handoff.md) to check the exact files and record what opens, renders or plays correctly. [See how the shared design tools fit these categories](docs/design-skill-review.md#find-a-reference-by-job).
 
 **Browse by job:** [Web design](#web-design) · [UI/UX and app design](#uiux-and-app-design) · [Frontend development](#frontend-development) · [Video editing and shot direction](#video-editing-and-shot-direction) · [Architectural rendering and 3D animation](#architectural-rendering-and-3d-animation) · [Motion graphics and technical diagrams](#motion-graphics-and-technical-diagrams) · [Graphic design, data and presentations](#graphic-design-data-and-presentations) · [GitHub and documentation](#github-and-documentation)
 
@@ -81,6 +81,7 @@ Match the format to the message: a graphic, a chart or a talk.
 - [Graphic Design](skills/architech-graphic-design/SKILL.md): Posters, covers, carousels, brand graphics and icons.
 - [Data Visualisation](skills/architech-data-visualisation/SKILL.md): Charts, comparison figures and annotated data.
 - [Presentations](skills/architech-presentations/SKILL.md): Editable pitch, review and lecture decks.
+- [Reports, booklets and print](skills/architech-creative/references/production-handoff.md#reports-booklets-and-print): An ArchiTECH Creative workflow for editable documents and checked PDFs.
 
 ### GitHub and documentation
 
@@ -89,7 +90,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>53</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>54</b> references &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack

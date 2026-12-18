@@ -31,6 +31,9 @@ def main():
     g = os.path.join(SK, "architech-graphic-design", "scripts")
     checks = [
         ("bundle check", [py, os.path.join(ROOT, "scripts", "check_bundle.py")], 0, "PASS", None),
+        ("creative handoff QA", [py, os.path.join(SK, "architech-creative", "scripts", "check_handoff.py"),
+                                os.path.join(SK, "architech-creative", "examples"),
+                                os.path.join(SK, "architech-creative", "examples", "handoff.json"), "--qa-gate"], 0, "PASS", None),
         ("contrast pass", [py, os.path.join(g, "palette_check.py"), "--pair", "fg=#2a2420:bg=#f3eee6"], 0, None, None),
         ("contrast fail detected", [py, os.path.join(g, "palette_check.py"), "--pair", "fg=#c9a36a:bg=#f3eee6"], 1, None, None),
         ("layout grid", [py, os.path.join(g, "layout_grid.py"), "story", "--out", os.path.join(out, "grid.svg")], 0, None, None),

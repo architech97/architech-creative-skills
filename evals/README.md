@@ -11,6 +11,8 @@ CHROME_PATH=/path/to/chrome python3 evals/run_smoke.py   # also run the design Q
 
 Runs representative helper checks on the examples bundled in the skills and compares exit codes and key output. Checks whose tools are missing (python-pptx, Node, Playwright) are skipped and reported as skipped.
 
+The dependency-free handoff checker has its own local success and failure tests: `python3 evals/test_handoff.py`.
+
 ## Behaviour evals (scored)
 
 [evals.json](evals.json) lists at least two prompts per skill, each with the behaviour a good answer shows. Give the prompt to an agent with the skill installed, then mark each expected check as pass or fail, by hand or with your own grader. A skill change should not lower its score.

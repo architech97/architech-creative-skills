@@ -51,3 +51,20 @@ This review covers the 35 skill documents in the shared shortlist: 22 upstream s
 | README Demos | Capture a verifiable feature and make its reduced-motion and still versions readable. |
 
 [ArchiTECH Creative](../skills/architech-creative/SKILL.md) connects these responsibilities when the brief crosses them. It does not replace them, install tools, or count a scenario as passed before it has been tested.
+
+## Adjacent production projects
+
+The second pass looked beyond UI prompting. These projects and standards informed the new handoff checks; none is required to use the pack.
+
+| Primary source | What changes in our workflow |
+| --- | --- |
+| [OpenTimelineIO time ranges](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/docs/tutorials/time-ranges.md) | Keep source selection separate from edit placement and verify the recipient's reopened timeline, not only the final MP4. |
+| [OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO) and [OpenEXR](https://github.com/AcademySoftwareFoundation/openexr) | Record the color transform and alpha convention through render, composite and output when those steps apply. |
+| [Khronos glTF Validator](https://github.com/KhronosGroup/glTF-Validator) and [glTF Asset Auditor](https://github.com/KhronosGroup/gltf-asset-auditor) | Separate file validity and resource budgets from real interaction in the target viewer. |
+| [BAVC QCTools](https://github.com/bavc/qctools) and [W3C accessible media](https://www.w3.org/WAI/media/av/) | Numeric checks complement listening and playback; captions for a web player may need speaker and meaningful sound cues, separately from a social overlay. |
+| [Anthropic PPTX skill](https://github.com/anthropics/skills/tree/main/skills/pptx) and [Slidev exports](https://sli.dev/guide/exporting) | Review content and presentation separately; open the delivered deck and confirm intended editability and reveal states. |
+| [Library of Congress BagIt implementation](https://github.com/LibraryOfCongress/bagit-python) | Record payload paths and hashes. The ArchiTECH checker is intentionally smaller and is not a BagIt implementation. |
+| [HyperFrames composition format](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/format.md) | Inspect scene boundaries and audio ownership separately from a good frame preview. |
+| [Vega-Lite scale resolution](https://github.com/vega/vega-lite/blob/main/site/docs/composition/resolve.md) and [WAI complex images](https://www.w3.org/WAI/tutorials/images/complex/) | Compare like with like across panels and provide a textual finding plus accessible values. |
+| [Typst accessibility guide](https://typst.app/docs/guides/accessibility/) and [Anthropic DOCX skill](https://github.com/anthropics/skills/tree/main/skills/docx) | Treat editable documents, reading order and final PDF as their own deliverable, not a variant of slides. |
+| [RO-Crate](https://github.com/ResearchObject/ro-crate) and [C2PA explainer](https://spec.c2pa.org/specifications/specifications/2.3/explainer/Explainer.html) | Track source-to-derivative lineage without assuming hashes or credentials establish truth. |
