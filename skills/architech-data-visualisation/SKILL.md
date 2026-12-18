@@ -26,7 +26,7 @@ A chart answers one question. If the reader can't say the answer in a sentence a
 6. **Check** with [honest-charts.md](references/honest-charts.md): scales, labels, contrast, colour-blind safety, phone readability (view at 360 px wide), and a text alternative.
 7. **Hand off** the chart (SVG and PNG), the data file, the source and the verification record.
 
-Use the bundled chart helper only with complete finite numeric data. Its line chart spaces rows equally (not by elapsed time), and its bar modes use one series. Use a time-aware or grouped-bar renderer for irregular dates or multiple bar series; preserve missing values as missing, never turn them into zero to satisfy a tool.
+Use the bundled chart helper only with complete finite numeric data. Use `--x-axis date` for line charts with strictly increasing ISO calendar dates; without it, rows are equally spaced categories. Bar modes accept one series and reject extra columns. Use a renderer that supports gaps or grouped bars when needed; never turn missing data into zero to satisfy a tool.
 
 ## Helper
 
