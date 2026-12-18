@@ -4,14 +4,14 @@
     "name": "ArchiTECH Design"
   },
   "metadata": {
-    "description": "Thirteen design skills for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
+    "description": "One creative entry point with thirteen design specialists for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "architech-creative-skills",
       "source": "./",
-      "description": "Thirteen design skills for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
+      "description": "One creative entry point with thirteen design specialists for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
       "version": "1.0.0",
       "author": {
         "name": "ArchiTECH Design"
@@ -33,6 +33,7 @@
       "category": "design",
       "strict": false,
       "skills": [
+        "./skills/architech-creative",
         "./skills/architech-2d-3d-render",
         "./skills/architech-3d-animation",
         "./skills/architech-app-design",

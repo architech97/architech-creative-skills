@@ -1,6 +1,6 @@
 # Anti-"AI slop" audit
 
-An audit finds what makes a page look generic, generated or off-brand, and proposes fixes. **An audit changes nothing.** It ends with a report and a question: which findings should be fixed?
+An audit finds what makes a page look generic, generated or off-brand, and proposes fixes. **An audit changes nothing.** A standalone audit ends with a report; no edits are implied.
 
 > The nine craft passes below (spacing, colour, icons, copy, type, layout, details, visuals, motion) are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They are rewritten here and extended with brand-conformance, content and honesty checks. Some of Unslop's general advice (for example against italics or uppercase labels) is treated as a default that yields to a locked brand.
 
@@ -164,4 +164,4 @@ Baseline: <screenshots list, viewports>
 
 Severity: **high** = broken, inaccessible, off-brand or misleading; **medium** = visibly unpolished; **low** = minor refinement. Rough scale by tells per page: 0-3 polish in place; 4-8 restyle in one pass per concern; 9 or more needs a new structure that keeps all the content. After fixing, re-run and report before and after counts on the same pages.
 
-End with: "Which findings should I fix?" Then wait.
+In audit-only mode, stop after the report. For a separately requested fix, proceed only within that scope; keep unrelated recommendations as proposals.

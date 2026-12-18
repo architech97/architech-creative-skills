@@ -9,11 +9,11 @@ python3 evals/run_smoke.py            # from the repository root
 CHROME_PATH=/path/to/chrome python3 evals/run_smoke.py   # also run the design QA check with an installed Chrome
 ```
 
-Runs every helper script on the examples bundled in the skills and compares exit codes and key output. Checks whose tools are missing (python-pptx, Node, Playwright) are skipped and reported as skipped.
+Runs representative helper checks on the examples bundled in the skills and compares exit codes and key output. Checks whose tools are missing (python-pptx, Node, Playwright) are skipped and reported as skipped.
 
 ## Behaviour evals (scored)
 
-[evals.json](evals.json) lists two prompts per skill, each with the behaviour a good answer shows. Give the prompt to an agent with the skill installed, then mark each expected check as pass or fail, by hand or with your own grader. A skill change should not lower its score.
+[evals.json](evals.json) lists at least two prompts per skill, each with the behaviour a good answer shows. Give the prompt to an agent with the skill installed, then mark each expected check as pass or fail, by hand or with your own grader. A skill change should not lower its score.
 
 | Field | Meaning |
 | --- | --- |

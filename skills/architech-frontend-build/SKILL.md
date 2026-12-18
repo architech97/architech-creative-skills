@@ -19,7 +19,7 @@ The design is the spec, the tokens are the contract, and the browser is the judg
 ## Workflow
 
 1. **Read the design.** List pages, components, states and breakpoints; note anything ambiguous and ask once with the list.
-2. **Tokens.** Write `tokens.json` from the design (format in [tokens-and-components.md](references/tokens-and-components.md)) and run `scripts/tokens_to_css.py`. It writes CSS custom properties for light and dark and fails on any text pair under 4.5:1.
+2. **Tokens.** Reuse the project’s existing tokens. For an approved new token set, use the format in [tokens-and-components.md](references/tokens-and-components.md) and `scripts/tokens_to_css.py` to generate CSS and check declared contrast pairs. Do not introduce a parallel theme just to run the helper.
 3. **Primitives,** then components, then pages: type and layout primitives, buttons and inputs, cards and navigation, then sections.
 4. **Responsive.** Fluid type with `clamp()`, container-aware components, images with `srcset` and set dimensions.
 5. **Motion.** Only transform and opacity, durations from tokens, and a `prefers-reduced-motion` path for everything.

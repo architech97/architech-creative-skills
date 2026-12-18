@@ -15,6 +15,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = {
+    "architech-creative",
     "architech-video-editor",
     "architech-2d-3d-render",
     "architech-ui-ux-design",

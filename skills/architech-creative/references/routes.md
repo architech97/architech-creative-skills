@@ -1,0 +1,25 @@
+# Route by the deliverable, not the tool
+
+| The work needs | Lead specialist | Hand off or verify |
+| --- | --- | --- |
+| Faithful still, clay render or rendered drawing | ArchiTECH 2D/3D Render | Source revision, camera, material/geometry locks and a checked image pair |
+| Governed camera motion, orbit, exploded or build sequence | ArchiTECH 3D Animation | Scale, path, clipping checks, frame rate and review clip |
+| Generated shot that must match a model or person | ArchiTECH Shot Direction | Approved control image, identity locks, time-coded beats, provenance and failed-shot notes |
+| Final cut, captions and mix | ArchiTECH Video Editor | Approved footage, timed narration, captions, audio/visual checks and a named review export |
+| Animated titles, line reveals or overlays | ArchiTECH Motion Graphics | Cues, safe areas, alpha or integration instructions |
+| Animated dimension, section or mechanism insert | ArchiTECH Explainer Diagrams | One source set for labels and geometry; timed clip; disclose schematic views |
+| Poster, cover, graphic identity or carousel | ArchiTECH Graphic Design | Legibility, intended format and editable source |
+| Chart or decision figure built from data | ArchiTECH Data Visualisation | Source, units, sample or denominator, rounding and meaningful labels |
+| Deck or in-person talk | ArchiTECH Presentations | Decision or thesis, editable slides, speaker cues and projection check |
+| Mobile workflow or app screen spec | ArchiTECH App Design | Complete flow with empty, loading, error and recovery states |
+| Website, layout, design system or read-only visual review | ArchiTECH UI/UX Design | Current DESIGN.md, affected route and task, evidence and scoped decisions |
+| Implement a defined design | ArchiTECH Frontend Build | Approved behavior, current stack, responsive implementation and tested states |
+| Maintainable README demo | ArchiTECH README Demos | Verified feature recording or labeled schematic, alt text, poster and compressed asset |
+
+## Three common chains
+
+- **Model → render → film → case study:** use a persistent camera or documented viewpoint. Approve identity and landmarks before cutting; carry labels and the source record into the site. Use a diagram only to explain something the render cannot show.
+- **Audit → draft implementation:** reproduce one broken task on the real surface; note shared components that must stay untouched. Use UI/UX for diagnosis and Frontend Build for implementation. Leave unrelated audit findings as proposals.
+- **Workflow → deck or README:** use a real example with representative sample data. Verify the result shown, distinguish a prototype from production, and keep a readable still for anyone who cannot play the motion.
+
+At every handoff name the owner of the next decision. A still, an animation and a mock-up do not turn a reference model into fabrication documentation or prove a live product exists.

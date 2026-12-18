@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Smoke-test the pack's helper scripts on the bundled examples.
+"""Smoke-test representative helper workflows on the bundled examples.
 
     python3 evals/run_smoke.py            # from the repository root
     python3 evals/run_smoke.py --keep     # keep outputs in evals/out/

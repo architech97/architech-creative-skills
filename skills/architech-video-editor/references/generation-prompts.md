@@ -1,9 +1,9 @@
 # Generation prompts: avatar, B-roll and architecture clips
 
-Works with any text-to-video, image-to-video or avatar generator. Attach the same approved reference image of the presenter to every avatar shot. Generate each clip at the generator's **maximum clip length**, then trim in the edit; fix small audio slips in the edit instead of regenerating.
+Works with any text-to-video, image-to-video or avatar generator. Attach the same approved reference image of the presenter to every avatar shot. Use the shortest supported duration that covers the approved shot and its edit handles. Verify the quote before generating; fix small audio slips in the edit instead of spending on an unnecessary rerun.
 
 ## Before generating: continuity sheet
-List every avatar shot and fill this in. Reject any plan with a repeated environment or outfit.
+List every avatar shot and fill this in. Mark which shots belong to the same continuous scene.
 
 | Shot | Line spoken | Environment | Outfit | Accessories | Camera | Scale check done? |
 |---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ List every avatar shot and fill this in. Reject any plan with a repeated environ
 | A2 ... | ... | observation deck over a site | mustard knit polo, navy chinos | watch | locked-off | yes/no |
 
 Rules:
-- **Never repeat an environment or an outfit** within one video.
+- **Preserve continuity within scenes.** Keep setting, wardrobe and held objects consistent unless the story shows why they change. Distinct chapters may use distinct settings.
 - **Smart-casual, matched to the setting:** tee or henley on the street; plain shirt with rolled sleeves in the office; linen shirt or polo on a terrace or outdoors. No blazers unless the brand asks.
 - **Hair neatly groomed**, as in the reference image.
 - Premium, natural, believable backgrounds: street, bridge, home, terrace, office, living room, studio, cultural or architectural spaces.
@@ -34,7 +34,7 @@ Scale: realistic human proportions; the presenter is correctly sized against [do
 Background sharp and in focus, deep depth of field, no background blur, no bokeh.
 [Lighting: one clear natural source], realistic skin texture with visible pores, natural colour grading.
 Accurate lip sync to the line. Natural relaxed movement, no robotic motion.
-Vertical 9:16, [max clip length] seconds.
+Vertical 9:16, [approved shot duration] seconds.
 No on-screen text, captions, logos or watermarks. No background music. No other people in frame.
 ```
 Add pronunciation notes in the prompt when needed, e.g. "saying 'BIM' as one word, rhyming with 'him'".
@@ -56,7 +56,7 @@ Avoid: plastic or waxy skin, airbrushed skin, stiff or robotic movement, face mo
 [SUBJECT / PLACE], [action or change over time]. Camera: [slow dolly / crane / slider / orbit], [speed].
 Scale cues: [people, doors, cars or furniture] at realistic size for reference.
 Sharp throughout, deep focus, natural light from [source], natural colour.
-Vertical 9:16 (or 16:9 if it will be cropped), [max clip length] seconds.
+Vertical 9:16 (or 16:9 if it will be cropped), [approved shot duration] seconds.
 No text, logos or watermarks. No sudden blur, no warped geometry, no morphing objects.
 ```
 Architecture B-roll ideas: drawing lines on a plan becoming a model, a site at golden hour, a studio desk with drawings and a laptop, a facade detail in raking light, a slow walk through a finished interior. For a specific building, use the architecture clips below instead.

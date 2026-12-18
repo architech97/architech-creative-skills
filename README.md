@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
-  <img alt="13 skills" src="https://img.shields.io/badge/skills-13-2a2420">
+  <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
   <img alt="32 helper scripts" src="https://img.shields.io/badge/helper%20scripts-32-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills standard" src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-795333"></a>
 </p>
@@ -30,10 +30,11 @@ npx skills add architech97/architech-creative-skills
 
 ## All skills
 
-Thirteen independent [Agent Skills](https://agentskills.io/specification) from ArchiTECH Design, an architecture and design practice. Install all of them or only the ones you need; each folder carries everything it uses.
+Start with [ArchiTECH Creative](skills/architech-creative/SKILL.md) for a mixed brief or an end-to-end project. For a single job, go straight to one of the thirteen specialist [Agent Skills](https://agentskills.io/specification). Each folder can be installed separately.
 
 | Area | Skill | Use it when you want | Tested helpers |
 | --- | --- | --- | --- |
+| Start here | [ArchiTECH Creative](skills/architech-creative/SKILL.md) | Route a mixed creative brief, carry evidence between stages, and choose what to test | Routes and review methods |
 | Video | [Video Editor](skills/architech-video-editor/SKILL.md) | Narrated reels, Shorts, explainers and walkthroughs cut to the words, with captions, doodles, sound and exports | Speech QA, captions, loudness, delivery |
 | Motion | [Motion Graphics](skills/architech-motion-graphics/SKILL.md) | Code-made titles, pen strokes on the spoken word, Lottie overlays and transitions | Word cues, Remotion components |
 | Motion | [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) | Animated diagrams where every number is computed: areas, sections, sun angles, phasing | Manim beats |
@@ -49,7 +50,7 @@ Thirteen independent [Agent Skills](https://agentskills.io/specification) from A
 | Docs | [README Demos](skills/architech-readme-demos/SKILL.md) | Small, honest demo GIFs and animated SVG for repositories | Media checker, GIF encoder |
 
 <p align="center">
-  <b>13</b> skills &nbsp;·&nbsp; <b>51</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>29</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>53</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -474,7 +475,7 @@ Tell the assistant the audience, the goal, the source assets or revision, what m
 ```text
 architech-creative-skills/
 ├── shared/architech-house.md          rules every skill shares (copied into each skill)
-├── skills/                            13 self-contained skills
+├── skills/                            14 self-contained skills
 │   ├── architech-video-editor/         12 references, 12 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   2 references, 1 script
@@ -538,9 +539,11 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs every helper on the bundled examples, and [evals/evals.json](evals/evals.json) holds 29 behaviour evals, including the three design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 32 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
+
+See the [upstream design review](docs/design-skill-review.md) for the scope, sources, and what the pack borrows as a method rather than a dependency.
 
 The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. The design skills added later are original too: the font pairings use typefaces under the [SIL Open Font License 1.1](https://openfontlicense.org/), the deck builder uses [python-pptx](https://github.com/scanny/python-pptx) (MIT), the design QA linter runs on [Playwright](https://github.com/microsoft/playwright) (Apache-2.0), and the ideas of searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides), with none of their text, data or code reused. No private files, client or employer work, media, fonts or component code are included.
 

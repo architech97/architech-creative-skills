@@ -4,6 +4,8 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added ArchiTECH Creative as a standalone entry point with routing and handoffs for thirteen specialist skills. Added the public source review and reconciled audit scope, non-drag controls and provider-mark guidance.
+
 - Added a focused UI review guide and evidence checks for matched image crops, cold media loads and interrupted motion. Kept external tools optional and added three behavior-evaluation fixtures.
 
 ## [1.0.0] - draft, not yet released

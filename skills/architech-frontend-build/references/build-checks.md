@@ -1,6 +1,6 @@
 # Build checks before the draft pull request
 
-Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items below (contrast, targets, overflow, type sizes, line length, placeholder text) at phone and desktop widths. The rest needs eyes.
+Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items below (contrast, targets, overflow, type sizes, line length, placeholder text) at phone and desktop widths. Treat it as a first-load screen, not a conformance test: image-backed contrast, custom interaction and target spacing need separate checks.
 
 ## Match the design
 
@@ -14,6 +14,7 @@ Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items bel
 ## Accessibility
 
 - [ ] Keyboard only: every control reachable in a logical order, focus always visible, no traps; Escape closes dialogs.
+- [ ] Custom draggable controls also work with a click or tap; keyboard support alone does not prove a non-drag pointer path.
 - [ ] One `h1`, headings in order, landmarks (`header`, `nav`, `main`, `footer`), a skip link.
 - [ ] Form fields have visible labels; errors in words and announced.
 - [ ] Contrast checked from tokens (generator passes) and spot-checked on images with text over them.
