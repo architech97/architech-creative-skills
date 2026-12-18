@@ -8,6 +8,9 @@ Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items bel
 - [ ] No text overflow or awkward wraps with real content and the longest strings.
 - [ ] Images cropped as designed, with `width` and `height` set so nothing shifts while loading.
 
+- [ ] For paired visuals, test each endpoint and change states at phone and desktop sizes. Record the actual image selected by the browser, the frame size, and a fixed landmark across states. Check both sides of the layout breakpoint.
+- [ ] If media causes a perceived jump, test with cache off: reserve the frame before the image loads, then check after decode and after the web font swaps. Report actual measured shift separately from visual crop changes.
+
 ## Accessibility
 
 - [ ] Keyboard only: every control reachable in a logical order, focus always visible, no traps; Escape closes dialogs.
@@ -15,6 +18,7 @@ Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items bel
 - [ ] Form fields have visible labels; errors in words and announced.
 - [ ] Contrast checked from tokens (generator passes) and spot-checked on images with text over them.
 - [ ] `prefers-reduced-motion` removes or shortens all non-essential motion.
+- [ ] Repeated controls: close while opening, then reopen while closing. Confirm the last action wins, focus returns to the trigger when closed, scroll unlocks and the reduced-motion path still works.
 - [ ] Screen-reader spot check of the main flow (VoiceOver or NVDA).
 
 ## Performance

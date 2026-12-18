@@ -49,7 +49,7 @@ Thirteen independent [Agent Skills](https://agentskills.io/specification) from A
 | Docs | [README Demos](skills/architech-readme-demos/SKILL.md) | Small, honest demo GIFs and animated SVG for repositories | Media checker, GIF encoder |
 
 <p align="center">
-  <b>13</b> skills &nbsp;·&nbsp; <b>50</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>26</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
+  <b>13</b> skills &nbsp;·&nbsp; <b>51</b> references &nbsp;·&nbsp; <b>32</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>29</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -284,6 +284,10 @@ Every image below was made by the pack's own scripts from the sample data in eac
     <td valign="top"><img src="assets/hero-demo.svg" width="100%" alt="The animated overview loop from the top of this page."><br><sub><b>README Demos.</b> This page's hero: animated SVG built from the renders above</sub></td>
   </tr>
 </table>
+
+## Pick the right design pass
+
+Use [UI/UX Design](skills/architech-ui-ux-design/SKILL.md) to diagnose presentation, imagery and interaction, then [Frontend Build](skills/architech-frontend-build/SKILL.md) when it is time to implement. The [review guide](skills/architech-ui-ux-design/references/review-routing.md) points to optional references for a specific problem. A cathedral comparison, for example, should keep the same opening or column visible when you switch images on a phone. A drawer should still close when you press Escape halfway through the animation. Neither check requires a new library.
 
 ## How they work together
 
@@ -534,7 +538,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs every helper on the bundled examples, and [evals/evals.json](evals/evals.json) holds 26 behaviour evals, two per skill, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs every helper on the bundled examples, and [evals/evals.json](evals/evals.json) holds 29 behaviour evals, including the three design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 

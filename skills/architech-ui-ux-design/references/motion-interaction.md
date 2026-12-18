@@ -101,3 +101,9 @@ Every interactive element has: default, hover, focus-visible, active, disabled (
 - [ ] Scroll, keyboard and anchor navigation still work
 - [ ] Offscreen animation stops
 - [ ] Checked by recording or stepping through frames, not only by reading code
+
+## Interruption test for drawers, disclosures and reveals
+
+- Open and close at rest, then close mid-open and reopen mid-close. The last input wins and the control never becomes inert while a timer runs.
+- Start the same flow with keyboard only. Escape, focus return, scroll unlock and the accessibility state must follow the actual visible state, not the timer.
+- Repeat at a touch width and with reduced motion. Use an immediate state switch if animation adds no information. On a suspected stutter, record one trace and identify layout, paint or expensive assets before changing easing or adding a library.

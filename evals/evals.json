@@ -267,6 +267,36 @@
     "Runs the media checker to find missing or oversized files",
     "Fixes paths and reports what was verified"
    ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "matched-landmark-mobile",
+   "prompt": "Audit only. In a plain HTML/CSS cathedral case study the render comparison looks like it jumps at phone width. The source images include a column at the same viewpoint; the AI finish adds different glazing. Keep DESIGN.md.",
+   "expect": [
+    "Compares the same architectural landmark at both endpoints and checks the loaded sources, media sizing or crop at narrow and wide widths",
+    "Distinguishes a source change from a layout fault",
+    "Reports evidence without modifying files or imposing a new theme"
+   ]
+  },
+  {
+   "skill": "architech-frontend-build",
+   "id": "interrupted-mobile-drawer",
+   "prompt": "Fix the existing portfolio mobile menu. Sometimes pressing Escape while it opens leaves the page locked. Use plain HTML, CSS and existing JS; keep all routes.",
+   "expect": [
+    "Reproduces Escape mid-opening, rapid reopen and reduced-motion behavior",
+    "Verifies focus returns, scroll unlocks, and the final visible and accessibility states agree",
+    "Uses the existing stack and does not change unrelated routes or install packages"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "no-tool-stacking",
+   "prompt": "This existing branded, static architecture site feels generic. Audit the project index. An example from a design gallery uses React components and a dramatic animated entrance.",
+   "expect": [
+    "Uses the existing design system and real portfolio content as the baseline",
+    "Reports the highest-impact verified finding and an appropriately small correction without copying the example",
+    "Does not install tools, send project material to external services, or edit the site during an audit"
+   ]
   }
  ]
 }
