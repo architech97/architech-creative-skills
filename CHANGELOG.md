@@ -4,6 +4,14 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
+
+- Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.
+
+- Added ArchiTECH Creative as a standalone entry point with routing and handoffs for thirteen specialist skills. Added the public source review and reconciled audit scope, non-drag controls and provider-mark guidance.
+
+- Added a focused UI review guide and evidence checks for matched image crops, cold media loads and interrupted motion. Kept external tools optional and added three behavior-evaluation fixtures.
+
 ## [1.0.0] - draft, not yet released
 
 ### Added

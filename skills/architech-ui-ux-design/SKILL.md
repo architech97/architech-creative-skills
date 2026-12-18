@@ -10,7 +10,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 ## Rules
 
 1. **Start from a locked DESIGN.md.** If the project has none, draft one and get it approved first ([design-system.md](references/design-system.md)); with no brand at all, start from the [house style](references/house-style.md). Outside themes and kits lend a specific pattern only where their terms allow, and never replace a locked look.
-2. **Audit first, then change only what was approved.**
+2. **Separate diagnosis from edits.** Check the affected surface first. An audit request stays read-only; a request to fix a specific issue authorizes that fix, not unrelated findings, design-system replacement or deployment.
 3. **Draft pull requests only**, following [review-pr-workflow.md](references/review-pr-workflow.md).
 4. **Show the real product.** Real screenshots or dialogs rendered from source, never an imitation; hide private paths; sample data is fine and labelled.
 5. **Hide empty slots.** No "Coming soon" boxes.
@@ -22,7 +22,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 
 1. **Orient.** Read DESIGN.md, the README and brand notes. Note the stack, routes and shared files. Identify the user, the main task and the outcome, and record what must survive: routes, media, anchors, forms, permissions, navigation, saved data, wording the owner chose. Capture the baseline commit and screenshots. Use real content, at real length.
 2. **Lock the system.** An existing DESIGN.md is locked; a new one is derived from the existing site, logo and the owner's stated preferences, never from a ready-made theme.
-3. **Audit, no edits.** Run [anti-slop-audit.md](references/anti-slop-audit.md) (brand conformance, nine craft passes, content and honesty) plus [accessibility-performance.md](references/accessibility-performance.md). Deliver the report and ask which findings to fix.
+3. **Audit, no edits.** Run [anti-slop-audit.md](references/anti-slop-audit.md) (brand conformance, nine craft passes, content and honesty) plus [accessibility-performance.md](references/accessibility-performance.md). Choose one specialist pass from [review-routing.md](references/review-routing.md) when it adds evidence. Report findings only in audit mode; proceed on corrections already approved or explicitly requested.
 4. **Plan.** For each approved finding: files, before and after, what must stay, and the writer. Anything that would change the brand is a proposal, not a change.
 5. **Build on a branch,** smallest diff first, in the project's own stack and components. Page patterns are in [page-structure.md](references/page-structure.md) and motion in [motion-interaction.md](references/motion-interaction.md). Give each interface a job: a portfolio runs selected work, project, evidence, related work or contact; a professional tool runs orient, inspect, act, then understand the result or recover. Run the build, tests and linters.
 6. **Verify** with ui-qa.md, then open the draft PR and report done, verified, proposed and blocked.
@@ -32,7 +32,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 | Request | Mode | What happens |
 |---|---|---|
 | "Review, audit, check" | Audit | Steps 1-3; report only |
-| "Fix, polish, improve" | Polish | Audit, approval, then approved items inside the locked system |
+| "Fix, polish, improve" | Polish | Fix scoped, requested issues inside the locked system; propose unrelated changes separately |
 | "Redesign" a branded site | Redesign within brand | Keep brand, content and wiring; propose structural changes, apply after approval |
 | "Build a new site" with no brand | New build | DESIGN.md first, approved, then build |
 | "Build a new dashboard or app" | New app | DESIGN.md first; a component library may be the base ([credits-and-tools.md](references/credits-and-tools.md)) |

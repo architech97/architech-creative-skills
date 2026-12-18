@@ -1,0 +1,16 @@
+# Methods for web and interactive design
+
+Use only the row that addresses the issue. Prefer the existing project's tokens, semantic controls and native behavior over a kit. The public sources behind these methods are credited in the repository review.
+
+| Job | Method | Evidence |
+| --- | --- | --- |
+| Art direction and polish | Put the strongest real artifact first. Compare two directions only if the brief leaves the direction open; never restyle a locked identity to satisfy a heuristic. Refine the current system before considering a new one. | One main task visible; hierarchy and copy hold at phone and desktop widths. |
+| Content and copy | Give links and buttons names that describe the actual action in isolation. Every section adds a fact, a piece of evidence or a decision. Keep terms and provenance close to the claim. | Read the headings and actions out of context; every claim points to an actual source and every destination exists. |
+| Photo and project imagery | Mark the part that must survive cropping. Verify actual selected source, geometry, heading placement and contrast in each live crop. For model comparisons, inspect both endpoints, plus alternate input. | Same landmark and stable frame; changes in the original files called out separately from CSS errors. |
+| Accessibility | Use native controls first. Check focus order, visible focus, Escape/return, touch and keyboard independently. For custom dragging, test a click/tap alternative as well as keyboard. | Reachable complete task, readable errors, names and status, focus not hidden by overlays. Use 44 px as a design target, not as a claim of WCAG compliance. |
+| Motion audit or diff | A broad audit inventories repeated interactions and ranks by impact; a diff review tests the changed flow. Close mid-open, reopen mid-close, verify last intent, cleanup and reduced motion. | State, focus and scrolling agree with what is visible. Content is available without the effect. |
+| Stutter or content jump | Stutter needs a performance trace of script, layout, paint and compositing; do not assume a property is cheap. Layout shifts need cold loads and tests after navigation and interaction, not just a screenshot. | Reproduce before changing, remeasure in the same conditions, and report untested devices. |
+| Icon or technical drawing | Use a small line icon for a familiar control, not in place of its label. A decorative pointer accent starts as static art; a diagram reconciles shapes, readouts and labels to one source. | Touch, keyboard and no-motion fallback; measured dimensions only with verified source, otherwise mark schematic. |
+| Component or dashboard | Start with the installed component and its tokens. Compare alternatives on real states. Consider a system such as Astryx only for a permitted compatible React app. A design catalog can inform options without a connection. | Working real states, before/after proof and explicit license/permission checks before any reuse or integration. |
+
+Reduce scope before adding tooling. For each issue report: user action and intended result, route and viewport, reproduction, actual code or data owner where verified, screenshot or trace, and the smallest fix. An automated first-load scan cannot certify accessibility, motion or actual task completion.

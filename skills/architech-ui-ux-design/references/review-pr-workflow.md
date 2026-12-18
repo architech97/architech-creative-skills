@@ -4,7 +4,7 @@ Changes to a website are proposed, reviewed and approved. Nothing goes live beca
 
 ## Rules
 
-1. **Audit before changing.** The owner sees findings first.
+1. **Diagnose before changing.** For a read-only or open-ended audit, present findings first. A specific fix request supplies scope; it is not permission to expand it.
 2. **Change only approved items.** Keep a list of what was approved and check the diff against it.
 3. **Work on a branch.** Never commit directly to `main`.
 4. **Open a draft PR.** Mark it ready only when the owner asks.

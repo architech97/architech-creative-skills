@@ -6,13 +6,17 @@
     python3 svg_chart.py data.csv --kind line --highlight After --out energy.svg
 
 CSV: first column is the category or x label, each further column is a series.
-Bars always start at zero. Series are labelled at the end of each line; values
+Bars accept exactly one series and always start at zero.
+Use --x-axis date with a line chart for strictly increasing ISO calendar dates;
+otherwise rows are categorical and equally spaced. Missing data is rejected. Series are labelled at the end of each line; values
 are printed on bars. --highlight puts one category (bars) or series (lines) in
 the accent colour and the rest in grey. --light/--dark choose the palette.
 """
 import argparse
 import csv
 import math
+import re
+from datetime import date
 from xml.sax.saxutils import escape
 
 PALETTES = {
@@ -38,10 +42,40 @@ def fmt(v):
 def read(path):
     with open(path, newline="", encoding="utf-8") as f:
         rows = list(csv.reader(f))
-    header, body = rows[0], [r for r in rows[1:] if r]
-    labels = [r[0] for r in body]
-    series = {name: [float(r[i]) for r in body] for i, name in enumerate(header[1:], 1)}
+    if not rows or len(rows[0]) < 2:
+        raise ValueError("CSV needs a label column and at least one series")
+    header = [name.strip() for name in rows[0]]
+    if not all(header) or len(set(header[1:])) != len(header[1:]):
+        raise ValueError("series names must be non-empty and unique")
+    labels, series = [], {name: [] for name in header[1:]}
+    for line, row in enumerate(rows[1:], 2):
+        if not row:
+            continue
+        if len(row) != len(header) or not row[0].strip():
+            raise ValueError(f"row {line}: expected a label and {len(header) - 1} values")
+        labels.append(row[0].strip())
+        for name, raw in zip(header[1:], row[1:]):
+            try:
+                value = float(raw)
+            except (ValueError, OverflowError):
+                raise ValueError(f"row {line}, {name}: missing or non-numeric value") from None
+            if not math.isfinite(value):
+                raise ValueError(f"row {line}, {name}: non-finite value")
+            series[name].append(value)
+    if not labels:
+        raise ValueError("CSV has no data rows")
     return labels, series
+
+
+def date_positions(labels):
+    days = []
+    for label in labels:
+        if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", label):
+            raise ValueError("date axis requires YYYY-MM-DD labels")
+        days.append(date.fromisoformat(label).toordinal())
+    if len(days) < 2 or any(b <= a for a, b in zip(days, days[1:])):
+        raise ValueError("date axis requires at least two strictly increasing dates")
+    return [(day - days[0]) / (days[-1] - days[0]) for day in days]
 
 
 def text(x, y, s, size, fill, anchor="start", weight=400):
@@ -49,7 +83,12 @@ def text(x, y, s, size, fill, anchor="start", weight=400):
             f'fill="{fill}" text-anchor="{anchor}" font-weight="{weight}">{escape(str(s))}</text>')
 
 
-def chart(labels, series, kind, title, units, source, highlight, theme, w=960, h=600):
+def chart(labels, series, kind, title, units, source, highlight, theme, w=960, h=600, x_axis="category"):
+    if kind != "line" and len(series) != 1:
+        raise ValueError("bar charts require exactly one series; use a grouped-bar renderer")
+    if x_axis == "date" and kind != "line":
+        raise ValueError("date axis is available only for line charts")
+    positions = date_positions(labels) if x_axis == "date" else None
     p = PALETTES[theme]
     left, right, top, bottom = (190 if kind == "hbar" else 80), 140, 110, 90
     pw, ph = w - left - right, h - top - bottom
@@ -96,7 +135,7 @@ def chart(labels, series, kind, title, units, source, highlight, theme, w=960, h
     else:
         n = len(labels)
         def xy(i, v):
-            return left + pw * i / max(1, n - 1), top + ph - ph * (v - vmin) / (vmax - vmin)
+            return left + pw * (positions[i] if positions is not None else i / max(1, n - 1)), top + ph - ph * (v - vmin) / (vmax - vmin)
         for t in ticks:
             _, y = xy(0, t)
             out.append(f'<line x1="{left}" y1="{y:.1f}" x2="{left + pw}" y2="{y:.1f}" stroke="{p["grid"]}" stroke-width="1"/>')
@@ -123,6 +162,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv")
     ap.add_argument("--kind", choices=["bar", "hbar", "line"], default="bar")
+    ap.add_argument("--x-axis", choices=["category", "date"], default="category")
     ap.add_argument("--title", required=True)
     ap.add_argument("--units", default="")
     ap.add_argument("--source", default="")
@@ -130,8 +170,11 @@ def main():
     ap.add_argument("--theme", choices=sorted(PALETTES), default="light")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
-    labels, series = read(args.csv)
-    svg = chart(labels, series, args.kind, args.title, args.units, args.source, args.highlight, args.theme)
+    try:
+        labels, series = read(args.csv)
+        svg = chart(labels, series, args.kind, args.title, args.units, args.source, args.highlight, args.theme, x_axis=args.x_axis)
+    except (OSError, ValueError, OverflowError, csv.Error) as exc:
+        ap.error(str(exc))
     with open(args.out, "w", encoding="utf-8") as f:
         f.write(svg + "\n")
     print(f"wrote {args.out}: {args.kind}, {len(labels)} points, {len(series)} series")
