@@ -7,10 +7,10 @@
 | Generated shot that must match a model or person | ArchiTECH Shot Direction | Approved control image, identity locks, time-coded beats, provenance and failed-shot notes |
 | Final cut, captions and mix | ArchiTECH Video Editor | Approved footage, timed narration, captions, audio/visual checks and a named review export |
 | Animated titles, line reveals or overlays | ArchiTECH Motion Graphics | Cues, safe areas, alpha or integration instructions |
-| Animated dimension, section or mechanism insert | ArchiTECH Explainer Diagrams | One source set for labels and geometry; timed clip; disclose schematic views |
+| Editorial workflow, dimension, section or mechanism | ArchiTECH Explainer Diagrams | Source-linked SVG or offline HTML, or timed clip; disclose schematic views |
 | Poster, cover, graphic identity or carousel | ArchiTECH Graphic Design | Legibility, intended format and editable source |
 | Chart or decision figure built from data | ArchiTECH Data Visualisation | Source, units, sample or denominator, rounding and meaningful labels |
-| Deck or in-person talk | ArchiTECH Presentations | Decision or thesis, editable slides, speaker cues and projection check |
+| Editable deck, browser deck or in-person talk | ArchiTECH Presentations | Decision or thesis, editable slides or offline HTML, speaker cues and target playback check |
 | Mobile workflow or app screen spec | ArchiTECH App Design | Complete flow with empty, loading, error and recovery states |
 | Website, layout, design system or read-only visual review | ArchiTECH UI/UX Design | Current DESIGN.md, affected route and task, evidence and scoped decisions |
 | Implement a defined design | ArchiTECH Frontend Build | Approved behavior, current stack, responsive implementation and tested states |
