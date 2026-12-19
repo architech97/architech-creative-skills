@@ -1,0 +1,24 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bundle, manifests, frontmatter, links and counts
+        run: python3 scripts/check_bundle.py
+      - name: Helper smoke checks
+        run: python3 evals/run_smoke.py
+      - name: Handoff checker tests
+        run: python3 evals/test_handoff.py
+      - name: Chart input tests
+        run: python3 evals/test_chart_inputs.py
+      - name: README media
+        run: python3 skills/architech-readme-demos/scripts/check_readme_media.py README.md

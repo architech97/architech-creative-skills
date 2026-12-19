@@ -4,6 +4,10 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Improved README discovery with a pick-a-skill table, a compact index of all 14 skills, install prompts for `npx skills`, Codex and Claude, a ChatGPT skill-picker badge, and current CI badges.
+- Added a short `AGENTS.md` routing block, `SOURCES.md` credits, a portable `plugin.json`, a Claude plugin manifest, and a Codex marketplace catalog. Plugin descriptions now count 14 skills.
+- Added GitHub Actions checks for manifests, skill frontmatter, internal links, and exact skill and helper-script counts.
+
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 
 - Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.
