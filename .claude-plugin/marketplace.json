@@ -1,18 +1,16 @@
 {
   "name": "architech-creative-skills",
   "owner": {
-    "name": "ArchiTECH Design"
+    "name": "ArchiTECH Design",
+    "url": "https://github.com/architech97"
   },
-  "metadata": {
-    "description": "One creative entry point with thirteen design specialists for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
-    "version": "1.0.0"
-  },
+  "description": "Fourteen Agent Skills for AI coding agents: one creative router plus thirteen specialists for video, motion, diagrams, 3D, rendering, graphics, charts, slides, UI, apps, frontend and README demos.",
+  "version": "1.0.0",
   "plugins": [
     {
       "name": "architech-creative-skills",
       "source": "./",
-      "description": "One creative entry point with thirteen design specialists for AI coding agents: video editing, motion graphics, explainer diagrams, 3D animation, 2D/3D rendering, graphic design, data visualisation, presentations, UI/UX, app design, frontend build, and README demos.",
-      "version": "1.0.0",
+      "description": "Fourteen Agent Skills for AI coding agents: one creative router plus thirteen specialists for video, motion, diagrams, 3D, rendering, graphics, charts, slides, UI, apps, frontend and README demos.",
       "author": {
         "name": "ArchiTECH Design"
       },
@@ -28,26 +26,10 @@
         "ui-ux",
         "presentations",
         "data-visualization",
+        "frontend",
         "agent-skills"
       ],
-      "category": "design",
-      "strict": false,
-      "skills": [
-        "./skills/architech-creative",
-        "./skills/architech-2d-3d-render",
-        "./skills/architech-3d-animation",
-        "./skills/architech-app-design",
-        "./skills/architech-data-visualisation",
-        "./skills/architech-explainer-diagrams",
-        "./skills/architech-frontend-build",
-        "./skills/architech-graphic-design",
-        "./skills/architech-motion-graphics",
-        "./skills/architech-presentations",
-        "./skills/architech-readme-demos",
-        "./skills/architech-shot-direction",
-        "./skills/architech-ui-ux-design",
-        "./skills/architech-video-editor"
-      ]
+      "category": "design"
     }
   ]
 }

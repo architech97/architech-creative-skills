@@ -1,0 +1,26 @@
+{
+  "name": "architech-creative-skills",
+  "displayName": "ArchiTECH Creative Skills",
+  "version": "1.0.0",
+  "description": "Fourteen Agent Skills for AI coding agents: one creative router plus thirteen specialists for video, motion, diagrams, 3D, rendering, graphics, charts, slides, UI, apps, frontend and README demos.",
+  "author": {
+    "name": "ArchiTECH Design",
+    "url": "https://github.com/architech97"
+  },
+  "homepage": "https://github.com/architech97/architech-creative-skills",
+  "repository": "https://github.com/architech97/architech-creative-skills",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "video-editing",
+    "motion-graphics",
+    "3d",
+    "rendering",
+    "ui-ux",
+    "presentations",
+    "data-visualization",
+    "frontend",
+    "agent-skills"
+  ],
+  "skills": "./skills/"
+}
