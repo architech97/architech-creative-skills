@@ -18,6 +18,7 @@ npx skills add architech97/architech-creative-skills
 ```
 
 <p align="center">
+  <a href="#whats-new">What’s new</a> &nbsp;·&nbsp;
   <a href="#all-skills">All skills</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#gallery">Gallery</a> &nbsp;·&nbsp;
@@ -27,6 +28,17 @@ npx skills add architech97/architech-creative-skills
   <a href="#questions">Questions</a> &nbsp;·&nbsp;
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
+
+## What's new
+
+| If you need to… | Start here |
+| --- | --- |
+| Explain a workflow, plan or section | [Editorial diagrams](skills/architech-explainer-diagrams/references/editorial-diagrams.md): use static SVG, offline HTML or a timed video. The [HTML example](skills/architech-explainer-diagrams/examples/editorial-diagram.html) keeps every relationship readable without JavaScript. |
+| Present without a slide app or network | [Browser decks](skills/architech-presentations/references/browser-decks.md): use keyboard controls and an all-slides print view. Keep PPTX when editable slides matter. [Open the example source](skills/architech-presentations/examples/browser-deck.html), then download the HTML to try it locally. |
+| Show how a model became a render or film | [Matched breakdowns](skills/architech-video-editor/references/reference-and-breakdown.md): lock the camera and crop, check landmarks, and separate visible evidence from guesses. The render helper skips overlays that would stretch either image. |
+| Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
+
+The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
 
 ## All skills
 
@@ -57,7 +69,7 @@ Build or fix the approved design in the project’s existing stack.
 
 Separate the final cut from the creation of individual shots.
 
-- [Video Editor](skills/architech-video-editor/SKILL.md): Cuts, pacing, narration, captions, sound and delivery.
+- [Video Editor](skills/architech-video-editor/SKILL.md): Cuts, pacing, narration, captions, sound and matched model-to-render breakdowns.
 - [Shot Direction](skills/architech-shot-direction/SKILL.md): Time-coded shot prompts, continuity, camera and identity controls.
 
 ### Architectural rendering and 3D animation
@@ -72,7 +84,7 @@ Keep stills and camera movement grounded in the source model.
 Choose graphics for a timed visual cue, and diagrams to explain how something works.
 
 - [Motion Graphics](skills/architech-motion-graphics/SKILL.md): Animated titles, pen strokes, transitions and overlays.
-- [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md): Timed plans, sections, dimensions and geometry-driven explainers.
+- [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md): Static SVG, offline HTML and timed diagrams for plans, sections and workflows.
 
 ### Graphic design, data and presentations
 
@@ -80,7 +92,7 @@ Match the format to the message: a graphic, a chart or a talk.
 
 - [Graphic Design](skills/architech-graphic-design/SKILL.md): Posters, covers, carousels, brand graphics and icons.
 - [Data Visualisation](skills/architech-data-visualisation/SKILL.md): Charts, comparison figures and annotated data.
-- [Presentations](skills/architech-presentations/SKILL.md): Editable pitch, review and lecture decks.
+- [Presentations](skills/architech-presentations/SKILL.md): Editable pitch, review and lecture decks, plus offline HTML with print output.
 - [Reports, booklets and print](skills/architech-creative/references/production-handoff.md#reports-booklets-and-print): An ArchiTECH Creative workflow for editable documents and checked PDFs.
 
 ### GitHub and documentation
@@ -90,7 +102,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>54</b> references &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
