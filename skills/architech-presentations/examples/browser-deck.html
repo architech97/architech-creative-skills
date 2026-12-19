@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courtyard study</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:clamp(1rem,5vw,4rem);max-width:75rem;background:#f3eee6;color:#2a2420;font:1.125rem/1.5 system-ui}h1,h2{font:clamp(2rem,6vw,4.5rem)/1.1 Georgia,serif;margin:.25em 0;overflow-wrap:anywhere}.slide{padding:clamp(1rem,5vw,4rem) 0;border-top:2px solid #795333;min-height:min(32vh,18rem)}nav:not([hidden]){display:flex;flex-wrap:wrap;gap:1rem;align-items:center}button{min-height:44px;padding:.5rem 1rem;font:inherit}button:focus-visible,h2:focus-visible{outline:2px solid #795333;outline-offset:3px}details{margin:1rem 0}
+@media print{body{padding:0;background:white}nav,details{display:none!important}.slide[hidden]{display:block!important}.slide+.slide{break-before:page}.slide{min-height:0}}
+</style>
+<main>
+<p>ARCHITECTURAL REVIEW / SYNTHETIC EXAMPLE</p><h1>Courtyard study</h1>
+<nav hidden aria-label="Slide navigation"><button id="prev">Previous</button><button id="next">Next</button><span id="count" aria-live="polite"></span></nav>
+<article class="slide"><h2 tabindex="-1">The courtyard sets the route.</h2><p>Compare arrival and circulation using the same plan revision.</p><a href="#notes">Read the notes</a></article>
+<article class="slide"><h2 tabindex="-1">The next test is the north entry.</h2><p>Trace a step-free route on the next review copy.</p><a href="#notes">Read the notes</a></article>
+<details id="notes" open><summary>Reading notes</summary><ol><li>Use the same source plan for both arrival options.</li><li>Verify the route before making an accessibility claim.</li></ol></details>
+</main>
+<script>
+const slides=[...document.querySelectorAll('.slide')], nav=document.querySelector('nav');
+const prev=document.querySelector('#prev'), next=document.querySelector('#next'), count=document.querySelector('#count');
+let active=0;
+function show(i,moveFocus=false){
+ if(i<0||i>=slides.length)return;
+ active=i;
+ slides.forEach((s,j)=>s.hidden=j!==i);
+ // Keep controls focusable at edges; focus does not disappear when their state changes.
+ prev.setAttribute('aria-disabled',String(i===0));next.setAttribute('aria-disabled',String(i===slides.length-1));
+ count.textContent=(i+1)+' / '+slides.length;
+ if(moveFocus)slides[i].querySelector('h2').focus();
+}
+prev.addEventListener('click',()=>show(active-1,true));next.addEventListener('click',()=>show(active+1,true));
+nav.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(active+(e.key==='ArrowRight'?1:-1),true);}
+});
+nav.hidden=false;show(0);
+</script></html>

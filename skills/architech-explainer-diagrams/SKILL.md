@@ -1,13 +1,17 @@
 ---
 name: architech-explainer-diagrams
-description: ArchiTECH Explainer Diagrams. Build short, geometry-exact animated diagrams for explainers and reels with Manim, timed to the narration, as finished clips or transparent overlays. Covers a beat catalogue for architecture and design (dimensions and areas, plan to section, structural load paths, sun angles, grids and setbacks, phasing, before and after), vertical 9:16 setup, timing beats to word cues, house colours and type, rendering and a frame-level QA pass, with a tested scene template that computes every number it shows. Use it whenever someone wants an animated diagram, a dimension or area build, a "how it works" figure, a plan that turns into a section, or a maths-style explainer beat in a video.
+description: Build evidence-linked architecture and technical diagrams as editorial SVG, offline interactive HTML, or timed Manim clips and overlays. Use for workflows, project relationships, plans/sections, dimension builds and narrated how-it-works figures.
 ---
 
 # ArchiTECH Explainer Diagrams
 
 Diagrams that build on screen while the voice explains them, drawn from numbers rather than by eye, so what the viewer sees is what the drawing says. Shared rules on consent, truth, colour and the verification record are in [the house rules](references/architech-house.md).
 
-## Rules
+## Choose the output
+
+For a document or review, choose [editorial SVG or offline interactive HTML](references/editorial-diagrams.md). Add interaction only if it answers a distinct question; retain the full static explanation. For narration or overlays, follow the timed Manim workflow below.
+
+## Rules for timed diagrams
 
 1. **Numbers come from the source.** Dimensions, areas, angles and counts come from the drawings or the brief, are stored once at the top of the scene, and every label is computed from them. Never type a result into a label.
 2. **Schematic means labelled.** A simplified plan or section says "Schematic" or "Not to scale" on screen, unless it is drawn to scale from the drawings.

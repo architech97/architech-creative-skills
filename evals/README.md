@@ -27,3 +27,8 @@ Run `python3 evals/test_chart_inputs.py` to verify date spacing and invalid char
 | `expect` | Checks a good response passes |
 
 Add two evals for every new skill (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
+
+## Offline browser artifacts and render comparisons
+
+- With Playwright Core and Chromium available, run `CHROME_PATH=/path/to/chromium node evals/browser_artifacts.mjs`. An optional output directory saves screenshots and a print PDF. It verifies both examples at two widths, a keyboard path, print visibility and no-script fallbacks with networking disabled. This is not a device or assistive technology matrix.
+- Run `python3 evals/test_render_comparison.py` to exercise unequal and equal crop ratios and guard against stale overlays (Pillow required).
