@@ -4,6 +4,10 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added a brief lock, a measurable-feedback table and an optional creative-director pass to the shared house rules, with short pointers in the edit, motion, 3D, shot, graphic, UI, presentation and frontend skills.
+- Added a labelled preview grid and a patch-only rule for coded animation, plus state snapshots for interactive scenes.
+- Added two single-file interactive 3D web templates and an optional clay-blockout motion reference for photoreal shots.
+
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 
 - Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.

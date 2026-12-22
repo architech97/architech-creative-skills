@@ -1,6 +1,6 @@
 ---
 name: architech-frontend-build
-description: ArchiTECH Frontend Build. Turn an approved design into production frontend code - HTML and CSS, React, Next.js, Vue, Svelte or Astro with Tailwind or plain CSS - that matches the design, stays accessible and loads fast. Covers design tokens as the single source (colour, type, space, radius, motion), a tested tokens-to-CSS generator with light and dark themes and a built-in contrast check, a headless-browser design QA linter (contrast, touch targets, type scale, overflow and generic-look tells), component build order and states, responsive layout with fluid type, semantic HTML and keyboard support, images and fonts, motion with reduced-motion fallbacks, performance budgets, and visual checks against the design before a draft pull request. Use it whenever someone wants a design built, a component library, a landing page coded, design tokens, a theme or dark mode, or "make the site match the Figma", even if they only say "build this page".
+description: ArchiTECH Frontend Build. Turn an approved design into production frontend code - HTML and CSS, React, Next.js, Vue, Svelte or Astro with Tailwind or plain CSS - that matches the design, stays accessible and loads fast. Covers design tokens as the single source (colour, type, space, radius, motion), a tested tokens-to-CSS generator with light and dark themes and a built-in contrast check, a headless-browser design QA linter (contrast, touch targets, type scale, overflow and generic-look tells), component build order and states, responsive layout with fluid type, semantic HTML and keyboard support, images and fonts, motion with reduced-motion fallbacks, performance budgets, and visual checks against the design before a draft pull request. Use it whenever someone wants a design built, a component library, a landing page coded, design tokens, a theme or dark mode, or "make the site match the Figma", or "put this model on the page", even if they only say "build this page".
 ---
 
 # ArchiTECH Frontend Build
@@ -18,12 +18,12 @@ The design is the spec, the tokens are the contract, and the browser is the judg
 
 ## Workflow
 
-1. **Read the design.** List pages, components, states and breakpoints; note anything ambiguous and ask once with the list.
+1. **Read the design.** List pages, components, states and breakpoints. Open choices go into the house brief lock, including any model, photo or sentence that was named and not attached, and a multi-file build waits for a yes.
 2. **Tokens.** Reuse the project’s existing tokens. For an approved new token set, use the format in [tokens-and-components.md](references/tokens-and-components.md) and `scripts/tokens_to_css.py` to generate CSS and check declared contrast pairs. Do not introduce a parallel theme just to run the helper.
 3. **Primitives,** then components, then pages: type and layout primitives, buttons and inputs, cards and navigation, then sections.
 4. **Responsive.** Fluid type with `clamp()`, container-aware components, images with `srcset` and set dimensions.
-5. **Motion.** Only transform and opacity, durations from tokens, and a `prefers-reduced-motion` path for everything.
-6. **Check** with `scripts/design_qa.mjs` at phone and desktop widths (fix every FAIL, judge every warning), then [build-checks.md](references/build-checks.md): side by side with the design at each breakpoint, keyboard-only pass, screen-reader spot check, Lighthouse or WebPageTest numbers, and no console errors.
+5. **Motion.** Only transform and opacity, durations from tokens, and a `prefers-reduced-motion` path for everything. A project viewer or an exploded explainer follows [interactive-3d-web.md](references/interactive-3d-web.md): one canvas, the exported `.glb`, a poster and reduced motion.
+6. **Check** with `scripts/design_qa.mjs` at phone and desktop widths (fix every FAIL, judge every warning), then [build-checks.md](references/build-checks.md): side by side with the design at each breakpoint, keyboard-only pass, screen-reader spot check, Lighthouse or WebPageTest numbers, and no console errors. Save labelled shots of default, hover, selected and exploded where those states exist, and change only the state a note names. A creative-director list stays proposed until each item is approved, and it cannot override tokens or the approved model.
 7. **Hand off** a draft pull request with screenshots at three widths, the numbers, and the verification record.
 
 ## Helper
