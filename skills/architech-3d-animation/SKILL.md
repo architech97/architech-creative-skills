@@ -25,7 +25,7 @@ A 3D animation is a short film with a camera that obeys physics. Plan the shots,
 5. **Look.** Lighting, materials and post settings from [blender-animation-pipeline.md](references/blender-animation-pipeline.md) or the matching settings in your engine.
 6. **Render** image sequences; for product or object spins use `scripts/turntable_blender.py` headless.
 7. **Edit** with architech-video-editor: cut, grade, sound, titles; encode delivery and chat-sized copies.
-8. **Check** for flicker, noise, popping geometry, scale against people and doors, motion sickness (too fast or too much rotation), then record what was verified.
+8. **Check** for flicker, noise, popping geometry, scale against people and doors, motion sickness (too fast or too much rotation), then record what was verified. Keep technical findings and multi-angle visual notes apart, as in [blender-live-review.md](references/blender-live-review.md).
 
 ## Helpers
 

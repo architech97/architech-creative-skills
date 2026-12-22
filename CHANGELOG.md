@@ -4,6 +4,8 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added English mesh-audit helpers and modelling notes adapted from Somiona/OpenVibeModel (MIT): technical checks for non-manifold edges, normals, n-gons, maps and print readiness; hard-surface and CAD guidance; quad topology; live Blender edits; and separate visual versus technical review. Character, costume and example-image material was not included.
+
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 
 - Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.
