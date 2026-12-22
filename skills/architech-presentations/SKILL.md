@@ -21,9 +21,9 @@ A deck is an argument in pictures. Each slide says one thing in its headline, an
 1. **Brief.** Audience, the decision you want from them, the time slot, the room (screen, laptop, print), and the material available.
 2. **Storyline.** Use [deck-narrative.md](references/deck-narrative.md): the argument, three to five sections, and a headline list. Read the headlines alone; fix the story there.
 3. **Slide types.** Map each headline to a type from [slide-grammar.md](references/slide-grammar.md): title, section, statement, image, two-up, numbers, quote, closing.
-4. **Build.** Write the outline as JSON and run `scripts/build_deck.py` for an editable PPTX in the house style, or follow the same grammar in your tool or in HTML.
+4. **Choose the delivery format.** For a browser deck, use the [offline deck workflow](references/browser-decks.md); otherwise follow the editable slide route. **Build.** Write the outline as JSON and run `scripts/build_deck.py` for an editable PPTX in the house style, or follow the same grammar in your tool or in HTML.
 5. **Notes and timing.** Speaker notes on every content slide; about one slide per minute for reviews, faster for image runs.
-6. **Check.** Headlines tell the story alone; every number and name checked; images labelled; contrast and text size pass; reading order correct for screen readers; file opens in PowerPoint, Keynote and Google Slides.
+6. **Check.** Headlines tell the story alone; every number and name checked; images labelled; contrast and text size pass; reading order correct for screen readers; reopen in the agreed receiver and report which apps were actually checked.
 7. **Hand off** the deck, a PDF, the image and font list, and the verification record.
 
 ## Helper

@@ -20,5 +20,9 @@ jobs:
         run: python3 evals/test_handoff.py
       - name: Chart input tests
         run: python3 evals/test_chart_inputs.py
+      - name: Render comparison tests
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 evals/test_render_comparison.py
       - name: README media
         run: python3 skills/architech-readme-demos/scripts/check_readme_media.py README.md

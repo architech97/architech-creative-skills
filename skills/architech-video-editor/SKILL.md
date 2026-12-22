@@ -28,7 +28,7 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 7. **Speech hygiene.** Run `scripts/words_qa.py` on the finished audio, listen to every flagged repeat and script difference, trim the real ones, and re-run.
 8. **Sound.** Music bed, effects and loudness per audio-and-sound.md (`scripts/loudnorm_2pass.sh`, `scripts/loudness_check.sh`).
 9. **QA.** Watch the whole export at 1.0×, once muted and once with sound, then work through [qa-checklist.md](references/qa-checklist.md) with a contact sheet (`scripts/contact_sheet.sh`).
-10. **Deliver.** Master and review copy with `scripts/export_delivery.sh`; recipes in [ffmpeg-recipes.md](references/ffmpeg-recipes.md). Thumbnails and post copy follow [thumbnails-and-post-copy.md](references/thumbnails-and-post-copy.md). Libraries worth studying are in [reference-libraries.md](references/reference-libraries.md).
+10. **Deliver.** Master and review copy with `scripts/export_delivery.sh`; recipes in [ffmpeg-recipes.md](references/ffmpeg-recipes.md). Thumbnails and post copy follow [thumbnails-and-post-copy.md](references/thumbnails-and-post-copy.md). For supplied references, matched model-to-render films or lag triage, use [reference and breakdown](references/reference-and-breakdown.md). Libraries worth studying are in [reference-libraries.md](references/reference-libraries.md).
 
 ## Scripts
 

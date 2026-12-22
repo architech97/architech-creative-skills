@@ -25,6 +25,7 @@ npx skills add architech97/architech-creative-skills
 
 <p align="center">
   <a href="#pick-a-skill">Pick a skill</a> &nbsp;·&nbsp;
+  <a href="#whats-new">What’s new</a> &nbsp;·&nbsp;
   <a href="#all-14-skills">All 14 skills</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#gallery">Gallery</a> &nbsp;·&nbsp;
@@ -43,15 +44,15 @@ npx skills add architech97/architech-creative-skills
 | Design or audit a website, portfolio or design system | [UI/UX Design](skills/architech-ui-ux-design/SKILL.md) |
 | Build an approved interface in the project's stack | [Frontend Build](skills/architech-frontend-build/SKILL.md) |
 | Design mobile or tablet app screens and flows | [App Design](skills/architech-app-design/SKILL.md) |
-| Cut, caption, mix or deliver a reel or walkthrough | [Video Editor](skills/architech-video-editor/SKILL.md) |
+| Cut, caption, mix or deliver a reel, including a matched breakdown | [Video Editor](skills/architech-video-editor/SKILL.md) |
 | Direct a generated shot with time-coded locks | [Shot Direction](skills/architech-shot-direction/SKILL.md) |
 | Make animated titles, pen strokes or overlays | [Motion Graphics](skills/architech-motion-graphics/SKILL.md) |
-| Explain a measurement, section or mechanism in time | [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) |
+| Explain a plan, section or workflow as a still, HTML page or timed diagram | [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) |
 | Make a faithful still, drawing or photoreal render | [2D/3D Render](skills/architech-2d-3d-render/SKILL.md) |
 | Plan a fly-through, orbit, walk or exploded view | [3D Animation](skills/architech-3d-animation/SKILL.md) |
 | Design a poster, cover, carousel or brand graphic | [Graphic Design](skills/architech-graphic-design/SKILL.md) |
 | Turn numbers into an honest chart | [Data Visualisation](skills/architech-data-visualisation/SKILL.md) |
-| Build an editable pitch, review or lecture deck | [Presentations](skills/architech-presentations/SKILL.md) |
+| Build an editable deck, or an offline HTML deck with print output | [Presentations](skills/architech-presentations/SKILL.md) |
 | Make a compact README GIF, SVG or demo | [README Demos](skills/architech-readme-demos/SKILL.md) |
 
 ## All 14 skills
@@ -64,16 +65,28 @@ One router and thirteen specialists. Each folder installs on its own.
 | [architech-ui-ux-design](skills/architech-ui-ux-design/SKILL.md) | Design or audit sites so they look made on purpose. |
 | [architech-frontend-build](skills/architech-frontend-build/SKILL.md) | Implement the approved design and check it in the browser. |
 | [architech-app-design](skills/architech-app-design/SKILL.md) | Specify native-feeling app flows, screens and recovery states. |
-| [architech-video-editor](skills/architech-video-editor/SKILL.md) | Cut films to the words, with captions, sound and delivery checks. |
+| [architech-video-editor](skills/architech-video-editor/SKILL.md) | Cut films to the words, then check captions, sound and matched breakdowns. |
 | [architech-shot-direction](skills/architech-shot-direction/SKILL.md) | Write time-coded shot prompts that keep identity exact. |
 | [architech-motion-graphics](skills/architech-motion-graphics/SKILL.md) | Build deterministic titles, strokes, transitions and overlays. |
-| [architech-explainer-diagrams](skills/architech-explainer-diagrams/SKILL.md) | Animate geometry-exact diagrams timed to the narration. |
+| [architech-explainer-diagrams](skills/architech-explainer-diagrams/SKILL.md) | Draw geometry-exact diagrams as SVG, offline HTML or timed video. |
 | [architech-2d-3d-render](skills/architech-2d-3d-render/SKILL.md) | Produce stills and drawings that stay faithful to the source. |
 | [architech-3d-animation](skills/architech-3d-animation/SKILL.md) | Plan camera paths, turntables and staged 3D builds. |
 | [architech-graphic-design](skills/architech-graphic-design/SKILL.md) | Make posters, covers and brand graphics that read at a glance. |
 | [architech-data-visualisation](skills/architech-data-visualisation/SKILL.md) | Draw honest charts with units, sources and a finding headline. |
-| [architech-presentations](skills/architech-presentations/SKILL.md) | Turn notes into an editable deck that ends on a decision. |
+| [architech-presentations](skills/architech-presentations/SKILL.md) | Turn notes into an editable deck, or an offline HTML deck. |
 | [architech-readme-demos](skills/architech-readme-demos/SKILL.md) | Make small, labelled demo media for a repository or docs page. |
+
+## What's new
+
+| If you need to… | Start here |
+| --- | --- |
+| Explain a workflow, plan or section | [Editorial diagrams](skills/architech-explainer-diagrams/references/editorial-diagrams.md): use static SVG, offline HTML or a timed video. The [HTML example](skills/architech-explainer-diagrams/examples/editorial-diagram.html) keeps every relationship readable without JavaScript. |
+| Present without a slide app or network | [Browser decks](skills/architech-presentations/references/browser-decks.md): use keyboard controls and an all-slides print view. Keep PPTX when editable slides matter. [Open the example source](skills/architech-presentations/examples/browser-deck.html), then download the HTML to try it locally. |
+| Show how a model became a render or film | [Matched breakdowns](skills/architech-video-editor/references/reference-and-breakdown.md): lock the camera and crop, check landmarks, and separate visible evidence from guesses. The render helper skips overlays that would stretch either image. |
+| Build a cinematic 3D sequence or interactive experience | [Five model-led 3D workflows](skills/architech-creative/references/routes.md#five-model-led-3d-workflows): cinematic shots, walkthroughs, dioramas, browser games and exploded explainers. |
+| Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
+
+The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
 
 ## All skills
 
@@ -104,7 +117,7 @@ Build or fix the approved design in the project’s existing stack.
 
 Separate the final cut from the creation of individual shots.
 
-- [Video Editor](skills/architech-video-editor/SKILL.md): Cuts, pacing, narration, captions, sound and delivery.
+- [Video Editor](skills/architech-video-editor/SKILL.md): Cuts, pacing, narration, captions, sound and matched model-to-render breakdowns.
 - [Shot Direction](skills/architech-shot-direction/SKILL.md): Time-coded shot prompts, continuity, camera and identity controls.
 
 ### Architectural rendering and 3D animation
@@ -119,7 +132,7 @@ Keep stills and camera movement grounded in the source model.
 Choose graphics for a timed visual cue, and diagrams to explain how something works.
 
 - [Motion Graphics](skills/architech-motion-graphics/SKILL.md): Animated titles, pen strokes, transitions and overlays.
-- [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md): Timed plans, sections, dimensions and geometry-driven explainers.
+- [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md): Static SVG, offline HTML and timed diagrams for plans, sections and workflows.
 
 ### Graphic design, data and presentations
 
@@ -127,7 +140,7 @@ Match the format to the message: a graphic, a chart or a talk.
 
 - [Graphic Design](skills/architech-graphic-design/SKILL.md): Posters, covers, carousels, brand graphics and icons.
 - [Data Visualisation](skills/architech-data-visualisation/SKILL.md): Charts, comparison figures and annotated data.
-- [Presentations](skills/architech-presentations/SKILL.md): Editable pitch, review and lecture decks.
+- [Presentations](skills/architech-presentations/SKILL.md): Editable pitch, review and lecture decks, plus offline HTML with print output.
 - [Reports, booklets and print](skills/architech-creative/references/production-handoff.md#reports-booklets-and-print): An ArchiTECH Creative workflow for editable documents and checked PDFs.
 
 ### GitHub and documentation
@@ -137,7 +150,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>54</b> references &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour evals &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -191,7 +204,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </details>
 
 <details>
-<summary><b>Inside Video Editor</b>: 12 references, 12 scripts</summary>
+<summary><b>Inside Video Editor</b>: 13 references, 12 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -202,6 +215,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [ffmpeg-recipes.md](skills/architech-video-editor/references/ffmpeg-recipes.md) | Framing, progress line, wipe and the export table |
 | [generation-prompts.md](skills/architech-video-editor/references/generation-prompts.md) | Avatar and B-roll prompts with a realism block |
 | [qa-checklist.md](skills/architech-video-editor/references/qa-checklist.md), [thumbnails-and-post-copy.md](skills/architech-video-editor/references/thumbnails-and-post-copy.md), [reference-libraries.md](skills/architech-video-editor/references/reference-libraries.md) | Per-clip review, covers, post copy and tool notes |
+| [reference-and-breakdown.md](skills/architech-video-editor/references/reference-and-breakdown.md) | Matched model-to-render films: same camera, landmarks, and evidence kept apart from guesses |
 | [words_qa.py](skills/architech-video-editor/scripts/words_qa.py), [captions_ass.py](skills/architech-video-editor/scripts/captions_ass.py) | Speech check against the script, then styled captions |
 | [doodle_overlay.py](skills/architech-video-editor/scripts/doodle_overlay.py), [contact_sheet.sh](skills/architech-video-editor/scripts/contact_sheet.sh) | Transparent pen overlays and a frame grid for review |
 | [loudness_check.sh](skills/architech-video-editor/scripts/loudness_check.sh), [loudnorm_2pass.sh](skills/architech-video-editor/scripts/loudnorm_2pass.sh), [export_delivery.sh](skills/architech-video-editor/scripts/export_delivery.sh) | Measure, normalise to -14 LUFS and export |
@@ -261,6 +275,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 | File | What it gives the agent |
 | --- | --- |
 | [deck-narrative.md](skills/architech-presentations/references/deck-narrative.md), [slide-grammar.md](skills/architech-presentations/references/slide-grammar.md) | Deck stories for pitches, reviews and lectures, and a grammar of slide types with an outline format |
+| [browser-decks.md](skills/architech-presentations/references/browser-decks.md) | Offline HTML decks with keyboard controls, print, and a still reading order |
 | [build_deck.py](skills/architech-presentations/scripts/build_deck.py), [outline.json](skills/architech-presentations/examples/outline.json) | JSON outline to an editable PPTX with speaker notes and image placeholders |
 
 </details>
@@ -324,12 +339,13 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 </details>
 
 <details>
-<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 6 references, 4 scripts</summary>
+<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 7 references, 4 scripts</summary>
 <br>
 
 | File | What it gives the agent |
 | --- | --- |
 | [beat-catalogue.md](skills/architech-explainer-diagrams/references/beat-catalogue.md), [manim-render-and-timing.md](skills/architech-explainer-diagrams/references/manim-render-and-timing.md) | Nine diagram beats with truth checks; vertical setup, timing and rendering |
+| [editorial-diagrams.md](skills/architech-explainer-diagrams/references/editorial-diagrams.md) | Static SVG or offline HTML when a timed video is the wrong format |
 | [explainer_beats.py](skills/architech-explainer-diagrams/scripts/explainer_beats.py) | A room-area beat whose labels are computed from the source numbers |
 | [timecoded-prompts.md](skills/architech-shot-direction/references/timecoded-prompts.md), [video-to-video-changes.md](skills/architech-shot-direction/references/video-to-video-changes.md) | Beat-by-beat prompts with locks; swap, move and restyle from a target frame |
 | [beat_prompt.py](skills/architech-shot-direction/scripts/beat_prompt.py) | Checks beat timing and locks, then prints the prompt |
@@ -599,16 +615,16 @@ architech-creative-skills/
 ├── SOURCES.md                          specifications, tools and inspiration credits
 ├── shared/architech-house.md          rules every skill shares (copied into each skill)
 ├── skills/                            14 self-contained skills
-│   ├── architech-creative/             3 references, 1 script
-│   ├── architech-video-editor/         12 references, 12 scripts
+│   ├── architech-creative/             4 references, 1 script
+│   ├── architech-video-editor/         13 references, 12 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
-│   ├── architech-explainer-diagrams/   2 references, 1 script
+│   ├── architech-explainer-diagrams/   3 references, 1 script
 │   ├── architech-3d-animation/         2 references, 2 scripts
 │   ├── architech-2d-3d-render/         4 references, 3 scripts
 │   ├── architech-shot-direction/       2 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
-│   ├── architech-presentations/        2 references, 1 script
+│   ├── architech-presentations/        3 references, 1 script
 │   ├── architech-ui-ux-design/         10 references
 │   ├── architech-app-design/           2 references, 1 script
 │   ├── architech-frontend-build/       2 references, 2 scripts
@@ -669,7 +685,9 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Credits
 
-See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging inspiration, and the [upstream design review](docs/design-skill-review.md) for the scope of the public skill shortlist. The workflows, templates, examples and graphics in this repository are original. The nine craft passes in the UI/UX skill are adapted from Unslop under CC BY 4.0. No private files, client or employer work, media, fonts or component code are included.
+The [extended reference library](docs/extended-reference-library.md) maps upstream references to the newer diagram, deck, breakdown and preflight methods, and notes where not to add a dependency. Open the downloaded [editorial diagram](skills/architech-explainer-diagrams/examples/editorial-diagram.html) or [browser deck](skills/architech-presentations/examples/browser-deck.html) locally. With Playwright Core and Chromium, `CHROME_PATH=/path/to/chromium node evals/browser_artifacts.mjs` checks both examples.
+
+See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging inspiration, and the [design skill review](docs/design-skill-review.md) for the first public shortlist. The workflows, templates, examples and graphics in this repository are original. The nine craft passes in the UI/UX skill are adapted from Unslop under CC BY 4.0. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 

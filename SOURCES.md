@@ -16,7 +16,7 @@ This file credits the specifications, tools and public projects that informed Ar
 
 ## Design review and method credits
 
-The [design skill review](docs/design-skill-review.md) records which public design skills were read for method, and what this pack left out. Upstream installers, hooks and example code were not imported.
+The [design skill review](docs/design-skill-review.md) records the first public skill shortlist. The [extended reference library](docs/extended-reference-library.md) maps a later pass onto editorial diagrams, browser decks, matched breakdowns and tool preflight. Upstream installers, hooks and example code were not imported.
 
 - [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): the nine craft passes in the UI/UX skill are adapted from this work.
 - [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [Hallmark](https://github.com/Nutlope/hallmark), [ibelick/skills](https://github.com/ibelick/skills), [Emil Kowalski skills](https://github.com/emilkowalski/skills), [Hairline](https://github.com/lucasmarkes/hairline), [Anatomy](https://github.com/wheresryan22/anatomy), [Astryx](https://github.com/meta/astryx) and [21st.dev Magic](https://github.com/21st-dev/magic-mcp): method references for the design review. No text, themes or assets from those projects are included.
