@@ -1,6 +1,6 @@
 # ArchiTECH Frontend Build
 
-Approved designs built as accessible, fast frontend code, with design tokens as the single source and a tokens-to-CSS generator that checks contrast. Start with [SKILL.md](SKILL.md).
+Approved designs built as accessible, fast frontend code, with design tokens as the single source, a tokens-to-CSS generator that checks contrast, and notes for presenting a model in the browser. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -18,4 +18,4 @@ check at 375, 768 and 1280 px, and open a draft pull request with screenshots. D
 
 ## Credits
 
-Original writing and code. The idea of an automated anti-generic design check was inspired by [Nutlope/hallmark](https://github.com/Nutlope/hallmark) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill); the checks and code here are our own. The token format follows the spirit of the [Design Tokens Community Group](https://www.designtokens.org/) draft; the accessibility checks follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
+Original writing and code. The idea of an automated anti-generic design check was inspired by [Nutlope/hallmark](https://github.com/Nutlope/hallmark) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill); the checks and code here are our own. The token format follows the spirit of the [Design Tokens Community Group](https://www.designtokens.org/) draft; the accessibility checks follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/). Browser 3D notes are rewritten for architectural presentation. Loading and lighting cautions were informed by [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0); the notes here are modified and skip game mechanics. The WebGPU splat caution is informed by [3merillon/mote](https://github.com/3merillon/mote) (MIT). No upstream skill text or engine code is reused.

@@ -23,7 +23,7 @@ The design is the spec, the tokens are the contract, and the browser is the judg
 3. **Primitives,** then components, then pages: type and layout primitives, buttons and inputs, cards and navigation, then sections.
 4. **Responsive.** Fluid type with `clamp()`, container-aware components, images with `srcset` and set dimensions.
 5. **Motion.** Only transform and opacity, durations from tokens, and a `prefers-reduced-motion` path for everything.
-6. **Check** with `scripts/design_qa.mjs` at phone and desktop widths (fix every FAIL, judge every warning), then [build-checks.md](references/build-checks.md): side by side with the design at each breakpoint, keyboard-only pass, screen-reader spot check, Lighthouse or WebPageTest numbers, and no console errors.
+6. **Check** with `scripts/design_qa.mjs` at phone and desktop widths (fix every FAIL, judge every warning), then [build-checks.md](references/build-checks.md): side by side with the design at each breakpoint, keyboard-only pass, screen-reader spot check, Lighthouse or WebPageTest numbers, and no console errors. If the page shows a model, also follow [browser-3d-presentation.md](references/browser-3d-presentation.md).
 7. **Hand off** a draft pull request with screenshots at three widths, the numbers, and the verification record.
 
 ## Helper

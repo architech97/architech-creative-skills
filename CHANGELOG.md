@@ -4,6 +4,8 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added architectural Blender scene notes, short-film render planning, and browser 3D presentation notes, rewritten from public references and credited with their licences.
+
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 
 - Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.

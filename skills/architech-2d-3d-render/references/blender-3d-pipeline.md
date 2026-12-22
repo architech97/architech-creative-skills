@@ -48,6 +48,8 @@ python3 scripts/blender_mcp_client.py execute_code '{"code": "import bpy; print(
 
 A working setup returns scene information. Then check a viewport screenshot and a small test render before trusting the pipeline.
 
+For greybox order, collections, context massing and long-render checks, use [architectural-blender-scenes.md](architectural-blender-scenes.md).
+
 ## 2. Scene setup for architectural work
 
 1. **Inspect and report first:** Blender version, unit scale, real-world size yes or no, object and triangle counts, materials and parts with none, which parts are modelled and which are missing, and the memory a test render needs.

@@ -22,7 +22,7 @@ A 3D animation is a short film with a camera that obeys physics. Plan the shots,
 2. **Shot list** using [camera-moves.md](references/camera-moves.md): shot, move, lens, height, duration, what it reveals.
 3. **Camera paths.** Generate eased keyframes with `scripts/camera_path.py` (orbit, walk along points, crane, dolly) and check the SVG plan preview against the site plan before opening the 3D tool.
 4. **Blockout** in the 3D tool at low samples and low resolution; review timing with the soundtrack.
-5. **Look.** Lighting, materials and post settings from [blender-animation-pipeline.md](references/blender-animation-pipeline.md) or the matching settings in your engine.
+5. **Look.** Lighting, materials and post settings from [blender-animation-pipeline.md](references/blender-animation-pipeline.md) or the matching settings in your engine. For a short film, follow [cinematic-render-planning.md](references/cinematic-render-planning.md): greybox camera and sun, a motion draft, then one full-size frame before the delivery render.
 6. **Render** image sequences; for product or object spins use `scripts/turntable_blender.py` headless.
 7. **Edit** with architech-video-editor: cut, grade, sound, titles; encode delivery and chat-sized copies.
 8. **Check** for flicker, noise, popping geometry, scale against people and doors, motion sickness (too fast or too much rotation), then record what was verified.
