@@ -1,6 +1,6 @@
 # ArchiTECH 3D Animation
 
-Camera fly-throughs, orbits, turntables and exploded or build sequences for architecture and products, with a pure-Python camera-path generator and a headless Blender turntable script. Start with [SKILL.md](SKILL.md).
+Camera fly-throughs, orbits, turntables and exploded or build sequences for architecture and products, with a pure-Python camera-path generator, a headless Blender turntable script, and a short-film render plan. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -18,4 +18,4 @@ shot list, generate the camera paths with a plan preview, and render a low-sampl
 
 ## Credits
 
-Original writing and code. Blender is GPL-licensed software by the Blender Foundation; this skill only drives it through its Python API. Inspiration for agent-driven Blender work: [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and the community list [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender).
+Original writing and code. Blender is GPL-licensed software by the Blender Foundation; this skill only drives it through its Python API. Inspiration for agent-driven Blender work: [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (MIT, copyright 2026 blender-skills contributors) and the community list [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender). Short-film planning notes are original writing informed by [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender) (MIT, copyright 2026 the Cinematic City Blender contributors). No upstream skill text, scene or film is reused.

@@ -23,7 +23,7 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | A sketch, line drawing or elevation | A rendered view that keeps the drawn lines | Edit with a strict line lock |
 | A CAD plan or section | A rendered, minimalist or zoning drawing | 2D templates over the CAD underlay |
 | An approved render | Light, materials, furniture, weather, people, construction stage | One-variable edit of that render |
-| A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) |
+| A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) and [architectural scenes](references/architectural-blender-scenes.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
 
 ## 3. Lock the source

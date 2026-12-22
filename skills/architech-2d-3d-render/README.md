@@ -1,6 +1,6 @@
 # ArchiTECH 2D/3D Render
 
-Architectural images and drawings that stay faithful to their source: photoreal and presentation renders, relighting, people at true scale, rendered plans, sections, axonometric and exploded views, boards, and a free Blender pipeline. Start with [SKILL.md](SKILL.md).
+Architectural images and drawings that stay faithful to their source: photoreal and presentation renders, relighting, people at true scale, rendered plans, sections, axonometric and exploded views, boards, a free Blender pipeline, and notes for greybox scenes, context massing and long renders. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -14,4 +14,4 @@ Architectural images and drawings that stay faithful to their source: photoreal 
 
 ## Credits
 
-[Blender](https://www.blender.org/) and [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) (GPL-3.0-or-later), [Poly Haven](https://polyhaven.com/) (CC0), and the optional GPU tools listed with their licences in the pipeline reference. The prompt templates are original.
+[Blender](https://www.blender.org/) and [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) (GPL-3.0-or-later), [Poly Haven](https://polyhaven.com/) (CC0), and the optional GPU tools listed with their licences in the pipeline reference. The prompt templates are original. Architectural scene notes are original writing informed by [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (MIT) and [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender) (MIT); no upstream skill text, mesh or media is reused.

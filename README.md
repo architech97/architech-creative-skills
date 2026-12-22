@@ -38,6 +38,7 @@ npx skills add architech97/architech-creative-skills
 | Show how a model became a render or film | [Matched breakdowns](skills/architech-video-editor/references/reference-and-breakdown.md): lock the camera and crop, check landmarks, and separate visible evidence from guesses. The render helper skips overlays that would stretch either image. |
 | Build a cinematic 3D sequence or interactive experience | [Five model-led 3D workflows](skills/architech-creative/references/routes.md#five-model-led-3d-workflows): cinematic shots, walkthroughs, dioramas, browser games and exploded explainers. |
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
+| Plan a Blender still or a short architectural film | [Architectural scenes](skills/architech-2d-3d-render/references/architectural-blender-scenes.md) and [cinematic render planning](skills/architech-3d-animation/references/cinematic-render-planning.md): greybox camera and sun first, then full-size review. |
 
 The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
 
@@ -142,7 +143,7 @@ Show a real workflow without bloating the README.
 Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
-<summary><b>Inside 2D/3D Render</b>: 4 references, 3 scripts</summary>
+<summary><b>Inside 2D/3D Render</b>: 5 references, 3 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -151,6 +152,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [prompt-library.md](skills/architech-2d-3d-render/references/prompt-library.md) | 67 templates in 13 groups, from clay to photoreal and drawings to boards |
 | [qa-checklist.md](skills/architech-2d-3d-render/references/qa-checklist.md) | Ten-section source-versus-render check and a run log |
 | [blender-3d-pipeline.md](skills/architech-2d-3d-render/references/blender-3d-pipeline.md) | Free Blender route: setup, walkthrough camera, asset library |
+| [architectural-blender-scenes.md](skills/architech-2d-3d-render/references/architectural-blender-scenes.md) | Greybox camera and sun, collections, context massing, packed textures and full-size review |
 | [side_by_side.py](skills/architech-2d-3d-render/scripts/side_by_side.py) | Side by side, a 50% overlay and an edge check to spot drift |
 | [blender_mcp_headless.sh](skills/architech-2d-3d-render/scripts/blender_mcp_headless.sh), [blender_mcp_client.py](skills/architech-2d-3d-render/scripts/blender_mcp_client.py) | Drive a local Blender without opening its window |
 
@@ -247,7 +249,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 
 | File | What it gives the agent |
 | --- | --- |
-| [tokens-and-components.md](skills/architech-frontend-build/references/tokens-and-components.md), [build-checks.md](skills/architech-frontend-build/references/build-checks.md) | A token file format, build order and component states; checks before a draft pull request |
+| [tokens-and-components.md](skills/architech-frontend-build/references/tokens-and-components.md), [build-checks.md](skills/architech-frontend-build/references/build-checks.md), [browser-3d-presentation.md](skills/architech-frontend-build/references/browser-3d-presentation.md) | A token file format, build order and component states; checks before a draft pull request; loading, lighting and fallbacks for a model on a page |
 | [tokens_to_css.py](skills/architech-frontend-build/scripts/tokens_to_css.py), [tokens.json](skills/architech-frontend-build/examples/tokens.json) | Tokens to CSS custom properties for light and dark, with an optional Tailwind theme and a contrast check |
 | [design_qa.mjs](skills/architech-frontend-build/scripts/design_qa.mjs), [qa-sample.html](skills/architech-frontend-build/examples/qa-sample.html) | Headless-browser QA at phone and desktop widths: contrast, targets, overflow, type scale and generic-look tells |
 
@@ -259,7 +261,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 
 | File | What it gives the agent |
 | --- | --- |
-| [camera-moves.md](skills/architech-3d-animation/references/camera-moves.md), [blender-animation-pipeline.md](skills/architech-3d-animation/references/blender-animation-pipeline.md) | Shot lists, camera moves, speed and comfort limits; scene setup, render passes and encoding |
+| [camera-moves.md](skills/architech-3d-animation/references/camera-moves.md), [blender-animation-pipeline.md](skills/architech-3d-animation/references/blender-animation-pipeline.md), [cinematic-render-planning.md](skills/architech-3d-animation/references/cinematic-render-planning.md) | Shot lists, camera moves, speed and comfort limits; scene setup, render passes and encoding; greybox film planning and a full-size first frame |
 | [camera_path.py](skills/architech-3d-animation/scripts/camera_path.py), [turntable_blender.py](skills/architech-3d-animation/scripts/turntable_blender.py) | Eased orbit, walk, crane and dolly keyframes with a plan preview; a headless Blender turntable |
 
 </details>
@@ -532,15 +534,15 @@ architech-creative-skills/
 │   ├── architech-video-editor/         12 references, 12 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   2 references, 1 script
-│   ├── architech-3d-animation/         2 references, 2 scripts
-│   ├── architech-2d-3d-render/         4 references, 3 scripts
+│   ├── architech-3d-animation/         3 references, 2 scripts
+│   ├── architech-2d-3d-render/         5 references, 3 scripts
 │   ├── architech-shot-direction/       2 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
 │   ├── architech-presentations/        2 references, 1 script
 │   ├── architech-ui-ux-design/         9 references
 │   ├── architech-app-design/           2 references, 1 script
-│   ├── architech-frontend-build/       2 references, 2 scripts
+│   ├── architech-frontend-build/       3 references, 2 scripts
 │   └── architech-readme-demos/         2 references, 2 scripts
 ├── evals/                             behaviour evals and a smoke test for the scripts
 ├── scripts/
@@ -600,7 +602,7 @@ The [extended reference library](docs/extended-reference-library.md) maps upstre
 
 See the [upstream design review](docs/design-skill-review.md) for the scope, sources, and what the pack borrows as a method rather than a dependency.
 
-The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. The design skills added later are original too: the font pairings use typefaces under the [SIL Open Font License 1.1](https://openfontlicense.org/), the deck builder uses [python-pptx](https://github.com/scanny/python-pptx) (MIT), the design QA linter runs on [Playwright](https://github.com/microsoft/playwright) (Apache-2.0), and the ideas of searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides), with none of their text, data or code reused. No private files, client or employer work, media, fonts or component code are included.
+The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. The design skills added later are original too: the font pairings use typefaces under the [SIL Open Font License 1.1](https://openfontlicense.org/), the deck builder uses [python-pptx](https://github.com/scanny/python-pptx) (MIT), the design QA linter runs on [Playwright](https://github.com/microsoft/playwright) (Apache-2.0), and the ideas of searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides), with none of their text, data or code reused. Later Blender, film and browser notes are original writing informed by [blender-skills](https://github.com/arjun988/blender-skills) (MIT), [cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender) (MIT), [mote](https://github.com/3merillon/mote) (MIT) and [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0; notes rewritten and modified for architectural presentation, game mechanics unused). [ai-motion-studio](https://github.com/gmidave/ai-motion-studio) is a reference link only: its LICENSE file is MIT for its own scripts and docs, GitHub labels NOASSERTION, and none of its tools or text is copied. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 
