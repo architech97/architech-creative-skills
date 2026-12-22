@@ -18,13 +18,13 @@ One message, seen in one glance, built on a grid. The test is the thumbnail: if 
 
 ## Workflow
 
-1. **Brief.** Audience, the single message, where it lives (feed, story, A2 poster, banner), deadline, and must-use assets. Write the headline before opening a canvas.
+1. **Brief.** Audience, the single message, where it lives (feed, story, A2 poster, banner), deadline, and must-use assets. Write the headline before opening a canvas. If the message, the size or a must-use photo is missing, send the house brief lock and leave the canvas closed.
 2. **Format.** Pick the size, bleed and safe zones from [formats-and-art-direction.md](references/formats-and-art-direction.md), then draw the grid with `scripts/layout_grid.py` and work on top of it.
 3. **Hierarchy.** Three levels at most: headline, support, detail. Size steps from the type scale in `scripts/palette_check.py --scale`.
 4. **Style, colour and type.** With no brand to follow, shortlist a style, a palette and a font pairing with `scripts/design_search.py "<mood> <subject>"` (curated data in `data/design-data.json`, contrast reported for every palette). Assign roles (ground, ink, accent) from [colour-and-brand.md](references/colour-and-brand.md); run the checker on every pair you use.
 5. **Image.** Crop to the story, not the whole photo. For generated images, write the art-direction brief first.
 6. **Marks and icons.** Logos, lockups and icon sets follow the brand rules in colour-and-brand.md, including the 16 px test.
-7. **Pre-flight.** View at 100% and at thumbnail size, on light and dark, and print a proof at real size for anything physical. Check spelling, dates, names and every number against the source.
+7. **Pre-flight.** View at 100% and at thumbnail size, on light and dark, and print a proof at real size for anything physical. Check spelling, dates, names and every number against the source. A colour complaint comes back as a hex from the house feedback table. A creative-director pass on a poster is that list of values, and the file stays as drawn until the owner accepts an item.
 8. **Hand off** editable source, exports (PNG for screens, PDF/X with bleed for print), the font and image list, and the verification record.
 
 ## Helpers

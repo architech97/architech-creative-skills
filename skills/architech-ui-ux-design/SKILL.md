@@ -20,12 +20,12 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 
 ## Workflow
 
-1. **Orient.** Read DESIGN.md, the README and brand notes. Note the stack, routes and shared files. Identify the user, the main task and the outcome, and record what must survive: routes, media, anchors, forms, permissions, navigation, saved data, wording the owner chose. Capture the baseline commit and screenshots. Use real content, at real length.
+1. **Orient.** Read DESIGN.md, the README and brand notes. Note the stack, routes and shared files. Identify the user, the main task and the outcome, and record what must survive: routes, media, anchors, forms, permissions, navigation, saved data, wording the owner chose. Capture the baseline commit and screenshots. Use real content, at real length. When the request is thin, answer with the house brief lock before an audit or a build, and name files that were mentioned and not opened.
 2. **Lock the system.** An existing DESIGN.md is locked; a new one is derived from the existing site, logo and the owner's stated preferences, never from a ready-made theme.
-3. **Audit, no edits.** Run [anti-slop-audit.md](references/anti-slop-audit.md) (brand conformance, nine craft passes, content and honesty) plus [accessibility-performance.md](references/accessibility-performance.md). Choose one specialist pass from [review-routing.md](references/review-routing.md) when it adds evidence. Report findings only in audit mode; proceed on corrections already approved or explicitly requested.
+3. **Audit, no edits.** Run [anti-slop-audit.md](references/anti-slop-audit.md) (brand conformance, nine craft passes, content and honesty) plus [accessibility-performance.md](references/accessibility-performance.md). Choose one specialist pass from [review-routing.md](references/review-routing.md) when it adds evidence. Report findings only in audit mode; proceed on corrections already approved or explicitly requested. If the owner wants a creative-director second opinion, list look changes from the house rules and edit nothing. Locked DESIGN.md and source geometry stay as they are.
 4. **Plan.** For each approved finding: files, before and after, what must stay, and the writer. Anything that would change the brand is a proposal, not a change.
 5. **Build on a branch,** smallest diff first, in the project's own stack and components. Page patterns are in [page-structure.md](references/page-structure.md) and motion in [motion-interaction.md](references/motion-interaction.md). Give each interface a job: a portfolio runs selected work, project, evidence, related work or contact; a professional tool runs orient, inspect, act, then understand the result or recover. Run the build, tests and linters.
-6. **Verify** with ui-qa.md, then open the draft PR and report done, verified, proposed and blocked.
+6. **Verify** with ui-qa.md, then open the draft PR and report done, verified, proposed and blocked. Interactive UI and 3D scenes are checked as labelled states: default, hover, selected and exploded.
 
 ## Modes
 

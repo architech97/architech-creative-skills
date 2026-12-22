@@ -18,14 +18,14 @@ A 3D animation is a short film with a camera that obeys physics. Plan the shots,
 
 ## Workflow
 
-1. **Brief.** What the animation must show, the length (15, 30 or 60 s), aspect ratio (16:9, 9:16, 1:1), the soundtrack or narration, and the delivery format.
+1. **Brief.** What the animation must show, the length (15, 30 or 60 s), aspect ratio (16:9, 9:16, 1:1), the soundtrack or narration, and the delivery format. Send the house brief lock before a preview render when a drawing was cited and not attached, or when length, ratio or locks are still open.
 2. **Shot list** using [camera-moves.md](references/camera-moves.md): shot, move, lens, height, duration, what it reveals.
 3. **Camera paths.** Generate eased keyframes with `scripts/camera_path.py` (orbit, walk along points, crane, dolly) and check the SVG plan preview against the site plan before opening the 3D tool.
 4. **Blockout** in the 3D tool at low samples and low resolution; review timing with the soundtrack.
 5. **Look.** Lighting, materials and post settings from [blender-animation-pipeline.md](references/blender-animation-pipeline.md) or the matching settings in your engine.
 6. **Render** image sequences; for product or object spins use `scripts/turntable_blender.py` headless.
 7. **Edit** with architech-video-editor: cut, grade, sound, titles; encode delivery and chat-sized copies.
-8. **Check** for flicker, noise, popping geometry, scale against people and doors, motion sickness (too fast or too much rotation), then record what was verified.
+8. **Check** for flicker, noise, popping geometry, scale against people and doors, motion sickness (too fast or too much rotation), then record what was verified. Translate "too fast" or "busy" into seconds or one moving part with the house feedback table before another preview. A creative-director note on lighting or crop does not move the model.
 
 ## Helpers
 

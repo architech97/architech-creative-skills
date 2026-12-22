@@ -86,3 +86,35 @@ Generated people, props and planting get scale wrong more often than anything el
 | Phone or cup in the hand | palm-sized |
 
 Eye-level cameras sit at about 1.5-1.7 m with the horizon near eye level. If a figure looks too big, too small or floating, fix or regenerate the frame before using or animating it.
+
+## 7. Brief lock before building
+
+Before spending credits, or before a cut, a render, a deck, a page or any other build past a sketch, lock the brief and wait.
+
+1. Repeat the brief back in five lines: who it is for, the deliverable and its format, what stays locked, which sources were actually supplied, and what this pass will not do.
+2. List every gap that would otherwise require a guess, as `[Field]: what is missing -> specific default you will use`.
+3. List any referenced asset or line of copy that was not supplied. Do not draw a stand-in, invent a quotation, or fill in a dimension or a part name.
+4. Wait for the user's go-ahead before spending credits or starting that larger build.
+
+The five lines are the lock, not the work. A default is a proposal the user can replace.
+
+## 8. Measurable feedback
+
+Act on a note only when it names a value someone else can check. Translate a vague note first.
+
+| Vague note | Replace it with |
+|---|---|
+| The colour looks off | The hex at that timestamp or state, and the hex it should be |
+| It feels slow | The hold in seconds, and the hold to use instead |
+| It feels busy | The one element that should move, and everything that should hold still |
+
+Name the timestamp, the slide, the frame or the state. Leave every other part as it was.
+
+## 9. Creative director second opinion
+
+Optional. Use it when the owner asks for another view of the look.
+
+- Audit only. List concrete changes: a hex, a type size, a crop, a duration, a spacing value, or one element to remove.
+- Change nothing until the owner approves an item. Approval of one item is not approval of the list.
+- A locked brand rule outranks a taste note. Source architectural geometry outranks a taste note. This pass does not repaint a locked colour, rewrite locked wording, or move a wall, an opening or a level.
+- It does not spend credits, publish, or replace the skill's own checks.

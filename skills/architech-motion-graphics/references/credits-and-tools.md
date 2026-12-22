@@ -28,6 +28,7 @@ This skill is original writing and code. The projects below informed it; none of
 | [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Naming motion-design looks, the idea of a written look brief and review rubric, and drawing any frame from a single time value | MIT |
 | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Examples of short films written entirely as code from one prompt, behind the code-made films section | MIT |
 | [adrianhajdin/award-winning-website](https://github.com/adrianhajdin/award-winning-website) | Clip-path and scale scene changes, re-thought for frame progress | No licence file found; credited link only, nothing reused |
+| [@ElevenCreative](https://x.com/ElevenCreative) | The idea of a labelled frame grid, and of patching only the span a note names | Public posts, no licence stated; wording in this skill is original |
 
 ## Considered and skipped
 

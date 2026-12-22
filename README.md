@@ -39,7 +39,7 @@ npx skills add architech97/architech-creative-skills
 | Build a cinematic 3D sequence or interactive experience | [Five model-led 3D workflows](skills/architech-creative/references/routes.md#five-model-led-3d-workflows): cinematic shots, walkthroughs, dioramas, browser games and exploded explainers. |
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
 
-The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
+The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added. Build notes for the diorama and the exploded explainer are in [interactive-3d-web.md](skills/architech-frontend-build/references/interactive-3d-web.md). The clay blockout used as a motion reference is in [motion-reference.md](skills/architech-shot-direction/references/motion-reference.md).
 
 ## All skills
 
@@ -64,14 +64,14 @@ Work out the flow, states and accessibility. The web and app skills meet here, b
 
 Build or fix the approved design in the project’s existing stack.
 
-- [Frontend Build](skills/architech-frontend-build/SKILL.md): Responsive HTML/CSS or framework work, tokens and browser QA.
+- [Frontend Build](skills/architech-frontend-build/SKILL.md): Responsive HTML/CSS or framework work, tokens, browser QA and single-file 3D viewers.
 
 ### Video editing and shot direction
 
 Separate the final cut from the creation of individual shots.
 
 - [Video Editor](skills/architech-video-editor/SKILL.md): Cuts, pacing, narration, captions, sound and matched model-to-render breakdowns.
-- [Shot Direction](skills/architech-shot-direction/SKILL.md): Time-coded shot prompts, continuity, camera and identity controls.
+- [Shot Direction](skills/architech-shot-direction/SKILL.md): Time-coded shot prompts, continuity, camera and identity controls, plus an optional blockout motion reference.
 
 ### Architectural rendering and 3D animation
 
@@ -103,7 +103,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>38</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -250,6 +250,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 | [tokens-and-components.md](skills/architech-frontend-build/references/tokens-and-components.md), [build-checks.md](skills/architech-frontend-build/references/build-checks.md) | A token file format, build order and component states; checks before a draft pull request |
 | [tokens_to_css.py](skills/architech-frontend-build/scripts/tokens_to_css.py), [tokens.json](skills/architech-frontend-build/examples/tokens.json) | Tokens to CSS custom properties for light and dark, with an optional Tailwind theme and a contrast check |
 | [design_qa.mjs](skills/architech-frontend-build/scripts/design_qa.mjs), [qa-sample.html](skills/architech-frontend-build/examples/qa-sample.html) | Headless-browser QA at phone and desktop widths: contrast, targets, overflow, type scale and generic-look tells |
+| [interactive-3d-web.md](skills/architech-frontend-build/references/interactive-3d-web.md) | Single-file project viewer and exploded explainer on an exported `.glb` |
 
 </details>
 
@@ -289,7 +290,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 </details>
 
 <details>
-<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 6 references, 4 scripts</summary>
+<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 7 references, 4 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -297,6 +298,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 | [beat-catalogue.md](skills/architech-explainer-diagrams/references/beat-catalogue.md), [manim-render-and-timing.md](skills/architech-explainer-diagrams/references/manim-render-and-timing.md) | Nine diagram beats with truth checks; vertical setup, timing and rendering |
 | [explainer_beats.py](skills/architech-explainer-diagrams/scripts/explainer_beats.py) | A room-area beat whose labels are computed from the source numbers |
 | [timecoded-prompts.md](skills/architech-shot-direction/references/timecoded-prompts.md), [video-to-video-changes.md](skills/architech-shot-direction/references/video-to-video-changes.md) | Beat-by-beat prompts with locks; swap, move and restyle from a target frame |
+| [motion-reference.md](skills/architech-shot-direction/references/motion-reference.md) | Optional clay blockout passed as a motion reference, with the geometry lock and the slow-rotation limit |
 | [beat_prompt.py](skills/architech-shot-direction/scripts/beat_prompt.py) | Checks beat timing and locks, then prints the prompt |
 | [demo-gifs.md](skills/architech-readme-demos/references/demo-gifs.md), [readme-motion.md](skills/architech-readme-demos/references/readme-motion.md) | GIF formats, encoding and budgets; animated SVG that GitHub shows safely |
 | [frames_to_gif.mjs](skills/architech-readme-demos/scripts/frames_to_gif.mjs), [check_readme_media.py](skills/architech-readme-demos/scripts/check_readme_media.py) | Encode a looping GIF, then check sizes, SVG safety and alt text |
@@ -534,13 +536,13 @@ architech-creative-skills/
 │   ├── architech-explainer-diagrams/   2 references, 1 script
 │   ├── architech-3d-animation/         2 references, 2 scripts
 │   ├── architech-2d-3d-render/         4 references, 3 scripts
-│   ├── architech-shot-direction/       2 references, 1 script
+│   ├── architech-shot-direction/       3 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
 │   ├── architech-presentations/        2 references, 1 script
 │   ├── architech-ui-ux-design/         9 references
 │   ├── architech-app-design/           2 references, 1 script
-│   ├── architech-frontend-build/       2 references, 2 scripts
+│   ├── architech-frontend-build/       3 references, 2 scripts
 │   └── architech-readme-demos/         2 references, 2 scripts
 ├── evals/                             behaviour evals and a smoke test for the scripts
 ├── scripts/
@@ -592,7 +594,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 32 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 38 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 
@@ -600,7 +602,7 @@ The [extended reference library](docs/extended-reference-library.md) maps upstre
 
 See the [upstream design review](docs/design-skill-review.md) for the scope, sources, and what the pack borrows as a method rather than a dependency.
 
-The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. The design skills added later are original too: the font pairings use typefaces under the [SIL Open Font License 1.1](https://openfontlicense.org/), the deck builder uses [python-pptx](https://github.com/scanny/python-pptx) (MIT), the design QA linter runs on [Playwright](https://github.com/microsoft/playwright) (Apache-2.0), and the ideas of searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides), with none of their text, data or code reused. No private files, client or employer work, media, fonts or component code are included.
+The workflows, templates, examples and graphics are original. The nine craft passes in the UI/UX skill are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The realism blocks for AI video follow widely shared public advice on making AI video look real, rewritten in our own words. The motion and media skills are original writing and code informed by public projects, each credited with its licence in the skill: [Remotion](https://github.com/remotion-dev/remotion) (Remotion licence), [Lottie](https://github.com/airbnb/lottie-web), [two.js](https://github.com/jonobr1/two.js), [Konva](https://github.com/konvajs/konva), [Motion](https://github.com/motiondivision/motion), [Manim Community](https://github.com/ManimCommunity/manim), [gifenc](https://github.com/mattdesl/gifenc), [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15), [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), [NullMotion](https://github.com/blixvip/NullMotion), [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [Scenario's skills](https://github.com/scenario-labs/skills) (all MIT), and [Blender](https://www.blender.org/) (GPL). Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only; nothing from them is reused. Third-party tools and references keep their own licences, listed in each skill. The design skills added later are original too: the font pairings use typefaces under the [SIL Open Font License 1.1](https://openfontlicense.org/), the deck builder uses [python-pptx](https://github.com/scanny/python-pptx) (MIT), the design QA linter runs on [Playwright](https://github.com/microsoft/playwright) (Apache-2.0), and the ideas of searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides), with none of their text, data or code reused. The brief lock, the measurable-feedback table, the optional creative-director pass, the coded-animation preview grid and the two interactive 3D workflows are original wording inspired by [@ElevenCreative](https://x.com/ElevenCreative)'s creative-studio prompting guide. No prompt from that guide is reused, and none of these steps requires that studio, a particular model or a paid connector. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 

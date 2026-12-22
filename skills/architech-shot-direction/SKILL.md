@@ -1,6 +1,6 @@
 ---
 name: architech-shot-direction
-description: ArchiTECH Shot Direction. Direct AI video generation for architecture and design films one shot at a time - time-coded multi-beat prompts with camera, action, light and sound per beat, locks that keep a building, a person or a product exact, video-to-video changes (swap one element, move the performance to a new place, restyle the whole take) built from a photographed target frame, cheap low-resolution drafts before any final, and a per-clip check against the source. Includes a tested prompt builder that validates beat timing. Use it whenever someone wants a generated shot, B-roll, a camera move around a model, a time-coded prompt, a product or outfit swap in existing footage, or a restyle of a take, even if they only say "make this clip".
+description: ArchiTECH Shot Direction. Direct AI video generation for architecture and design films one shot at a time - time-coded multi-beat prompts with camera, action, light and sound per beat, locks that keep a building, a person or a product exact, video-to-video changes (swap one element, move the performance to a new place, restyle the whole take) built from a photographed target frame, cheap low-resolution drafts before any final, and a per-clip check against the source. Includes a tested prompt builder that validates beat timing. Use it whenever someone wants a generated shot, B-roll, a camera move around a model, a time-coded prompt, a product or outfit swap in existing footage, or a restyle of a take, or a move that should follow a clay blockout, even if they only say "make this clip".
 ---
 
 # ArchiTECH Shot Direction
@@ -18,11 +18,11 @@ One shot, one job, written like a camera report: what is in frame, what moves, w
 
 ## Workflow
 
-1. **Shot card.** For each shot: purpose in the edit, length, aspect ratio, start frame or reference, locks, and the line of narration it sits under.
+1. **Shot card.** For each shot: purpose in the edit, length, aspect ratio, start frame or reference, locks, and the line of narration it sits under. If length, locks or the reference frame are missing, send the house brief lock and do not generate.
 2. **Beats.** Split the shot into 2-4 time-coded beats with camera, action, light and sound, following [timecoded-prompts.md](references/timecoded-prompts.md). Write them as a JSON spec and build the prompt with `scripts/beat_prompt.py`, which checks that beats cover the whole length, don't overlap and aren't too short.
-3. **Changing existing footage?** Pick the mode (swap, move or restyle) and make a target frame first, per [video-to-video-changes.md](references/video-to-video-changes.md).
+3. **Changing existing footage?** Pick the mode (swap, move or restyle) and make a target frame first, per [video-to-video-changes.md](references/video-to-video-changes.md). For a new photoreal move that should follow a real camera, render the clay blockout first, as in [motion-reference.md](references/motion-reference.md).
 4. **Draft** once the owner approves the cost. Keep the prompt, seed, settings and source with each output.
-5. **Check every clip** against the source and the locks at 100%: first, middle and last frame, plus crops of anything locked. Human scale against doors, steps and counters (house rules). Note any provider watermark; use clean exports or replace the clip.
+5. **Check every clip** against the source and the locks at 100%: first, middle and last frame, plus crops of anything locked. Human scale against doors, steps and counters (house rules). Note any provider watermark; use clean exports or replace the clip. A complaint about colour or pace needs a hex or a timestamp from the house feedback table before another paid take. A creative-director list cannot relax a geometry lock.
 6. **Finalise** keepers only, then hand the clips, their prompts and the check results to the Video Editor skill.
 
 ## Scope
