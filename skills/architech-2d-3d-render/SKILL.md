@@ -55,6 +55,6 @@ For a walkthrough, document path, eye height, speed, frame rate and duration, an
 
 | Script | Does |
 |---|---|
-| `side_by_side.py` | Labelled source and result side by side, a 50% blend overlay, and source edges over the result, with an aspect-ratio warning (Python 3.9+, Pillow) |
+| `side_by_side.py` | Labelled source and result side by side, a 50% blend overlay, and source edges over the result, overlays only for equal aspect ratios; same crop and camera still need verification (Python 3.9+, Pillow) |
 | `blender_mcp_headless.sh` | Starts Blender's UI on a virtual display so the MCP add-on can listen on localhost on a headless Linux machine (needs Blender, xvfb and the add-on installed) |
 | `blender_mcp_client.py` | Minimal localhost client for smoke-testing the MCP add-on |

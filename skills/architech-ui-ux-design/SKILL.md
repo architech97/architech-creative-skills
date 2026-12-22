@@ -42,3 +42,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 - Breakpoints from the content, not device names. Equal projects get stable columns, matching image frames and aligned captions; a featured span is a decision, not a fix for a broken grid. Test real title wrapping, mixed images, missing media and odd counts.
 - Native semantic controls with every state that applies: default, hover, focus-visible, pressed, selected, disabled, loading, empty, error and success. Distinguish no data, no filter matches and a failed fetch; keep input on errors and offer recovery.
 - Tokens as CSS custom properties; components use tokens, never raw values.
+
+## Targeted evidence on a risky interaction
+
+Replay the same real task during zoom and an async refresh, and with a soft keyboard on a real device when available. Watch for fixed controls blocking input, input loss and broken focus or return state. Report what was simulated. Compare the longest real or localized heading with loaded and fallback fonts. Keep styling preferences separate from reproducible usability or accessibility failures; record a reason and review date for any waived style-only warning.

@@ -6,7 +6,7 @@ Public repositories that are useful for motion-graphic inserts, transitions and 
 |---|---|---|
 | [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Motion-design style library (flat vector, line art, isometric, cel-boil doodles, HUD and more) with a deterministic HTML/Canvas renderer (`renderAt(t)`) and procedural audio helpers | MIT |
 | [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) | Curated video-generation prompt examples, including camera and multi-beat patterns | MIT |
-| [blixvip/NullMotion](https://github.com/blixvip/NullMotion) | Before/after and stage-by-stage breakdown presentations, useful for showing prompt → clay → final render in sync | No project-wide open-source licence selected; reference only |
+| [blixvip/NullMotion](https://github.com/blixvip/NullMotion) | Before/after and stage-by-stage breakdown presentations, useful for showing prompt → clay → final render in sync | MIT repository code; footage, examples and brands require their own clearance |
 | [adrianhajdin/award-winning-website](https://github.com/adrianhajdin/award-winning-website) | Scene-change transitions and motion-graphic effects (GSAP-based web animation) that can inspire video transitions | Check the repository |
 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Shot-by-shot breakdown of a reference video: how each shot was made, overlays, captions, sound | Apache-2.0 |
 | [motionvideohq/motionvideo.xyz](https://github.com/motionvideohq/motionvideo.xyz) | Gallery of code-made motion videos with prompts | MIT for the website source; brand and Pro content excluded |
