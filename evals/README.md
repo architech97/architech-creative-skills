@@ -15,6 +15,8 @@ The dependency-free handoff checker has its own local success and failure tests:
 
 Run `python3 evals/test_chart_inputs.py` to verify date spacing and invalid chart input handling.
 
+Run `python3 evals/test_export_qa.py` to synthesise tiny MP4s and check export QA PASS/FAIL cases plus the review evidence pack (ffmpeg, numpy and Pillow).
+
 ## Behaviour evals (scored)
 
 [evals.json](evals.json) lists at least two prompts per skill, each with the behaviour a good answer shows. Give the prompt to an agent with the skill installed, then mark each expected check as pass or fail, by hand or with your own grader. A skill change should not lower its score.

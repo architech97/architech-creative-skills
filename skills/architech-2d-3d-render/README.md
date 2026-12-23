@@ -1,6 +1,6 @@
 # ArchiTECH 2D/3D Render
 
-Architectural images and drawings that stay faithful to their source: photoreal and presentation renders, relighting, people at true scale, rendered plans, sections, axonometric and exploded views, boards, and a free Blender pipeline. Start with [SKILL.md](SKILL.md).
+Architectural images and drawings that stay faithful to their source: photoreal and presentation renders, relighting, people at true scale, rendered plans, sections, axonometric and exploded views, boards, a stills-and-lighting approval gate, and a free Blender pipeline. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 

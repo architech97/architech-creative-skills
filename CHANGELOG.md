@@ -4,6 +4,9 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added export QA (`qa_export.py`) and a visual-review evidence pack (`review_evidence.py`) for finished reels, plus a single `timing.json` clock for cuts, captions, doodles and effects.
+- Documented a stills-first lighting approval gate, four-angle reference comparison, numeric motion specs, and a deterministic Three.js viewer capture pattern that keeps the model as the source of truth.
+
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 
 - Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.

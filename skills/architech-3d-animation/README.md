@@ -1,12 +1,13 @@
 # ArchiTECH 3D Animation
 
-Camera fly-throughs, orbits, turntables and exploded or build sequences for architecture and products, with a pure-Python camera-path generator and a headless Blender turntable script. Start with [SKILL.md](SKILL.md).
+Camera fly-throughs, orbits, turntables and exploded or build sequences for architecture and products, with a pure-Python camera-path generator, a headless Blender turntable script, numeric motion specs and an optional interactive viewer pattern. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
 - Python 3.9+ (standard library only) for `scripts/camera_path.py`.
 - [Blender](https://www.blender.org/) 3.6 or newer for `scripts/turntable_blender.py` (run with `blender -b file.blend -P scripts/turntable_blender.py -- --object Chair --frames 120`). The camera-path generator was tested; the Blender script was checked for syntax but not rendered in our test environment, so run a short preview first.
 - Any 3D tool for the rest; the camera keyframes are plain JSON you can import with a few lines in Blender, Unreal or Three.js.
+- Optional: Three.js and GSAP only if the project already uses them for an interactive viewer. Capture needs a local Chromium-family browser and ffmpeg; a GPU is not required.
 
 ## Example prompt
 

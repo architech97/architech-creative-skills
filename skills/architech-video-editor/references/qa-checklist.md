@@ -2,6 +2,17 @@
 
 Run it on the exact export before anything goes for review, and again after every fix. "Checked" means you watched, listened to or opened the evidence yourself; an automated report alone is not a check. Record each item with the status words and evidence in the house rules (section 5).
 
+## Export measurements
+
+```bash
+python3 scripts/qa_export.py final.mp4                  # reel preset (default)
+python3 scripts/qa_export.py final.mp4 --preset loop --seam
+python3 scripts/qa_export.py final.mp4 --json
+python3 scripts/qa_export.py final.mp4 --max-freeze 1.5 --max-black 0.25
+```
+
+The reel preset allows a hold of about 1.25 s and a dark beat of about 0.20 s, so a narrated pause or a short night cut does not false-fail. A stuck picture, a blackout, a missing frame, loudness outside -14 ± 1.0 LUFS, or true peak above -1.0 dBTP still fails. Use `--preset loop` for silent-style loops with a seam check, and `--preset strict` when every hold must be justified by hand.
+
 ## Per clip, before it goes into the cut
 
 - [ ] Lip-sync matches the exact line; the line isn't cut off; pronunciation as planned.
@@ -39,6 +50,8 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 
 ## 4. Visuals
 
+- [ ] Automated export QA on the encoded file (`python3 scripts/qa_export.py final.mp4`); record every PASS/FAIL number.
+- [ ] Evidence pack built (`python3 scripts/review_evidence.py final.mp4 --out qa/review`) and reviewed with [visual-review.md](visual-review.md).
 - [ ] Contact sheet reviewed (`scripts/contact_sheet.sh final.mp4 sheet.jpg 1`), plus stills at each cut and transition.
 - [ ] Backgrounds sharp; whips are smooth horizontal smears on stills at start, middle and end, never ghost copies.
 - [ ] Doodles timed to their words, clear of faces, captions and UI text, readable on light and dark scenes; at most one or two at a time.
@@ -48,7 +61,7 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 
 ## 5. Sound
 
-- [ ] About -14 LUFS integrated, true peak at or below -1 dBTP, measured on the encoded file (`scripts/loudness_check.sh`).
+- [ ] About -14 LUFS integrated, true peak at or below -1 dBTP, measured on the encoded file (`scripts/loudness_check.sh` or the loudness rows from `scripts/qa_export.py`).
 - [ ] Music and effects under the voice; no effect masks a word; the ending fades cleanly.
 - [ ] Every music and sound licence recorded.
 - [ ] Listen to the encoded master on representative stereo and mono or a phone if available; mark unverified playback honestly.
@@ -59,7 +72,7 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 - [ ] Thumbnail and post copy follow thumbnails-and-post-copy.md.
 - [ ] Rights, labels and credits in place; nothing uploaded, posted or scheduled.
 
-Keep with the delivery: the contact sheet, key stills (transitions, doodles, corners), the speech report, the loudness reading, ffprobe output for both exports, and a short list of what was checked and what is still open.
+Keep with the delivery: the export QA report, the evidence pack, the contact sheet, key stills (transitions, doodles, corners), the speech report, the loudness reading, ffprobe output for both exports, and a short list of what was checked and what is still open.
 
 ## Synthetic example: annotate a floor plan without hiding it
 

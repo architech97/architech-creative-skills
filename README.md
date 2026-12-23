@@ -9,7 +9,7 @@
 <p align="center">
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
   <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
-  <img alt="33 helper scripts" src="https://img.shields.io/badge/helper%20scripts-33-2a2420">
+  <img alt="35 helper scripts" src="https://img.shields.io/badge/helper%20scripts-35-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills standard" src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-795333"></a>
 </p>
 
@@ -36,6 +36,7 @@ npx skills add architech97/architech-creative-skills
 | Explain a workflow, plan or section | [Editorial diagrams](skills/architech-explainer-diagrams/references/editorial-diagrams.md): use static SVG, offline HTML or a timed video. The [HTML example](skills/architech-explainer-diagrams/examples/editorial-diagram.html) keeps every relationship readable without JavaScript. |
 | Present without a slide app or network | [Browser decks](skills/architech-presentations/references/browser-decks.md): use keyboard controls and an all-slides print view. Keep PPTX when editable slides matter. [Open the example source](skills/architech-presentations/examples/browser-deck.html), then download the HTML to try it locally. |
 | Show how a model became a render or film | [Matched breakdowns](skills/architech-video-editor/references/reference-and-breakdown.md): lock the camera and crop, check landmarks, and separate visible evidence from guesses. The render helper skips overlays that would stretch either image. |
+| Check a finished reel with numbers | [Export QA](skills/architech-video-editor/references/qa-checklist.md): measure frames, freezes, black runs, loudness and true peak, then review a contact sheet, squint strip and numbered-fix table. |
 | Build a cinematic 3D sequence or interactive experience | [Five model-led 3D workflows](skills/architech-creative/references/routes.md#five-model-led-3d-workflows): cinematic shots, walkthroughs, dioramas, browser games and exploded explainers. |
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
 
@@ -103,7 +104,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>33</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>32</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>35</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>34</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -128,7 +129,7 @@ Show a real workflow without bloating the README.
     </td>
     <td width="33%" valign="top">
       <a href="skills/architech-video-editor/SKILL.md"><img src="assets/card-video.svg" width="100%" alt="Video Editor card: a phone frame plays a reel with a progress line, a white pen circle and captions lighting up word by word."></a>
-      <p><b>Video Editor</b><br>Narrated reels, Shorts, explainers and walkthroughs cut to the words: speech QA, kinetic captions, white-pen doodles, three house looks, sound at -14 LUFS and delivery exports, with seven tested helpers.</p>
+      <p><b>Video Editor</b><br>Narrated reels, Shorts, explainers and walkthroughs cut to the words: speech QA, kinetic captions, white-pen doodles, three house looks, sound at -14 LUFS, export measurements and delivery copies, with tested helpers.</p>
       <p><a href="skills/architech-video-editor/SKILL.md">Open the skill →</a></p>
     </td>
     <td width="33%" valign="top">
@@ -142,7 +143,7 @@ Show a real workflow without bloating the README.
 Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
-<summary><b>Inside 2D/3D Render</b>: 4 references, 3 scripts</summary>
+<summary><b>Inside 2D/3D Render</b>: 5 references, 3 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -151,13 +152,14 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [prompt-library.md](skills/architech-2d-3d-render/references/prompt-library.md) | 67 templates in 13 groups, from clay to photoreal and drawings to boards |
 | [qa-checklist.md](skills/architech-2d-3d-render/references/qa-checklist.md) | Ten-section source-versus-render check and a run log |
 | [blender-3d-pipeline.md](skills/architech-2d-3d-render/references/blender-3d-pipeline.md) | Free Blender route: setup, walkthrough camera, asset library |
+| [stills-lighting-gate.md](skills/architech-2d-3d-render/references/stills-lighting-gate.md) | Approve beat stills and three labelled lights before animation; four-angle comparison with percentage differences |
 | [side_by_side.py](skills/architech-2d-3d-render/scripts/side_by_side.py) | Side by side, a 50% overlay and an edge check to spot drift |
 | [blender_mcp_headless.sh](skills/architech-2d-3d-render/scripts/blender_mcp_headless.sh), [blender_mcp_client.py](skills/architech-2d-3d-render/scripts/blender_mcp_client.py) | Drive a local Blender without opening its window |
 
 </details>
 
 <details>
-<summary><b>Inside Video Editor</b>: 12 references, 12 scripts</summary>
+<summary><b>Inside Video Editor</b>: 15 references, 14 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -167,9 +169,11 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [transitions-and-motion.md](skills/architech-video-editor/references/transitions-and-motion.md), [audio-and-sound.md](skills/architech-video-editor/references/audio-and-sound.md) | Two pacings, wipes, music beds and loudness |
 | [ffmpeg-recipes.md](skills/architech-video-editor/references/ffmpeg-recipes.md) | Framing, progress line, wipe and the export table |
 | [generation-prompts.md](skills/architech-video-editor/references/generation-prompts.md) | Avatar and B-roll prompts with a realism block |
-| [qa-checklist.md](skills/architech-video-editor/references/qa-checklist.md), [thumbnails-and-post-copy.md](skills/architech-video-editor/references/thumbnails-and-post-copy.md), [reference-libraries.md](skills/architech-video-editor/references/reference-libraries.md) | Per-clip review, covers, post copy and tool notes |
+| [qa-checklist.md](skills/architech-video-editor/references/qa-checklist.md), [visual-review.md](skills/architech-video-editor/references/visual-review.md), [reel-timing.md](skills/architech-video-editor/references/reel-timing.md) | Export measurements, evidence-pack review and one timing clock |
+| [thumbnails-and-post-copy.md](skills/architech-video-editor/references/thumbnails-and-post-copy.md), [reference-libraries.md](skills/architech-video-editor/references/reference-libraries.md) | Covers, post copy and tool notes |
 | [words_qa.py](skills/architech-video-editor/scripts/words_qa.py), [captions_ass.py](skills/architech-video-editor/scripts/captions_ass.py) | Speech check against the script, then styled captions |
 | [doodle_overlay.py](skills/architech-video-editor/scripts/doodle_overlay.py), [contact_sheet.sh](skills/architech-video-editor/scripts/contact_sheet.sh) | Transparent pen overlays and a frame grid for review |
+| [qa_export.py](skills/architech-video-editor/scripts/qa_export.py), [review_evidence.py](skills/architech-video-editor/scripts/review_evidence.py) | PASS/FAIL export measurements and a reviewer evidence pack |
 | [loudness_check.sh](skills/architech-video-editor/scripts/loudness_check.sh), [loudnorm_2pass.sh](skills/architech-video-editor/scripts/loudnorm_2pass.sh), [export_delivery.sh](skills/architech-video-editor/scripts/export_delivery.sh) | Measure, normalise to -14 LUFS and export |
 | [animation-extensions.md](skills/architech-video-editor/references/animation-extensions.md) | Optional Lottie doodles, self-drawing strokes, Manim beats and README GIFs |
 | [lottie_doodles.py](skills/architech-video-editor/scripts/lottie_doodles.py), [LottieDoodle.tsx](skills/architech-video-editor/scripts/remotion/LottieDoodle.tsx), [DrawOnStroke.tsx](skills/architech-video-editor/scripts/remotion/DrawOnStroke.tsx) | White-pen doodles as Lottie JSON, and doodle strokes timed to words |
@@ -259,7 +263,8 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 
 | File | What it gives the agent |
 | --- | --- |
-| [camera-moves.md](skills/architech-3d-animation/references/camera-moves.md), [blender-animation-pipeline.md](skills/architech-3d-animation/references/blender-animation-pipeline.md) | Shot lists, camera moves, speed and comfort limits; scene setup, render passes and encoding |
+| [camera-moves.md](skills/architech-3d-animation/references/camera-moves.md), [numeric-motion.md](skills/architech-3d-animation/references/numeric-motion.md), [blender-animation-pipeline.md](skills/architech-3d-animation/references/blender-animation-pipeline.md) | Shot lists, camera moves, numeric damping and lenses; scene setup, render passes and encoding |
+| [interactive-viewer.md](skills/architech-3d-animation/references/interactive-viewer.md) | Optional Three.js viewer with `renderAt(t)` capture; the model stays the source of truth |
 | [camera_path.py](skills/architech-3d-animation/scripts/camera_path.py), [turntable_blender.py](skills/architech-3d-animation/scripts/turntable_blender.py) | Eased orbit, walk, crane and dolly keyframes with a plan preview; a headless Blender turntable |
 
 </details>
@@ -529,11 +534,11 @@ Tell the assistant the audience, the goal, the source assets or revision, what m
 architech-creative-skills/
 ├── shared/architech-house.md          rules every skill shares (copied into each skill)
 ├── skills/                            14 self-contained skills
-│   ├── architech-video-editor/         12 references, 12 scripts
+│   ├── architech-video-editor/         15 references, 14 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   2 references, 1 script
-│   ├── architech-3d-animation/         2 references, 2 scripts
-│   ├── architech-2d-3d-render/         4 references, 3 scripts
+│   ├── architech-3d-animation/         4 references, 2 scripts
+│   ├── architech-2d-3d-render/         5 references, 3 scripts
 │   ├── architech-shot-direction/       2 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
@@ -592,7 +597,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 32 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, both plugin manifests, local links, and that no substantial line appears twice anywhere in the bundle. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 34 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 

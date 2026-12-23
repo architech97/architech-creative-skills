@@ -25,6 +25,26 @@
    ]
   },
   {
+   "skill": "architech-video-editor",
+   "id": "export-qa-numbers",
+   "prompt": "Use the ArchiTECH Video Editor skill. The vertical reel is exported. Check the finished MP4 before I review it.",
+   "expect": [
+    "Runs automated export QA and reports frame count, freeze, black, loudness and true peak with numbers",
+    "Builds a visual evidence pack and writes numbered fixes as time, issue, measured number and owner",
+    "Does not call the cut good without a measurement"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "timing-json-clock",
+   "prompt": "Use the ArchiTECH Video Editor skill. Re-time the captions, doodles and whoosh after the voiceover changed.",
+   "expect": [
+    "Updates one timing file that picture, captions, doodles and effects all read",
+    "Places the sound effect one frame after its picture event",
+    "Does not invent a second set of times in the editor"
+   ]
+  },
+  {
    "skill": "architech-motion-graphics",
    "id": "word-timed-title",
    "prompt": "Use the ArchiTECH Motion Graphics skill. Animate the word 'courtyard' being circled when the narrator says it.",

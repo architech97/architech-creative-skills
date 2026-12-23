@@ -38,7 +38,7 @@ Set view scale, orientation, crop, cut plane or depth, linked visibility and pha
 
 1. Build the prompt from the blocks in [prompt-framework.md](references/prompt-framework.md), starting from the closest template in [prompt-library.md](references/prompt-library.md). Fill every placeholder with project facts; mark unknowns as proposed.
 2. The original source is always image 1. References come after it, each with one named role. Never use an earlier AI edit as the base: it carries its drift forward.
-3. Change one variable per iteration, keeping camera and materials fixed while testing light, and light fixed while testing materials.
+3. Change one variable per iteration, keeping camera and materials fixed while testing light, and light fixed while testing materials. Before animation or a long sequence, approve stills and three labelled lighting options as in [stills-lighting-gate.md](references/stills-lighting-gate.md).
 4. Fix locally with a masked or "change only X" edit on the approved image instead of regenerating the frame.
 5. Post-process lightly: exposure, white balance, verticals, a low-creativity upscale, fine grain last. Recheck the facade after upscaling.
 6. Compare against the source with `scripts/side_by_side.py` and run [qa-checklist.md](references/qa-checklist.md). Log the prompt, references, tool, settings, seed and the change that helped.
@@ -49,7 +49,7 @@ Document units, axes, handedness, origin and linked transforms. When reading raw
 
 ## 7. Motion and export
 
-For a walkthrough, document path, eye height, speed, frame rate and duration, and preview the whole route at low resolution before committing. Inspect clearances, clipping, roll, exposure and continuity at thresholds, turns and cuts. Verify the reopened final files; missing validation means preview, not verified final. Moving shots and AI clips go on to the `architech-video-editor` skill.
+For a walkthrough, document path, eye height, speed, frame rate and duration, and preview the whole route at low resolution before committing. Inspect clearances, clipping, roll, exposure and continuity at thresholds, turns and cuts. Verify the reopened final files; missing validation means preview, not verified final. Moving shots and AI clips go on to the `architech-video-editor` skill. Four-angle comparison against a reference, with the three largest percentage differences, is in [stills-lighting-gate.md](references/stills-lighting-gate.md).
 
 ## Scripts
 

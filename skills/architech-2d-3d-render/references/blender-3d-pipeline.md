@@ -79,6 +79,7 @@ Eye height 1.6 m inside at about 1 m per second, Bezier-eased in and out of ever
 - **Sections:** use a boolean cut with a large box, or the camera clip start, to cut the model; keep cut faces a solid colour.
 - **Line views:** Freestyle or Line Art for sketch-like or diagram outputs.
 - **Clay renders:** single grey material for massing checks and as AI input.
+- **Four-angle comparison:** render the reference camera and a 0/90/180 turnaround, list the three largest percentage differences, and stop after three rounds ([stills-lighting-gate.md](stills-lighting-gate.md)).
 
 ## 4. Combining 3D and AI
 
