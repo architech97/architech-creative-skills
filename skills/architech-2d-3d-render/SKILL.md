@@ -40,7 +40,7 @@ Set view scale, orientation, crop, cut plane or depth, linked visibility and pha
 
 ## 5. Edit and iterate
 
-1. Build the prompt from the blocks in [prompt-framework.md](references/prompt-framework.md), starting from the closest template in [prompt-library.md](references/prompt-library.md). Fill every placeholder with project facts; mark unknowns as proposed.
+1. Build the prompt from the blocks in [prompt-framework.md](references/prompt-framework.md), starting from the closest template in [prompt-library.md](references/prompt-library.md). Fill every placeholder with project facts; mark unknowns as proposed. For a generative still or edit, also follow [generated-image-discipline.md](references/generated-image-discipline.md): photographer's brief, keep clauses, draft then upscale.
 2. The original source is always image 1. References come after it, each with one named role. Never use an earlier AI edit as the base: it carries its drift forward.
 3. Change one variable per iteration, keeping camera and materials fixed while testing light, and light fixed while testing materials. Before animation or a long sequence, approve stills and three labelled lighting options as in [stills-lighting-gate.md](references/stills-lighting-gate.md).
 4. Fix locally with a masked or "change only X" edit on the approved image instead of regenerating the frame.

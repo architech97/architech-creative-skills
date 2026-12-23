@@ -4,6 +4,7 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added DESIGN.md YAML tokens and a local checker, prompt-to-screen briefs, generated-image keep clauses, clip modes, spoken-script assembly, spec-then-deliver and fresh-eyes review. Informed by Google DESIGN.md, Stitch Skills, GenMedia, Gemini skills, Conductor and Elephant Goldfish Model (Apache-2.0) and addyosmani/agent-skills (MIT). No upstream skill folders, CLIs or MCP servers are bundled.
 - Hardened export QA to measure actual FPS, enforce the expected upright square-pixel aspect, detect partial decoding failures, and test mismatches with synthetic MP4 fixtures.
 
 - Added hybrid live geometry and fixed-panorama viewer guidance, source-linked destinations and fallback checks. Consolidated Prisma pilot commands into the CPU rendering reference.

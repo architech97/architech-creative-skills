@@ -15,7 +15,7 @@ Architectural images and drawings that stay faithful to their source: photoreal 
 
 ## Credits
 
-[Blender](https://www.blender.org/) and [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) (GPL-3.0-or-later), [Poly Haven](https://polyhaven.com/) (CC0), [Prisma](https://github.com/Mdx2025/prisma-render) (Apache-2.0) as an optional CPU renderer, and the optional GPU tools listed with their licences in the pipeline reference. The photo-to-blueprint note describes a public concepting workflow and its limits; no third-party editor is bundled. The prompt templates are original.
+[Blender](https://www.blender.org/) and [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) (GPL-3.0-or-later), [Poly Haven](https://polyhaven.com/) (CC0), [Prisma](https://github.com/Mdx2025/prisma-render) (Apache-2.0) as an optional CPU renderer, and the optional GPU tools listed with their licences in the pipeline reference. The photo-to-blueprint note describes a public concepting workflow and its limits; no third-party editor is bundled. The prompt templates are original. Generated-image keep clauses and draft-then-upscale notes are informed by Google GenMedia and Gemini image documentation (Apache-2.0); no SDK or MCP tool is bundled.
 
 Mesh audits and modelling notes adapt [Somiona/OpenVibeModel](https://github.com/Somiona/OpenVibeModel), MIT, Copyright (c) 2026 OpenVibeModel Contributors. No example artwork included.
 

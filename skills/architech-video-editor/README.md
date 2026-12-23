@@ -14,7 +14,7 @@ Short vertical reels, Shorts, explainers and walkthroughs, from script and voice
 
 ## Credits
 
-Original writing and helpers. The human-voice cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT); none of its pattern list is reused. Helper scripts stay small: write only what the delivery needs, and do not add a framework for a one-off check. That restraint is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT).
+Original writing and helpers. The human-voice cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT); none of its pattern list is reused. Spoken-script cleanup and separate picture, voice and music tracks are informed by Google GenMedia and Gemini speech notes (Apache-2.0). Helper scripts stay small: write only what the delivery needs, and do not add a framework for a one-off check. That restraint is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT).
 
 ## Example prompt
 

@@ -21,7 +21,7 @@ An app is a set of jobs done with one thumb. Design the flow before the screens 
 1. **Brief.** Users, their top three jobs, platform(s), offline needs, accounts and data, and what success looks like in numbers.
 2. **Flows.** Draw each job as boxes and arrows with a tap count, using [flows-and-states.md](references/flows-and-states.md). Cut steps before drawing screens.
 3. **Structure.** Choose navigation from [platform-patterns.md](references/platform-patterns.md): tab bar or navigation bar for 3-5 top destinations, stacks for drill-down, sheets for short tasks.
-4. **Screens.** Grey boxes first, then real content (real names, real lengths, the longest translation), then the visual layer from the brand or DESIGN.md.
+4. **Screens.** Grey boxes first, then real content (real names, real lengths, the longest translation), then the visual layer from the brand or DESIGN.md. A prompt-only request becomes a screen brief first ([prompt-to-screen.md](references/prompt-to-screen.md)).
 5. **Spec and check.** Describe each screen's elements in a JSON spec (example in flows-and-states.md) and run `scripts/screen_spec_check.py`. Fix every failure.
 6. **Prototype** the main flows and test with three to five people doing the real jobs; note where they hesitate.
 7. **Store assets.** Screenshots show real screens with a one-line benefit each; no device frames that hide content, no claims you can't back up.

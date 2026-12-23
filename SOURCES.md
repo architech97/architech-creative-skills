@@ -39,4 +39,17 @@ Searchable design data, critique vocabulary, tactile motion and automated anti-g
 
 Human-voice copy cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT). The keep-the-helper-small rule is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). The [Anthropic skills](https://github.com/anthropics/skills) repository root is a packaging link only.
 
+## Google design, media and agent-workflow credits
+
+Public repositories below were read for method. Guidance in this pack is original. No skill folders, CLIs, MCP servers, sample brands, model SDKs or plugin commands are copied.
+
+- [google-labs-code/design.md](https://github.com/google-labs-code/design.md) (Apache-2.0): token-plus-prose DESIGN.md, `{token.path}` references, and the idea of linting a design file. The house 11-section template stays in the UI/UX skill.
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) (Apache-2.0): descriptive colour names with hex and role, prompt-to-screen structure, and extracting a system from existing code. Stitch MCP, baton loops and vendor UI keywords are out of scope.
+- [GoogleCloudPlatform/genmedia-creative-studio](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) (Apache-2.0), GenMedia MCP notes: photographer's brief, keep clauses, draft-then-upscale, clip modes, spoken-script cleanup and multi-track assembly. Cloud buckets, installers and sample agents are not included.
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) (Apache-2.0): current image, video, speech and music generation habits, rewritten without SDK snippets or model IDs as requirements.
+- [google/skills](https://github.com/google/skills) (Apache-2.0): packaging convention only (`SKILL.md` plus optional references). Cloud, ads, analytics and identity skills are out of scope.
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (MIT): spec before build, one question at a time, thin slices, and browser proof with the project's own tools. TDD, CI, shipping-to-production and DevTools install recipes are not imported.
+- [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) (Apache-2.0): context, spec, plan, then implement. Plugin setup, TDD workflow and language style guides are not used.
+- [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (Apache-2.0): fresh-eyes review of a written artifact without the drafting conversation. The plugin, reviewer personas and software-spec standards are not included.
+
 No private files, client work, personal paths, credentials or third-party skill folders are included.
