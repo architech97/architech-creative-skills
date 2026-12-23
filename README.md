@@ -160,7 +160,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>39</b> helper scripts &nbsp;·&nbsp; <b>80</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>46</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>39</b> helper scripts &nbsp;·&nbsp; <b>80</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>50</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -702,7 +702,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 46 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 50 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 
