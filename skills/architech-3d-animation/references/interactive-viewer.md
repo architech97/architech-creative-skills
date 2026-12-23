@@ -4,6 +4,8 @@ Use this when the deliverable is a browser viewer (building, then floor, then ro
 
 Revit, CAD or the named model revision stays the source of truth. The viewer displays exported geometry; it does not become the model.
 
+Keep the helper small. Reuse the project's existing canvas, controls and token file. Do not add a second viewer framework, a state library or a capture stack the brief did not ask for. Validation, keyboard access and the still fallback stay in, even when the rest of the code is cut.
+
 ## Scene rules
 
 1. Load a `.glb` exported from the approved model, real-world scale, Y-up. Name cameras and parts so the viewer can find them.

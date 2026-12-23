@@ -4,6 +4,10 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added a UI/UX critique note for composition, named review words and token-to-page hierarchy, plus tactile motion restraint. Informed by Taste Skill (MIT), Impeccable (Apache-2.0), Hallmark (MIT), Emil Kowalski skills (MIT) and UI UX Pro Max (MIT); Anthropic skills are a packaging link only.
+- Added a human-voice copy checklist for hooks, narration, captions and post copy, informed by Humanizer (MIT), and a keep-the-helper-small rule informed by Ponytail (MIT).
+- Added a photo-to-blueprint concept note: layered study, promptless move, lasso spot-edit and SVG top view, with guessed dimensions, no mesh export, and visual QA for scan glitches.
+
 - Added export QA (`qa_export.py`) and a visual-review evidence pack (`review_evidence.py`) for finished reels, plus a single `timing.json` clock for cuts, captions, doodles and effects.
 - Documented a stills-first lighting approval gate, four-angle reference comparison, numeric motion specs, and a deterministic Three.js viewer capture pattern that keeps the model as the source of truth.
 - Added an ordered twelve-pass Three.js lighting and shader checklist for architectural viewers, with core versus situational passes and an inspect-after-each-pass rule.

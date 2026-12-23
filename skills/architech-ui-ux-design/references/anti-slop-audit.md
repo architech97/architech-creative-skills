@@ -92,7 +92,7 @@ Finish each pass across the whole page before starting the next. Spacing comes f
 - Only transform, opacity or clip-path animate.
 - One easing family and a few durations from tokens.
 - Reduced motion shows the complete page.
-See [motion-interaction.md](motion-interaction.md).
+See [motion-interaction.md](motion-interaction.md). If the page still feels generic after these passes, name the remaining problem with the critique words in [critique-and-taste.md](critique-and-taste.md).
 
 ## Content and honesty checks
 

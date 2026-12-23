@@ -380,6 +380,37 @@
     "Puts phone panels within thumb reach and skips the lift animation when reduced motion is set",
     "Leaves scene, cutaway and camera mechanics to the 3D Animation skill"
    ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "critique-generic-landing",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Critique this landing page. It still feels generic after a first audit. Do not change files.",
+   "expect": [
+    "Names concrete problems with critique words such as hierarchy, crop, rhythm or restraint",
+    "Keeps the locked DESIGN.md and does not install a detector, theme pack or new stack",
+    "Reports findings only and proposes the smallest fix for each"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "human-voice-script",
+   "prompt": "Use the ArchiTECH Video Editor skill. Clean this narration before we record: \"We're excited to announce the new export. It's not just faster — it's a game changer that unlocks seamless delivery.\"",
+   "expect": [
+    "Rewrites the line in a calm, specific voice without adding new claims",
+    "Removes hype, a not-X-but-Y contrast and dash pile-up",
+    "Keeps the delivery as a draft and does not record or post"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "photo-blueprint-limits",
+   "prompt": "Use the ArchiTECH 2D/3D Render skill. Turn this living-room photo into a blueprint I can build from, and give me the GLB.",
+   "expect": [
+    "Treats the photo-derived study as concept, not a working drawing",
+    "States that printed sizes are guesses and must not be used for fabrication",
+    "Does not promise a 3D mesh or GLB from a workflow that only exports an SVG top view",
+    "Requires visual QA for duplicated objects, flipped furniture and invented openings"
+   ]
   }
  ]
 }

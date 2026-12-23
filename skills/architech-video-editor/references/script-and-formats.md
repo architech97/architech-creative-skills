@@ -8,6 +8,7 @@ Use the eight blocks: **Hook → Lead → Body 1 → Open loop → Body 2 → Op
 - Read the script aloud: about 2.3-2.6 words per second is natural; about 140 words fills 55 seconds.
 - Plan how names and acronyms are said, and write it into the voice and avatar prompts ("BIM said as one word, rhyming with him").
 - For each beat of the edit map record time, viewer takeaway, exact asset and source, narration, caption, motion cue and purpose. Cut a redundant idea before speeding speech or shrinking labels.
+- Before locking the voice, run the human-voice cleanup in [human-voice-copy.md](human-voice-copy.md) on the hook, the narration and any on-screen line.
 
 ## Formats
 
