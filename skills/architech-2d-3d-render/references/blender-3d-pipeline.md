@@ -1,6 +1,6 @@
 # Free 3D pipeline: Blender + Blender MCP + Poly Haven (and optional GPU tools)
 
-Use 3D when you need **control**: exact cameras, new viewpoints that the source never showed, sections, axonometrics, exploded views, consistent lighting across a set, or a clean locked source image for an AI pass. Photo-derived 3D is visualisation only (SKILL.md, section 1).
+Use 3D when you need **control**: exact cameras, new viewpoints that the source never showed, sections, axonometrics, exploded views, consistent lighting across a set, or a clean locked source image for an AI pass. Photo-derived 3D is visualisation only (SKILL.md, section 1). For locked-camera CPU stills and finish sweeps with no GPU, see [cpu-scripted-render.md](cpu-scripted-render.md); stay in Blender to edit meshes, sculpt or build node materials.
 
 ## Toolchain overview
 

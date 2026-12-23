@@ -45,6 +45,7 @@ A portfolio should read like a portfolio, or like a quiet monograph: large image
 - Callouts: a small marker, a short label, one or two sentences on tap.
 - Controls explained once on the start screen; note when a phone works best held sideways.
 - A still image and text fallback for devices that can't run it.
+- A full enter-the-building journey (hours, floor cutaway, plan-linked rooms, inquiry) follows [interactive-3d-showcase.md](interactive-3d-showcase.md). Scene mechanics stay in the 3D Animation skill.
 
 ## Studio or services site with two paths
 

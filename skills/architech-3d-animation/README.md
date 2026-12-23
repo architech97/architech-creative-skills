@@ -1,6 +1,6 @@
 # ArchiTECH 3D Animation
 
-Camera fly-throughs, orbits, turntables and exploded or build sequences for architecture and products, with a pure-Python camera-path generator, a headless Blender turntable script, numeric motion specs and an optional interactive viewer pattern. Start with [SKILL.md](SKILL.md).
+Camera fly-throughs, orbits, turntables and exploded or build sequences for architecture and products, with a pure-Python camera-path generator, a headless Blender turntable script, numeric motion specs, an optional interactive viewer pattern and a web-showcase playbook. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -19,4 +19,4 @@ shot list, generate the camera paths with a plan preview, and render a low-sampl
 
 ## Credits
 
-Original writing and code. Blender is GPL-licensed software by the Blender Foundation; this skill only drives it through its Python API. Inspiration for agent-driven Blender work: [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and the community list [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender). The twelve Three.js look passes in the viewer reference were informed by [this public lighting checklist](https://gist.github.com/vk8242428/d8465ebaa9b65f905c9fd278484e10d2); the architectural inspection rules are original.
+Original writing and code. Blender is GPL-licensed software by the Blender Foundation; this skill only drives it through its Python API. Inspiration for agent-driven Blender work: [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and the community list [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender). The twelve Three.js look passes in the viewer reference were informed by [this public lighting checklist](https://gist.github.com/vk8242428/d8465ebaa9b65f905c9fd278484e10d2); the architectural inspection rules are original. The web-showcase playbook is original architectural guidance informed by public making-of notes that publish ordered prompts, pseudocode and screenshots while production source stays private, including [this architectural showcase playbook](https://github.com/alagappan567/resort-3d-website-showcase) and [this walkable booking making-of](https://github.com/alagappan567/3d-table-booking). Those notes have no licence file, so nothing from them is reused. A further public build-story that publishes prompts and screenshots without source informed the same public-playbook pattern.

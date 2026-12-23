@@ -12,6 +12,7 @@ This skill is original writing informed by the public projects below. None of th
 - **[award-winning-website](https://github.com/adrianhajdin/award-winning-website)**. Referenced for clip-path scene transitions and scroll-triggered effects. Educational project; its design belongs to the site it recreates.
 - **[GSAP documentation](https://gsap.com/docs/v3/)** and **[Lenis](https://github.com/darkroomengineering/lenis)** for motion and smooth-scroll guidance.
 - **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** (MIT) as an example of the `DESIGN.md` format.
+- Public making-of notes for interactive 3D websites, including [this architectural showcase playbook](https://github.com/alagappan567/resort-3d-website-showcase) and [this walkable booking making-of](https://github.com/alagappan567/3d-table-booking). No licence file; method only, nothing reused. The page rules in [interactive-3d-showcase.md](interactive-3d-showcase.md) are original.
 
 ## How to use optional tools
 

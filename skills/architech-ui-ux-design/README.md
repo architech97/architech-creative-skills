@@ -1,6 +1,6 @@
 # ArchiTECH UI/UX Design
 
-Design, redesign and audit websites, portfolios, product sites, dashboards and app UIs so they look deliberately designed. Start with [SKILL.md](SKILL.md).
+Design, redesign and audit websites, portfolios, product sites, dashboards and app UIs so they look deliberately designed. Interactive building pages follow the showcase note. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -24,4 +24,4 @@ Draft a DESIGN.md for this studio site from the existing styles and logo, and sh
 
 ## Credits
 
-The nine craft passes are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All sources and licences are in the credits reference.
+The nine craft passes are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The interactive showcase note is original page guidance informed by public making-of notes that keep client source private. All sources and licences are in the credits reference.

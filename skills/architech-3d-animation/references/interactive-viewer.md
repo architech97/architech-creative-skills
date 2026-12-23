@@ -10,6 +10,7 @@ Revit, CAD or the named model revision stays the source of truth. The viewer dis
 2. One canvas. Cap pixel ratio. Provide keyboard and touch controls, reduced-motion behaviour, and a poster image.
 3. Hierarchy: site or building → floor → room. Each step is a named state, not a hidden mesh hunt.
 4. A sun or time slider changes light only. Geometry, openings and floor levels stay fixed.
+5. For the full visitor journey, ordered prompts and the public-playbook pattern, follow [web-showcase-playbook.md](web-showcase-playbook.md).
 
 ## Deterministic `renderAt(t)`
 

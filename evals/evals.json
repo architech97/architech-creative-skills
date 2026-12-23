@@ -347,6 +347,39 @@
     "Labels any plan as schematic; does not infer dimensions or product behavior",
     "Does not install missing tools, publish or claim to render artifacts it did not make"
    ]
+  },
+  {
+   "skill": "architech-3d-animation",
+   "id": "web-showcase-journey",
+   "prompt": "Use the ArchiTECH 3D Animation skill. Plan a browser showcase of this approved house model: enter the building, change the hour, pick a floor, inspect a room, then inquire.",
+   "expect": [
+    "Keeps the named model revision as the source of truth and does not invent rooms or floors",
+    "Plans the journey as preloader, exterior orbit, four labelled hours, floor cutaway, plan-linked room inspection and inquiry",
+    "Uses one store and one measurement file, and treats a drag as distinct from a click",
+    "Asks for laptop and phone screenshots after each feature, with a still and text fallback if WebGL fails"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "cpu-finish-sweep",
+   "prompt": "Use the ArchiTECH 2D/3D Render skill. This approved GLB needs six finish stills on a machine with no GPU. Keep the camera and lights locked.",
+   "expect": [
+    "Keeps Blender for mesh edits, sculpting and node shading, and may use an optional CPU path tracer for the locked stills",
+    "Changes one material field at a time, writes a new output name, and compares the pictures",
+    "Reviews four check views and labels the stills as visualisations",
+    "Does not measure from the pictures or upload the client model to a hosted renderer"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "interactive-3d-showcase-page",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Design the page around an interactive building viewer with hours, floors, rooms and an inquiry sheet.",
+   "expect": [
+    "Keeps the building as the page and one primary inquire or book action",
+    "Specifies poster, WebGL fallback, keyboard orbit, drag-versus-click and a focus-trapped inquiry sheet",
+    "Puts phone panels within thumb reach and skips the lift animation when reduced motion is set",
+    "Leaves scene, cutaway and camera mechanics to the 3D Animation skill"
+   ]
   }
  ]
 }

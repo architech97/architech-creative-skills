@@ -1,6 +1,6 @@
 ---
 name: architech-2d-3d-render
-description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
+description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; optional CPU-first scripted stills; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
 ---
 
 # ArchiTECH 2D/3D Render
@@ -24,6 +24,7 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | A CAD plan or section | A rendered, minimalist or zoning drawing | 2D templates over the CAD underlay |
 | An approved render | Light, materials, furniture, weather, people, construction stage | One-variable edit of that render |
 | A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) |
+| A locked GLB and a CPU-only machine | Scripted stills, finish sweeps, four-view review | [CPU-first scripted rendering](references/cpu-scripted-render.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
 
 ## 3. Lock the source
