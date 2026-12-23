@@ -19,4 +19,4 @@ time-coded prompt and the check list, and tell me the cost before generating any
 
 ## Credits
 
-Original writing and code. The time-coded beat format draws on public prompt collections such as [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) (MIT); the change modes and target-frame method on [Scenario's skills](https://github.com/scenario-labs/skills) (MIT). No prompts were copied. The clay-blockout motion note was suggested by [@ElevenCreative](https://x.com/ElevenCreative)'s public creative-studio notes, rewritten here. Seedance stays an optional example.
+Original writing and code. The time-coded beat format draws on public prompt collections such as [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) (MIT); the change modes and target-frame method on [Scenario's skills](https://github.com/scenario-labs/skills) (MIT). No prompts were copied. Clip modes and first-and-last frames are informed by Google GenMedia and Gemini video notes (Apache-2.0). The clay-blockout motion note was suggested by [@ElevenCreative](https://x.com/ElevenCreative)'s public creative-studio notes, rewritten here. Seedance stays an optional example.

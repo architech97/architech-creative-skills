@@ -46,3 +46,20 @@ Public READMEs and licence files were read on this date. Methods below are rewri
 | Hosted photo-to-blueprint editors | Product terms, not a code licence | Concept sequence and limits only: guessed sizes, SVG top view, visual QA for scan glitches. Not bundled. |
 
 For changed production decisions, see [editorial diagrams](../skills/architech-explainer-diagrams/references/editorial-diagrams.md), [browser decks](../skills/architech-presentations/references/browser-decks.md), [reference films and matched comparisons](../skills/architech-video-editor/references/reference-and-breakdown.md), [critique and taste](../skills/architech-ui-ux-design/references/critique-and-taste.md), [human-voice copy](../skills/architech-video-editor/references/human-voice-copy.md), [photo to blueprint concept](../skills/architech-2d-3d-render/references/photo-to-blueprint-concept.md), and [tool preflight](../skills/architech-creative/references/tool-preflight.md).
+
+## Google AI design, media and workflow pass
+
+Public READMEs, skill files and licence files were read. Methods are rewritten in ArchiTECH wording. Cloud, ads, Android, Flutter and MCP install paths were skipped.
+
+| Reference | Licence | What this pack takes |
+|---|---|---|
+| [DESIGN.md](https://github.com/google-labs-code/design.md) | Apache-2.0 | YAML tokens plus prose roles; `{token.path}` references; lint a design file. House template unchanged. |
+| [Stitch Skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 | Screen briefs from a prompt; extract DESIGN.md from real code. No Stitch MCP. |
+| [GenMedia MCP](https://github.com/GoogleCloudPlatform/genmedia-creative-studio/tree/main/experiments/mcp-genmedia) | Apache-2.0 | Keep clauses, draft then upscale, clip modes, spoken script, separate audio tracks. No MCP servers. |
+| [Gemini API skills](https://github.com/google-gemini/gemini-skills) | Apache-2.0 | Current image and video generation habits, without SDK lock-in. |
+| [Google Skills](https://github.com/google/skills) | Apache-2.0 | Packaging convention only. Product skills skipped. |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | Spec first, one question at a time, thin slices, browser proof. |
+| [Conductor](https://github.com/gemini-cli-extensions/conductor) | Apache-2.0 | Context, spec, plan, implement for creative deliverables. |
+| [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) | Apache-2.0 | Fresh-eyes review of the written artifact. Plugin not bundled. |
+
+See [DESIGN.md tokens](../skills/architech-ui-ux-design/references/design-md-tokens.md), [screen from a prompt](../skills/architech-ui-ux-design/references/screen-from-prompt.md), [spec then deliver](../skills/architech-creative/references/spec-then-deliver.md), [fresh-eyes review](../skills/architech-creative/references/fresh-eyes-review.md), [generated-image discipline](../skills/architech-2d-3d-render/references/generated-image-discipline.md), [clip modes](../skills/architech-shot-direction/references/clip-modes.md), [multimodal assembly](../skills/architech-video-editor/references/multimodal-assembly.md), [slice and verify](../skills/architech-frontend-build/references/slice-and-verify.md) and [prompt to screen](../skills/architech-app-design/references/prompt-to-screen.md).

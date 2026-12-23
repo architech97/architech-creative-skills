@@ -9,7 +9,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 
 ## Rules
 
-1. **Start from a locked DESIGN.md.** If the project has none, draft one and get it approved first ([design-system.md](references/design-system.md)); with no brand at all, start from the [house style](references/house-style.md). Outside themes and kits lend a specific pattern only where their terms allow, and never replace a locked look.
+1. **Start from a locked DESIGN.md.** If the project has none, draft one and get it approved first ([design-system.md](references/design-system.md)); put exact values in YAML tokens and roles in prose ([design-md-tokens.md](references/design-md-tokens.md)), then run `scripts/check_design_md.py`. With no brand at all, start from the [house style](references/house-style.md). Outside themes and kits lend a specific pattern only where their terms allow, and never replace a locked look.
 2. **Separate diagnosis from edits.** Check the affected surface first. An audit request stays read-only; a request to fix a specific issue authorizes that fix, not unrelated findings, design-system replacement or deployment.
 3. **Draft pull requests only**, following [review-pr-workflow.md](references/review-pr-workflow.md).
 4. **Show the real product.** Real screenshots or dialogs rendered from source, never an imitation; hide private paths; sample data is fine and labelled.
@@ -21,7 +21,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 ## Workflow
 
 1. **Orient.** Read DESIGN.md, the README and brand notes. Note the stack, routes and shared files. Identify the user, the main task and the outcome, and record what must survive: routes, media, anchors, forms, permissions, navigation, saved data, wording the owner chose. Capture the baseline commit and screenshots. For missing inputs, use the house brief lock. Use real content, at real length.
-2. **Lock the system.** An existing DESIGN.md is locked; a new one is derived from the existing site, logo and the owner's stated preferences, never from a ready-made theme.
+2. **Lock the system.** An existing DESIGN.md is locked; a new one is derived from the existing site, logo and the owner's stated preferences, never from a ready-made theme. Check tokens with `scripts/check_design_md.py`. When the ask is a new screen from a prompt, fill the brief in [screen-from-prompt.md](references/screen-from-prompt.md) before drawing.
 3. **Audit, no edits.** Run [anti-slop-audit.md](references/anti-slop-audit.md) (brand conformance, nine craft passes, content and honesty) plus [accessibility-performance.md](references/accessibility-performance.md). When the page still feels generic, name the problem with [critique-and-taste.md](references/critique-and-taste.md). Choose one specialist pass from [review-routing.md](references/review-routing.md) when it adds evidence. For a creative-director second opinion, propose look changes without editing. Report findings only in audit mode; proceed on corrections already approved or explicitly requested.
 4. **Plan.** For each approved finding: files, before and after, what must stay, and the writer. Anything that would change the brand is a proposal, not a change.
 5. **Build on a branch,** smallest diff first, in the project's own stack and components. Page patterns are in [page-structure.md](references/page-structure.md) and motion in [motion-interaction.md](references/motion-interaction.md). Composition, critique words and the token-to-page hierarchy are in [critique-and-taste.md](references/critique-and-taste.md). An interactive building page follows [interactive-3d-showcase.md](references/interactive-3d-showcase.md). Give each interface a job: a portfolio runs selected work, project, evidence, related work or contact; a professional tool runs orient, inspect, act, then understand the result or recover. Run the build, tests and linters.
@@ -42,6 +42,12 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 - Breakpoints from the content, not device names. Equal projects get stable columns, matching image frames and aligned captions; a featured span is a decision, not a fix for a broken grid. Test real title wrapping, mixed images, missing media and odd counts.
 - Native semantic controls with every state that applies: default, hover, focus-visible, pressed, selected, disabled, loading, empty, error and success. Distinguish no data, no filter matches and a failed fetch; keep input on errors and offer recovery.
 - Tokens as CSS custom properties; components use tokens, never raw values.
+
+## Helper
+
+| Script | What it does |
+|---|---|
+| `scripts/check_design_md.py` | Lints a DESIGN.md for YAML colour and type tokens, prose roles, `{token.path}` references and contrast of declared pairs; exits 1 on failure |
 
 ## Targeted evidence on a risky interaction
 

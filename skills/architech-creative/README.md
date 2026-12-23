@@ -1,6 +1,6 @@
 # ArchiTECH Creative
 
-Use the [entry skill](SKILL.md) when a brief spans multiple deliverables. For one obvious job, use the specialist directly.
+Use the [entry skill](SKILL.md) when a brief spans multiple deliverables. For one obvious job, use the specialist directly. Mixed or underspecified work follows [spec then deliver](references/spec-then-deliver.md); a long spec or finished draft can take a [fresh-eyes review](references/fresh-eyes-review.md).
 
 ## Worked example: a stair landing review
 

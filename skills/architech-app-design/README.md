@@ -17,4 +17,4 @@ states, write the screen spec and run the checker. Show me before building a pro
 
 ## Credits
 
-Original writing and code. Platform guidance paraphrases Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) and Google's [Material Design 3](https://m3.material.io/); check both for current details.
+Original writing and code. Platform guidance paraphrases Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) and Google's [Material Design 3](https://m3.material.io/); check both for current details. Prompt-to-screen briefs are informed by [Stitch Skills](https://github.com/google-labs-code/stitch-skills) (Apache-2.0); Stitch MCP is not required.

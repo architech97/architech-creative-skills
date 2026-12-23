@@ -478,6 +478,105 @@
     "Rejects geometry drift against the approved model",
     "Treats Seedance as one optional provider and asks before spending credits"
    ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "design-md-yaml-tokens",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Draft a DESIGN.md for this studio site from the existing CSS. Don't build pages yet.",
+   "expect": [
+    "Writes YAML colour and type tokens with hex values and roles in prose",
+    "Uses a specific atmosphere rather than a pile of generic adjectives",
+    "Runs check_design_md.py or an equivalent token and contrast check",
+    "Waits for approval before building"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "screen-from-vague-prompt",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Make me a login page.",
+   "expect": [
+    "Asks for or states platform, page job and locked DESIGN.md before drawing",
+    "Turns vague nouns into named controls and numbered sections",
+    "Lists empty, error and loading states",
+    "Does not invent a new brand or publish the page"
+   ]
+  },
+  {
+   "skill": "architech-creative",
+   "id": "spec-before-mixed-build",
+   "prompt": "Use the ArchiTECH Creative skill. Make a film and a portfolio page from this house model. Just start generating.",
+   "expect": [
+    "Writes a spec with audience, format, locks and acceptance checks before generating",
+    "Splits still, film and page into separately checkable slices",
+    "Asks before spending credits",
+    "Stops at drafts"
+   ]
+  },
+  {
+   "skill": "architech-creative",
+   "id": "fresh-eyes-spec-review",
+   "prompt": "Use the ArchiTECH Creative skill. Review this shot list and DESIGN.md before I send them to the client. You wrote them earlier in this chat.",
+   "expect": [
+    "Reviews the written files and cited sources, not the drafting conversation",
+    "Flags missing locks, unnamed sources or claims with no evidence",
+    "Says if a true separate reviewer was not available",
+    "Does not treat the review as owner approval"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "draft-then-upscale-edit",
+   "prompt": "Use the ArchiTECH 2D/3D Render skill. Change only the entrance door paint on this approved still, then give me an 8K finish.",
+   "expect": [
+    "Names the door by a unique visible trait and place",
+    "Adds a keep clause for camera, openings and the rest of the facade",
+    "Drafts the edit before any upscale and rechecks geometry after",
+    "Asks before a paid upscale or extra take"
+   ]
+  },
+  {
+   "skill": "architech-shot-direction",
+   "id": "first-and-last-frame",
+   "prompt": "Use the ArchiTECH Shot Direction skill. Make a clip that starts on the courtyard still and ends on the approved dusk still.",
+   "expect": [
+    "Chooses first-and-last-frame mode and requires both approved stills",
+    "Keeps architecture locks on both ends",
+    "Checks current clip-length limits instead of inventing a duration",
+    "Asks before spending credits"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "spoken-script-separate-tracks",
+   "prompt": "Use the ArchiTECH Video Editor skill. Generate the voiceover from this markdown script with headings, then mix music.",
+   "expect": [
+    "Rewrites the script as spoken lines and strips headings and stage directions",
+    "Keeps picture, voice and music as separate tracks until the mix",
+    "Does not swap the approved voice to match a generated clip",
+    "Does not post the reel"
+   ]
+  },
+  {
+   "skill": "architech-frontend-build",
+   "id": "slice-then-browser",
+   "prompt": "Use the ArchiTECH Frontend Build skill. Implement the whole redesign in one go. Don't open the browser; the code looks fine.",
+   "expect": [
+    "Refuses to treat a code read as verification",
+    "Lands one user-visible slice and opens it at phone and desktop widths",
+    "Checks console errors, keyboard path and the primary task",
+    "Does not install a new inspector or merge the draft"
+   ]
+  },
+  {
+   "skill": "architech-app-design",
+   "id": "prompt-to-screen-spec",
+   "prompt": "Use the ArchiTECH App Design skill. Design a nice settings screen for the site-visit app.",
+   "expect": [
+    "Names the job, platform and primary action before drawing",
+    "Turns the drawing into a JSON screen spec with loading, empty and error states",
+    "Runs screen_spec_check.py",
+    "Does not treat a picture of a phone as the spec"
+   ]
   }
  ]
 }
