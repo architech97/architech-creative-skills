@@ -4,6 +4,8 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added optional Google design-token exchange, prototype review, Chrome DevTools diagnosis, cloud-media verification and a scoped integration directory without new dependencies.
+
 - Hardened export QA to measure actual FPS, enforce the expected upright square-pixel aspect, detect partial decoding failures, and test mismatches with synthetic MP4 fixtures.
 
 - Added hybrid live geometry and fixed-panorama viewer guidance, source-linked destinations and fallback checks. Consolidated Prisma pilot commands into the CPU rendering reference.
