@@ -99,3 +99,23 @@ Eye height 1.6 m inside at about 1 m per second, Bezier-eased in and out of ever
 
 - The MCP add-on can execute Python inside Blender. Only connect clients you trust, keep the server bound to localhost, and save the file before running generated code.
 - Review any third-party asset licence before using it in commercial deliverables; Poly Haven assets are CC0.
+
+## Optional Prisma CPU rendering
+
+[Prisma Engine](https://github.com/Mdx2025/prisma-render) is an experimental C++20 renderer and editable scene authoring tool. Consider it on CPU-only machines for parametric furniture, repeatable retail-fixture studies, material variants and small product animations. It is not a text-to-3D model: the agent authors explicit geometry and scene parameters. Retain Blender for complex architectural source models, rigs, materials and final shots until equivalent results are established. Use a real interactive viewer for web delivery.
+
+**Preflight.** Confirm a supported Linux/macOS/WSL2 environment, Git, GNU Make, C++20 and Python 3.9+. Inspect the pinned source and build instructions before execution; get installation approval where required. Build and run in a disposable work directory, without credentials or production inputs. Code licence is Apache-2.0; retain licence and NOTICE when redistributing and inspect [third-party asset terms](https://github.com/Mdx2025/prisma-render/blob/dev/THIRD_PARTY.md). Do not install the optional GPU binding merely to test CPU rendering.
+
+**Reproducible pilot (upstream commands, not a tested integration).** In a reviewed checkout with the commit recorded, run a small preview and still of the bundled dial study:
+
+```bash
+make build/studio
+mkdir -p out/architech-pilot
+./prisma render examples/studio/dial.json --device cpu --width 256 --spp 8 --out out/architech-pilot/fast.png
+./prisma render examples/studio/dial.json --photo examples/studio/tabletop.json --device cpu --width 256 --spp 8 --out out/architech-pilot/photoreal.png
+./prisma export examples/studio/dial.json --out out/architech-pilot/dial.glb
+````
+
+Verify the CLI options against the selected revision. Reopen all three outputs, inspect the same-camera silhouette and visible part boundaries, log elapsed time, resolution, samples, device and peak memory if measurable. Resolve errors before increasing resolution. For a custom fixture, use named parts with source-linked dimensions; alter just one authored material value, keeping geometry and camera fixed. Inspect the JSON diff and render comparison. A synthetic demo is not a verified client deliverable.
+
+For architectural interchange, export a small authorized Blender GLB with known landmarks first. Confirm units, transforms, normals, material assignments and camera alignment in the destination. GLB does not preserve every procedural shader or photographic lighting setup; retain the model, lighting JSON and dependency manifest. Never treat a polygon export as a native editable BIM family, or use visual similarity as dimensional proof. If benchmarking Cycles, match geometry, camera, lighting, CPU thread budget, resolution and output quality; report measured wall time and image differences, not universal speed claims.
