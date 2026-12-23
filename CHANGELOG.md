@@ -4,6 +4,7 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added cutaway review checks for interactive building showcases: open lids, a readable floor-and-lift frame, phone fog and dock clearance, and a preloader that stays visible until the canvas starts.
 - Added export QA (`qa_export.py`) and a visual-review evidence pack (`review_evidence.py`) for finished reels, plus a single `timing.json` clock for cuts, captions, doodles and effects.
 - Documented a stills-first lighting approval gate, four-angle reference comparison, numeric motion specs, and a deterministic Three.js viewer capture pattern that keeps the model as the source of truth.
 - Added an ordered twelve-pass Three.js lighting and shader checklist for architectural viewers, with core versus situational passes and an inspect-after-each-pass rule.
