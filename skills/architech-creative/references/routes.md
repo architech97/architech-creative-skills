@@ -47,3 +47,34 @@ These are optional production recipes, not new skills or bundled tools. Route by
 **Interactive delivery.** Use the existing stack; Three.js is optional and not a dependency of this pack. Check keyboard, touch, reduced motion and a still/text fallback for a failed 3D load. Keep narration opt-in with a transcript. If using ElevenCreative MCP, treat it as an optional media provider, not the engine for the controls. Keep required provenance and distinguish model-derived evidence from AI-enhanced output.
 
 Attribution: [ElevenLabs' five workflow examples](https://www.instagram.com/p/DhOWmk0iAOf/) informed the concepts; the instructions here are original. [Seedance 2.6 listing](https://elevenlabs.io/video/seedance-26) is a provider reference, not an account or generation test.
+
+## Hybrid architectural spatial experiences
+
+Use this route when a visitor needs to explore an architectural or retail space, rather than simply watch a film. Lead with 3D Animation for source coordinates and camera paths, then Frontend Build for the interface and device testing. 2D/3D Render owns visual fidelity.
+
+| Representation | Use it for | Do not claim |
+| --- | --- | --- |
+| Live 3D geometry | Orbiting a building, selecting a floor, isolating components, inspecting a section | Measurement accuracy unless checked against the authoritative model |
+| Rendered 360-degree panorama | Looking around from a fixed, accurately located viewpoint; photoreal lighting at lower interactive cost | Free walking or a fully editable room |
+| Navigable 3D environment | Free movement, collision, accessible routes and object interaction | A functioning walkthrough until controls and clearances are tested |
+| Poster and annotated plan | Immediate overview, keyboard navigation or a no-WebGL alternative | A working live viewer |
+
+### Build an original spatial experience
+
+1. Begin with a source-derived overview and an accessible location list. Every location record needs an ID, label, plan coordinate, camera pose, source revision and fallback image. Keep the authoritative dimensions, coordinate convention and asset units consistent across representations.
+2. Make the overview selectable: floor, room, feature or component. Selecting a destination highlights its location in both plan and model. Keep one clear way back and a reset that restores the original camera and selection.
+3. For a floor reveal, isolate or move only identified storeys or parts. Use a stable assembled view, an intermediate preview and a final isolated state. Illustrative removal is not a construction or demolition sequence.
+4. Move to a verified eye-level viewpoint using an eased path. When changing from real geometry to a panorama, match position, orientation and lighting at the handoff. If the views cannot be aligned, use an explicit cut rather than a misleading continuous transition.
+5. Offer day/dusk or material variants only when supported by the approved model; use shared camera settings and consistent geometry. For an AI-enhanced still, label it and keep the unaltered base available. A changed aperture or camera is a different view, not comparison evidence.
+6. Use the existing site stack, theme and design specification. Keep the main content usable before the scene loads; provide clickable/tappable location lists, visible progress, retry and a still/plan alternative. Never require scroll hijacking, hover, audio or a high-end GPU to find essential information.
+
+### Device and delivery gates
+
+- Load the poster before heavy geometry. Fetch only needed assets, test first-interaction stalls, reuse repeated meshes/materials, reclaim GPU resources when leaving the scene and render continuously only while the scene actually changes.
+- Choose quality from measured frame times and available device capabilities. Reduce optional shadows, effects or resolution before compromising meaningful geometry. Measure cold load and responsiveness on throttled mobile and desktop profiles; separate emulated tests from actual phone results.
+- Verify each location's source mapping, every selection/reset, and the beginning, middle and end of each camera move, including interrupted moves. Test keyboard focus, non-drag pointer input, touch/scroll, reduced-motion jump or fade, failed assets and unavailable WebGL. Confirm the fallback stays meaningful.
+- Record browser version, resolution, scene and asset revisions, measured frame times, screenshots and untested devices. Semantic browser checks can confirm controls and text, but real graphical rendering is required for lighting, clipping, visual layout and camera continuity.
+
+### Reference credits
+
+These original workflow notes are informed by publicly documented design methods: [Premier Real Estate](https://github.com/alagappan567/resort-3d-website-showcase/blob/main/how-we-made.md) (hybrid models and panoramas), [The Wok](https://github.com/alagappan567/3d-table-booking/blob/main/docs/how-we-made-it.md) (poster-first loading and spatial selection), [Vinara Infra](https://github.com/alagappan567/vinara-website-build-story) (site-plan navigation) and [Matchday Arena](https://github.com/alagappan567/matchday-arena-showcase/blob/main/HOW-WE-MADE.md) (staged navigation and device-specific quality). These are showcases, not included implementations. No source code, private assets, prompts or distinctive designs are reproduced. Author-reported performance is not an independently verified result.
