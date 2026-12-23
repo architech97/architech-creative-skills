@@ -25,6 +25,7 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | An approved render | Light, materials, furniture, weather, people, construction stage | One-variable edit of that render |
 | A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
+| Named parametric parts or a checked GLB | CPU-rendered product/fixture variants or a small animation | Optional Prisma route in the [Blender pipeline](references/blender-3d-pipeline.md#optional-prisma-cpu-rendering); start with a synthetic proof |
 
 ## 3. Lock the source
 
