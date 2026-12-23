@@ -4,6 +4,12 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added export QA (`qa_export.py`) and a visual-review evidence pack (`review_evidence.py`) for finished reels, plus a single `timing.json` clock for cuts, captions, doodles and effects.
+- Documented a stills-first lighting approval gate, four-angle reference comparison, numeric motion specs, and a deterministic Three.js viewer capture pattern that keeps the model as the source of truth.
+- Added an ordered twelve-pass Three.js lighting and shader checklist for architectural viewers, with core versus situational passes and an inspect-after-each-pass rule.
+- Added an interactive architectural web-showcase playbook (visitor journey, ordered prompts, public playbook with private source) and a UI/UX page note for the same journey.
+- Documented optional CPU-first scripted rendering with Apache-2.0 Prisma beside Blender: GLB stills, JSON finish sweeps and a four-view create/review/challenge loop.
+
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 
 - Added cross-app production handoffs and a local payload/checksum validator with a synthetic fixture. Expanded delivery QA for timeline exchange, rendering, walkthroughs, audio, decks and captions.
