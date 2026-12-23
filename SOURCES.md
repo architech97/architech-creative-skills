@@ -40,3 +40,7 @@ Searchable design data, critique vocabulary, tactile motion and automated anti-g
 Human-voice copy cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT). The keep-the-helper-small rule is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). The [Anthropic skills](https://github.com/anthropics/skills) repository root is a packaging link only.
 
 No private files, client work, personal paths, credentials or third-party skill folders are included.
+
+## Google agent ecosystem (optional routes)
+
+The [tool routing review](skills/architech-creative/references/tool-preflight.md#google-ecosystem-choose-one-route-not-all-integrations) credits the public Google design, browser, media, developer and optional business tool documentation. The instructions are original ArchiTECH guidance; no upstream source, installer, asset or configuration is redistributed. No live API or integration test was performed.
