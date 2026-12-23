@@ -112,3 +112,9 @@ Don't: <sales phrases>; name AI or rendering tools in public copy; show empty pl
 ```
 
 Tips: write each owner decision as a decision ("The tools section stays blue. That is the owner's decision.") and give every rule its reason, because a rule without one gets broken by the first person who disagrees. Keep the file under about 250 lines. Audits check against it with Pass 0 in [anti-slop-audit.md](anti-slop-audit.md). Build order from tokens to pages is in [critique-and-taste.md](critique-and-taste.md).
+
+## Optional structured design-system exchange
+
+[Google's DESIGN.md specification](https://github.com/google-labs-code/design.md) can represent tokens as machine-readable metadata alongside design rationale. An existing approved Markdown contract is already valid for this skill; do not migrate it solely to satisfy a different tool. For an approved conversion, compare the old and new token values, roles, contrast, component states and owner decisions before modifying production CSS.
+
+[Stitch Skills](https://github.com/google-labs-code/stitch-skills) may help explore an approved layout concept or recover a system from an owned prototype. Use comparable real-content states in two candidate layouts, then approve one direction and rebuild it in the project's permitted stack. Generated markup is a reference, not a trusted production implementation. Never upload a confidential project, accept new API access or install a framework from the prototype without explicit authorisation.
