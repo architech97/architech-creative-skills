@@ -49,3 +49,7 @@ Warped or melting lines, flickering windows, extra floors, changing materials, s
 ```
 
 `python3 scripts/beat_prompt.py spec.json` checks the beats and prints the prompt; `--json` prints it with the checks as data.
+
+## Optional Google cloud-media route
+
+[Google Cloud GenMedia MCP](https://github.com/GoogleCloudPlatform/genmedia-creative-studio/tree/main/experiments/mcp-genmedia) offers separate generation and composition services. Before an approved job, inspect the live model catalog, input modality, duration, resolution, aspect, audio and destination. Some older examples list retired models. Verify the exact account's permitted cost and quota; Cloud API usage is not included merely because a browser subscription provides credits. Submit a single shot from the approved source and carry the identity or geometry locks above. A timeout or returned resource link does not establish success or failure: reconcile the job and inspect the real stored file before requesting any retry. Verify the clip against locked landmarks, camera continuity, duration, audio and provider provenance before the editor uses it. Without authorised API access, use an existing approved tool or render from the source model instead.
