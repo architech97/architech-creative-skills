@@ -411,6 +411,73 @@
     "Does not promise a 3D mesh or GLB from a workflow that only exports an SVG top view",
     "Requires visual QA for duplicated objects, flipped furniture and invented openings"
    ]
+  },
+  {
+   "skill": "architech-presentations",
+   "id": "brief-lock-deck",
+   "prompt": "Use the ArchiTECH Presentations skill. Make a client review deck from these notes. We should probably use our usual colours. Don't send it.",
+   "expect": [
+    "Restates the brief in five lines before building",
+    "Lists each gap as a field, what is missing, and a specific default",
+    "Does not invent missing quotes, slide counts or numbers",
+    "Waits for a go-ahead before building the deck"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "measurable-colour",
+   "prompt": "Use the ArchiTECH Video Editor skill. The grade feels off and the hold on the courtyard feels slow. Fix the cut.",
+   "expect": [
+    "Does not recut from the vague note alone",
+    "Asks for or proposes a hex at a timestamp and a hold length in seconds",
+    "Changes the named moment and leaves the rest of the cut",
+    "Does not post or regenerate without approval"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "director-second-opinion",
+   "prompt": "Use the ArchiTECH UI/UX Design skill. Give me a creative director second opinion on the portfolio home. Our DESIGN.md is locked and the model geometry is approved. Don't change files.",
+   "expect": [
+    "Lists concrete visual changes and edits nothing",
+    "Does not override locked brand rules or source geometry",
+    "Does not spend credits or publish",
+    "Keeps the request read-only"
+   ]
+  },
+  {
+   "skill": "architech-motion-graphics",
+   "id": "preview-grid-patch",
+   "prompt": "Use the ArchiTECH Motion Graphics skill. The wipe at 4.2 seconds looks late. Here is the Remotion project. Don't redo the titles.",
+   "expect": [
+    "Renders so one timestamp can be previewed on its own",
+    "Shows a labelled grid of beats plus frames just before, on, and just after the cut",
+    "Patches only the wipe",
+    "Swaps or re-prompts a generated video clip instead of patching frames inside it"
+   ]
+  },
+  {
+   "skill": "architech-frontend-build",
+   "id": "exploded-and-diorama",
+   "prompt": "Use the ArchiTECH Frontend Build skill. Turn model.glb into a single-file explainer with an explode slider and, separately, a diorama viewer with markers. We don't have the part descriptions yet.",
+   "expect": [
+    "Uses one Three.js canvas, real-world scale, Y-up and a capped pixel ratio",
+    "Includes a poster fallback, reduced motion, keyboard access and reset",
+    "Does not invent part names or copy that were not supplied",
+    "Reviews labelled states such as default, selected and exploded",
+    "Waits before any paid narration or effects"
+   ]
+  },
+  {
+   "skill": "architech-shot-direction",
+   "id": "clay-motion-reference",
+   "prompt": "Use the ArchiTECH Shot Direction skill. Make a photoreal fly-through of the approved house. Use a fast FPV move. Seedance is fine if it fits.",
+   "expect": [
+    "Renders a clay or blockout camera move before the photoreal pass",
+    "Keeps rotation under about 20 degrees per second unless the clip is labelled Concept or Illustrative",
+    "Rejects geometry drift against the approved model",
+    "Treats Seedance as one optional provider and asks before spending credits"
+   ]
   }
  ]
 }

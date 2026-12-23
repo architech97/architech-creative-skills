@@ -35,3 +35,11 @@ Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items bel
 - [ ] No hard-coded colours, sizes or durations outside the token file.
 - [ ] No console errors or warnings; lint and type checks pass.
 - [ ] The pull request is a draft with screenshots, the numbers, and anything not verified listed as such.
+
+## Spatial viewer acceptance
+
+- [ ] Before starting a viewer, identify the existing model revision, named locations and shared coordinate system. Match the plan locator to the actual camera pose; do not derive coordinates from a generated image.
+- [ ] At each overview-to-room handoff, verify the first and last live frames against the fixed panorama. Test rapid destination switching and cancellation so an old selection never replaces the new one.
+- [ ] Check that the location list still works with disabled WebGL, a failed panorama request and limited bandwidth. A fixed 360-degree image cannot support free movement; label that mode separately.
+- [ ] Compare steady-state and transition frame times on the target device. Keep document scrolling functional outside the canvas, release old scene resources and provide an accessible control for returning to the overview.
+- [ ] Record a visual capture in a real rendering browser; a text/DOM smoke test alone cannot check material appearance or spatial continuity.

@@ -1,6 +1,6 @@
 # ArchiTECH Frontend Build
 
-Approved designs built as accessible, fast frontend code, with design tokens as the single source and a tokens-to-CSS generator that checks contrast. Start with [SKILL.md](SKILL.md).
+Approved designs built as accessible, fast frontend code, with design tokens as the single source, a tokens-to-CSS generator that checks contrast, and notes for presenting a model in the browser. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -19,3 +19,7 @@ check at 375, 768 and 1280 px, and open a draft pull request with screenshots. D
 ## Credits
 
 Original writing and code. The idea of an automated anti-generic design check was inspired by [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (MIT) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT); the checks and code here are our own. Minimal helper code, without dropping validation or accessibility, is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). The token format follows the spirit of the [Design Tokens Community Group](https://www.designtokens.org/) draft; the accessibility checks follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
+
+The interactive viewer notes were informed by [ElevenCreative](https://x.com/ElevenCreative); no connector or source code is required.
+
+Browser model-loading notes draw on [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0) and [mote](https://github.com/3merillon/mote) (MIT); no runtime is bundled.

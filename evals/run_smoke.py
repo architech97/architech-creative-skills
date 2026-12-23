@@ -52,6 +52,7 @@ def main():
                          "--radius", "12", "--height", "6", "--degrees", "60", "--out", os.path.join(out, "orbit.json"),
                          "--svg", os.path.join(out, "orbit.svg")], 0, "peak rotation", None),
         ("export QA fixtures", [py, os.path.join(ROOT, "evals", "test_export_qa.py")], 0, "OK", None),
+        ("map audit", [py, os.path.join(ROOT, "evals", "test_mesh_audit.py"), "MapAuditTest"], 0, None, None),
         ("design QA", ["node", os.path.join(SK, "architech-frontend-build", "scripts", "design_qa.mjs"),
                        os.path.join(SK, "architech-frontend-build", "examples", "qa-sample.html"), "--out", os.path.join(out, "qa")]
                       + (["--chrome", os.environ["CHROME_PATH"]] if os.environ.get("CHROME_PATH") else []), 0, "PASS", "node"),

@@ -22,12 +22,12 @@ For a document or review, choose [editorial SVG or offline interactive HTML](ref
 
 ## Workflow
 
-1. **Brief.** The sentence each beat explains, the numbers it shows and their source, the look, and whether the clip is full frame or an overlay.
+1. **Brief.** The sentence each beat explains, the numbers it shows and their source, the look, and whether the clip is full frame or an overlay. When a number or its source is missing, send the house brief lock and do not draw a stand-in figure.
 2. **Pick beats** from [beat-catalogue.md](references/beat-catalogue.md). Most explainers need two to four.
 3. **Set up** the scene from `scripts/explainer_beats.py`: vertical frame, colours, fonts and the source numbers at the top. Setup, timing and rendering are in [manim-render-and-timing.md](references/manim-render-and-timing.md).
 4. **Time** each beat's `run_time` and `wait` from the word cues, so each build lands as its word is spoken.
 5. **Render** a low-quality preview, check it, then render at full quality (`-qh` for 1080x1920 at 30 fps once the config is set). Use `--transparent` with a MOV for overlays.
-6. **QA.** At 100%: every label matches its computed value, text is at least 40 px tall at 1080 wide, nothing touches the caption or platform safe zones, lines are crisp, the last frame holds at least a second, and the clip's length matches the narration it covers.
+6. **QA.** At 100%: every label matches its computed value, text is at least 40 px tall at 1080 wide, nothing touches the caption or platform safe zones, lines are crisp, the last frame holds at least a second, and the clip's length matches the narration it covers. Coded clips use the Motion Graphics preview grid, and a note changes only the named beat. For the offline interactive HTML, record default, hover, selected and exploded, whichever of those states exist, and patch only the state named.
 7. **Hand off** the clip, the source of every number, and the verification record to the Video Editor skill.
 
 ## Scope

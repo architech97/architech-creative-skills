@@ -92,6 +92,23 @@ class ExportQaTest(unittest.TestCase):
             self.assertEqual(names["true peak"]["result"], "PASS")
             self.assertGreaterEqual(report["frames"], 59)
 
+    def test_actual_fps_and_aspect_are_verified(self):
+        with tempfile.TemporaryDirectory() as path:
+            root = Path(path)
+            clip = self.make_clip(root, "landscape.mp4",
+                                  "testsrc=size=320x180:rate=24:duration=2", "volume=1.0")
+            result = run_qa(clip, ["--expect-fps", "30", "--expect-aspect", "9:16"])
+            report = json.loads(result.stdout)
+            self.assertEqual(result.returncode, 1)
+            self.assertAlmostEqual(report["fps"], 24)
+            checks = {item["name"]: item["result"] for item in report["checks"]}
+            self.assertEqual(checks["fps"], "FAIL")
+            self.assertEqual(checks["aspect"], "FAIL")
+            match = run_qa(clip, ["--expect-fps", "24", "--expect-aspect", "16:9"])
+            checks = {item["name"]: item["result"] for item in json.loads(match.stdout)["checks"]}
+            self.assertEqual(checks["fps"], "PASS")
+            self.assertEqual(checks["aspect"], "PASS")
+
     def test_brief_hold_and_dark_beat_pass_reel_preset(self):
         with tempfile.TemporaryDirectory() as path:
             root = Path(path)

@@ -48,11 +48,13 @@ python3 scripts/blender_mcp_client.py execute_code '{"code": "import bpy; print(
 
 A working setup returns scene information. Then check a viewport screenshot and a small test render before trusting the pipeline.
 
+For greybox order, collections, context massing and long-render checks, use [architectural-blender-scenes.md](architectural-blender-scenes.md).
+
 ## 2. Scene setup for architectural work
 
 1. **Inspect and report first:** Blender version, unit scale, real-world size yes or no, object and triangle counts, materials and parts with none, which parts are modelled and which are missing, and the memory a test render needs.
 2. **Units and scale.** Metric, unit scale 1.0. Import the export (OBJ, FBX, glTF/GLB, USD) and verify a known dimension, such as a door height, against the drawings. Fix a wrong import scale in Blender, never by eye. Keep the model's origin and north consistent with the authoritative model.
-3. **Clean-up.** Remove stray geometry, fix flipped normals, separate materials by surface type, name objects clearly. Save render work as a copy (`<model>_render.blend`) and leave the original untouched.
+3. **Clean-up.** Remove stray geometry, fix flipped normals, separate materials by surface type, name objects clearly. Save render work as a copy (`<model>_render.blend`) and leave the original untouched. Before a delivery still, run the technical mesh audit in [mesh-audit.md](mesh-audit.md).
 4. **Camera.** Sensor width 36 mm; 24-35 mm exteriors, 16-24 mm interiors, 50-85 mm details. Keep the camera level (X rotation 90°) and frame tall buildings with **Shift Y**, as a tilt-shift lens does. Depth of field off, or f/8 and above, for buildings. Name cameras `view_<id>` (lower case, underscores) so a web viewer can reuse them.
 5. **Light.** One sun: a Poly Haven HDRI with a Sun matched to it, or Sun plus Sky Texture, same direction across a set. Elevation 15-25° for golden hour; sun angle about 0.5° for crisp but natural shadow edges. Haze: a large thin Principled Volume (density about 0.001-0.005); indoors, a separate volume box for light shafts (test small; volumes are slow). Coloured glass: coloured transmission, plus a little emission if noisy.
 6. **Materials.** Poly Haven PBR textures at real-world scale. Roughness varied by noise (about 0.55-0.9 for stone); a dirt mask from Ambient Occlusion or Pointiness darkening recesses; faint streaks under sills; slight bump for block texture; a Bevel node (5-15 mm) so edges catch light.
@@ -96,7 +98,34 @@ Eye height 1.6 m inside at about 1 m per second, Bezier-eased in and out of ever
 - **UniRig:** auto-rigs meshes so figures or objects can be posed. Useful for placing posed people in scenes. Some checkpoints may be partial; check the model card.
 
 
-## 6. Safety and housekeeping
+## 6. Work on the open foreground file
+
+The `.blend` currently open in the Blender window is the working file. Do not fork a pile of `model_02.blend` copies for ordinary edits unless the owner asks for a snapshot.
+
+- Confirm `bpy.data.filepath` is the intended file before changing anything.
+- `bpy.data.is_dirty` only means the live session is newer than disk. Re-read the live scene and continue from that state. It is not a reason to abandon the file.
+- MCP and timer callbacks do not create undo steps. After each finished semantic edit, call `bpy.ops.ed.undo_push(message="...")` once, after the change, so the owner can undo that step. Do not push undo before the edit.
+- If the session is in Sculpt Mode, return to Object Mode before editing mesh data, then push undo. After an undo, Python references to Blender data are stale; look them up again.
+- Compute first, then write. A script that fails halfway should not leave a partial, un-undoable mesh.
+- Before a report, a background audit or a background render, return to Object Mode, push undo, and save in place. Saving in place keeps the undo stack.
+- Background `blender -b --factory-startup --disable-autoexec` is for read-only audits, offline renders of the saved file, or inspecting a different reference file. It is not a silent second editor of the live scene.
+- Never call `read_factory_settings` or `read_homefile` from a live MCP callback. That can drop the add-on connection.
+
+### Localized edits
+
+Name the protected regions before editing: locked structure, approved openings, neighbouring rooms, or a fixture that must not move. Change only the named region. After the edit, check the protected regions in the same camera and light as before. If a proportional edit moved a locked vertex, restore it.
+
+Keep vertex order when the mesh already carries shape keys, drivers or custom normals. Do not rebuild that mesh from scratch. See [quad-topology.md](quad-topology.md).
+
+Review the result with [mesh-review.md](mesh-review.md): technical checks in one column, multi-angle visual notes in another.
+
+## 7. Modelling, topology and print
+
+- Hard-surface fixtures, booleans and the optional CAD bridge: [hardsurface-and-cad.md](hardsurface-and-cad.md).
+- Quad cages and retopology for curved linings and fittings: [quad-topology.md](quad-topology.md).
+- Print solids for physical models and fixtures: [print-prep.md](print-prep.md).
+
+## 8. Safety and housekeeping
 
 - The MCP add-on can execute Python inside Blender. Only connect clients you trust, keep the server bound to localhost, and save the file before running generated code.
 - Review any third-party asset licence before using it in commercial deliverables; Poly Haven assets are CC0.

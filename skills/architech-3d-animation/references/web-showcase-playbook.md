@@ -58,3 +58,16 @@ Do not publish client meshes, keys, private paths or the production source. Labe
 - Upper floors return when the visitor leaves the cutaway.
 - Poster still and text fallback if WebGL fails.
 - No watermark, no invented room names, no measurement taken from a picture.
+
+## Cutaway that can be read
+
+A floor choice is not done when the storeys have moved. The open floor has to be readable in the screenshot.
+
+- Cornices, ceiling slabs and roof lids that belong to the storey above must leave with that storey. A solid lid left on the chosen floor turns the cutaway into a blank plane, even when the room markers still project.
+- Frame the open floor and the lifted stack in the same view. A camera parked straight above the slab hides the lift and fills the frame with one surface.
+- Keep partitions and furniture darker than the floor so the rooms read at the cutaway distance. Pale fittings on a pale floor disappear.
+- Set fog so its near distance sits beyond the farthest camera used on a phone. A wide mobile orbit otherwise washes the house into the sky.
+- Let the lift and the camera finish on slow frames. A tight delta cap can leave the cutaway half open when a headless capture fires.
+- On a phone, the plan and the room card sit above the dock. A panel that covers the dock, or a plan clipped by it, fails the visit.
+- Hold the WebGL canvas until the elevation drawing has finished or been skipped. A headless screenshot can otherwise paint the canvas over the preloader even when the drawing is still on screen.
+- Capture the open floor, one room, dusk or night, and the phone hero. A hero still alone does not prove the cutaway.

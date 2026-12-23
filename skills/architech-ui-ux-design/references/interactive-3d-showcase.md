@@ -24,6 +24,7 @@ The page should let a visitor complete this sequence without leaving the project
 - Inquiry sheet: labelled fields, kind errors, focus trap, Escape to close. Say if the form does not send.
 - Phone: panels sit at the bottom, within thumb reach; the same journey, not a reduced brochure.
 - Reduced motion: skip the lift animation and cut to the open floor.
+- Review the open floor on laptop and phone. The scene checks for a readable cutaway live in the 3D Animation showcase playbook.
 
 ## Build method on the page
 

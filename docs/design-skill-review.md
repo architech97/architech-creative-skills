@@ -1,6 +1,6 @@
 # Design skill review
 
-This review covers the 35 skill documents in the shared shortlist: 22 upstream skill entrypoints and 13 ArchiTECH specialists. It compares their decision rules and relevant supporting documentation. It is not a security certification, runtime benchmark or review of the entire UI Skills directory. Upstream installers, hooks, services and example code were not run. No upstream text, code, themes or assets were imported for this update; existing Unslop attribution remains in the UI/UX skill.
+This review covers the 35 skill documents in the shared shortlist: 22 upstream skill entrypoints and 13 ArchiTECH specialists. The pack also includes the ArchiTECH Creative router, for 14 skills in total. It compares their decision rules and relevant supporting documentation. It is not a security certification, runtime benchmark or review of the entire UI Skills directory. Upstream installers, hooks, services and example code were not run. No upstream text, code, themes or assets were imported for this update; existing Unslop attribution remains in the UI/UX skill.
 
 ## Find a reference by job
 
