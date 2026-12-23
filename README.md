@@ -94,6 +94,8 @@ One router and thirteen specialists. Each folder installs on its own.
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
 | Plan a Blender still or a short architectural film | [Architectural scenes](skills/architech-2d-3d-render/references/architectural-blender-scenes.md) and [cinematic render planning](skills/architech-3d-animation/references/cinematic-render-planning.md): greybox camera and sun first, then full-size review. |
 
+For Google-based design prototypes, browser traces, cloud media and site maps, start with the [optional Google tool routes](skills/architech-creative/references/tool-preflight.md#google-ecosystem-choose-one-route-not-all-integrations). Existing project tools remain the default; nothing is installed automatically.
+
 The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
 
 ## All skills
