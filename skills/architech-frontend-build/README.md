@@ -18,4 +18,4 @@ check at 375, 768 and 1280 px, and open a draft pull request with screenshots. D
 
 ## Credits
 
-Original writing and code. The idea of an automated anti-generic design check was inspired by [Nutlope/hallmark](https://github.com/Nutlope/hallmark) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill); the checks and code here are our own. The token format follows the spirit of the [Design Tokens Community Group](https://www.designtokens.org/) draft; the accessibility checks follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
+Original writing and code. The idea of an automated anti-generic design check was inspired by [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (MIT) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT); the checks and code here are our own. Minimal helper code, without dropping validation or accessibility, is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). The token format follows the spirit of the [Design Tokens Community Group](https://www.designtokens.org/) draft; the accessibility checks follow [WCAG 2.2](https://www.w3.org/TR/WCAG22/).

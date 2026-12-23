@@ -25,4 +25,20 @@ Source audit, 19 December 2026. These are references for selecting methods, not 
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio), [Chatterbox](https://github.com/resemble-ai/chatterbox), [Handy](https://github.com/cjpais/handy) | Separate local transcription, human-approved reading, voice consent, engine licenses and optional remote processing. VoiceStudio app is AGPL; the linked Chatterbox repository is retired. |
 | [Superpowers](https://github.com/obra/superpowers), [Humanizer](https://github.com/blader/humanizer), [Freefall](https://github.com/walidboulanouar/freefall), [Paperclip](https://github.com/paperclipai/paperclip) | Keep exact-revision tests, original claim strength, authorization and budgets distinct. Freefall is macOS-first with Windows/Linux previews as of v0.3.0, not a Windows-only tool. No screen/mic permissions or autonomous provider jobs implied. |
 
-For changed production decisions, see [editorial diagrams](../skills/architech-explainer-diagrams/references/editorial-diagrams.md), [browser decks](../skills/architech-presentations/references/browser-decks.md), [reference films and matched comparisons](../skills/architech-video-editor/references/reference-and-breakdown.md), and [tool preflight](../skills/architech-creative/references/tool-preflight.md).
+## 23 December 2026 pass
+
+Public READMEs and licence files were read on this date. Methods below are rewritten in ArchiTECH wording. No third-party prose, themes, data or code is reused. A repository with no verified licence is a credited link only.
+
+| Reference | Licence | What this pack takes |
+|---|---|---|
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | MIT | Opening sentence before layout; crop the subject that must stay visible; inspect the built page in a browser. |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | Separate a design critique from a technical audit; name findings in concrete words. No detector or hook. |
+| [Hallmark](https://github.com/Nutlope/hallmark) | MIT | Editorial restraint on brand pages; audit as a second opinion. No dealt themes. |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | MIT | Tactile motion restraint, ease-out entrances, interruption tests. |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | Token-to-page hierarchy; match a surface to its task. No imported style data. |
+| [Anthropic skills](https://github.com/anthropics/skills) | No root licence file | Packaging convention only: `SKILL.md` plus optional `scripts/` and `references/`. [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) has its own Apache-2.0 file. Nested frontmatter is not added, because the bundle checker expects flat fields. |
+| [Humanizer](https://github.com/blader/humanizer) | MIT | Human-voice cleanup for hooks, narration, captions and project descriptions. |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | MIT | Write only the helper code the job needs; never cut validation, accessibility or error handling. |
+| Hosted photo-to-blueprint editors | Product terms, not a code licence | Concept sequence and limits only: guessed sizes, SVG top view, visual QA for scan glitches. Not bundled. |
+
+For changed production decisions, see [editorial diagrams](../skills/architech-explainer-diagrams/references/editorial-diagrams.md), [browser decks](../skills/architech-presentations/references/browser-decks.md), [reference films and matched comparisons](../skills/architech-video-editor/references/reference-and-breakdown.md), [critique and taste](../skills/architech-ui-ux-design/references/critique-and-taste.md), [human-voice copy](../skills/architech-video-editor/references/human-voice-copy.md), [photo to blueprint concept](../skills/architech-2d-3d-render/references/photo-to-blueprint-concept.md), and [tool preflight](../skills/architech-creative/references/tool-preflight.md).

@@ -21,4 +21,6 @@ Public repositories that are useful for motion-graphic inserts, transitions and 
 ## Credits
 - The realism blocks in [generation-prompts.md](generation-prompts.md) follow the widely shared advice to describe how a shot was captured and to name the failures to avoid (skin texture, motivated light, natural motion, identity consistency, natural colour). It is paraphrased and generalised here.
 - Script structure (hook, lead, body sections with open loops, CTA) and the caption/transition patterns are common short-form practice, refined through production use.
+- Human-voice cleanup for hooks, narration, captions and post copy is original guidance informed by [Humanizer](https://github.com/blader/humanizer) (MIT). None of its wording is reused.
+- Helper scripts stay as small as the job allows, informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). Validation, accessibility and error handling are never cut to save lines.
 - Fonts suggested: Caveat, Montserrat, Poppins and Anton are available under the SIL Open Font License from [Google Fonts](https://fonts.google.com/).

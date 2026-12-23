@@ -16,7 +16,7 @@ This file credits the specifications, tools and public projects that informed Ar
 
 ## Design review and method credits
 
-The [design skill review](docs/design-skill-review.md) records the first public skill shortlist. The [extended reference library](docs/extended-reference-library.md) maps later passes onto editorial diagrams, browser decks, matched breakdowns, export QA, web showcases, CPU-first stills and tool preflight. Upstream installers, hooks and example code were not imported.
+The [design skill review](docs/design-skill-review.md) records the first public skill shortlist. The [extended reference library](docs/extended-reference-library.md) maps later passes onto editorial diagrams, browser decks, matched breakdowns, export QA, web showcases, CPU-first stills, critique, human-voice copy, photo-to-blueprint concepts and tool preflight. Upstream installers, hooks and example code were not imported.
 
 - [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): the nine craft passes in the UI/UX skill are adapted from this work.
 - [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [Hallmark](https://github.com/Nutlope/hallmark), [ibelick/skills](https://github.com/ibelick/skills), [Emil Kowalski skills](https://github.com/emilkowalski/skills), [Hairline](https://github.com/lucasmarkes/hairline), [Anatomy](https://github.com/wheresryan22/anatomy), [Astryx](https://github.com/meta/astryx) and [21st.dev Magic](https://github.com/21st-dev/magic-mcp): method references for the design review. No text, themes or assets from those projects are included.
@@ -33,6 +33,8 @@ These projects informed original writing and code. Licences stay with the upstre
 
 Projects without a licence file, such as [remotion-dev/skills](https://github.com/remotion-dev/skills) and [award-winning-website](https://github.com/adrianhajdin/award-winning-website), are credited links only. Nothing from them is reused.
 
-Searchable design data and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [hallmark](https://github.com/Nutlope/hallmark), [taste-skill](https://github.com/Leonxlnx/taste-skill) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides). None of their text, data or code is reused.
+Searchable design data, critique vocabulary, tactile motion and automated anti-generic checks were inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT), [hallmark](https://github.com/Nutlope/hallmark) (MIT), [taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT), [impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) and [frontend-slides](https://github.com/zarazhangrui/frontend-slides). None of their text, data or code is reused.
+
+Human-voice copy cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT). The keep-the-helper-small rule is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). The [Anthropic skills](https://github.com/anthropics/skills) repository root is a packaging link only.
 
 No private files, client work, personal paths, credentials or third-party skill folders are included.

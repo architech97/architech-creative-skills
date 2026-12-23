@@ -87,6 +87,9 @@ One router and thirteen specialists. Each folder installs on its own.
 | Build a cinematic 3D sequence or interactive experience | [Five model-led 3D workflows](skills/architech-creative/references/routes.md#five-model-led-3d-workflows): cinematic shots, walkthroughs, dioramas, browser games and exploded explainers. |
 | Let a visitor enter a building in the browser | [Web showcase playbook](skills/architech-3d-animation/references/web-showcase-playbook.md): elevation preloader, orbit, four hours, floor cutaway, plan-linked rooms and inquiry. Page chrome is in the [UI/UX showcase note](skills/architech-ui-ux-design/references/interactive-3d-showcase.md). |
 | Render locked stills on a CPU-only machine | [CPU-first scripted rendering](skills/architech-2d-3d-render/references/cpu-scripted-render.md): optional path tracing beside Blender, with JSON finish sweeps and four check views. |
+| Critique a page that still feels generic | [Critique and taste](skills/architech-ui-ux-design/references/critique-and-taste.md): composition, named review words and the token-to-page hierarchy. |
+| Clean a hook, script or project description | [Human-voice copy](skills/architech-video-editor/references/human-voice-copy.md): strip machine cadence from narration, captions and post copy without adding facts. |
+| Study a room from one photograph | [Photo to blueprint concept](skills/architech-2d-3d-render/references/photo-to-blueprint-concept.md): layered study and SVG top view, with guessed sizes labelled as guesses. |
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
 
 The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
@@ -153,7 +156,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>35</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>37</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>35</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>40</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -192,7 +195,7 @@ Show a real workflow without bloating the README.
 Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
-<summary><b>Inside 2D/3D Render</b>: 6 references, 3 scripts</summary>
+<summary><b>Inside 2D/3D Render</b>: 7 references, 3 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -203,18 +206,19 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [blender-3d-pipeline.md](skills/architech-2d-3d-render/references/blender-3d-pipeline.md) | Free Blender route: setup, walkthrough camera, asset library |
 | [stills-lighting-gate.md](skills/architech-2d-3d-render/references/stills-lighting-gate.md) | Approve beat stills and three labelled lights before animation; four-angle comparison with percentage differences |
 | [cpu-scripted-render.md](skills/architech-2d-3d-render/references/cpu-scripted-render.md) | Optional CPU path tracing for locked GLB stills, JSON finish sweeps and four-view review |
+| [photo-to-blueprint-concept.md](skills/architech-2d-3d-render/references/photo-to-blueprint-concept.md) | One photo to a layered concept study and SVG top view, with guessed sizes and scan-glitch QA |
 | [side_by_side.py](skills/architech-2d-3d-render/scripts/side_by_side.py) | Side by side, a 50% overlay and an edge check to spot drift |
 | [blender_mcp_headless.sh](skills/architech-2d-3d-render/scripts/blender_mcp_headless.sh), [blender_mcp_client.py](skills/architech-2d-3d-render/scripts/blender_mcp_client.py) | Drive a local Blender without opening its window |
 
 </details>
 
 <details>
-<summary><b>Inside Video Editor</b>: 15 references, 14 scripts</summary>
+<summary><b>Inside Video Editor</b>: 16 references, 14 scripts</summary>
 <br>
 
 | File | What it gives the agent |
 | --- | --- |
-| [script-and-formats.md](skills/architech-video-editor/references/script-and-formats.md), [looks.md](skills/architech-video-editor/references/looks.md) | Script shapes, formats and the Doodle, Monograph and Grid looks |
+| [script-and-formats.md](skills/architech-video-editor/references/script-and-formats.md), [looks.md](skills/architech-video-editor/references/looks.md), [human-voice-copy.md](skills/architech-video-editor/references/human-voice-copy.md) | Script shapes, formats, house looks, and a human-voice cleanup for hooks, narration, captions and post copy |
 | [captions.md](skills/architech-video-editor/references/captions.md), [doodle-style-guide.md](skills/architech-video-editor/references/doodle-style-guide.md) | Word-timed captions, safe zones and the white-pen style |
 | [transitions-and-motion.md](skills/architech-video-editor/references/transitions-and-motion.md), [audio-and-sound.md](skills/architech-video-editor/references/audio-and-sound.md) | Two pacings, wipes, music beds and loudness |
 | [ffmpeg-recipes.md](skills/architech-video-editor/references/ffmpeg-recipes.md) | Framing, progress line, wipe and the export table |
@@ -233,13 +237,14 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </details>
 
 <details>
-<summary><b>Inside UI/UX Design</b>: 11 references</summary>
+<summary><b>Inside UI/UX Design</b>: 12 references</summary>
 <br>
 
 | File | What it gives the agent |
 | --- | --- |
 | [design-system.md](skills/architech-ui-ux-design/references/design-system.md), [house-style.md](skills/architech-ui-ux-design/references/house-style.md) | A DESIGN.md template and the house look |
 | [anti-slop-audit.md](skills/architech-ui-ux-design/references/anti-slop-audit.md) | Nine craft passes, the tells of generic pages and a score |
+| [critique-and-taste.md](skills/architech-ui-ux-design/references/critique-and-taste.md) | Composition, critique vocabulary, self-review and token-to-page hierarchy |
 | [page-structure.md](skills/architech-ui-ux-design/references/page-structure.md) | Page order, 3D viewers and image handling |
 | [interactive-3d-showcase.md](skills/architech-ui-ux-design/references/interactive-3d-showcase.md) | Page chrome for an enter-the-building journey: hours, floors, plan-linked rooms and inquiry |
 | [motion-interaction.md](skills/architech-ui-ux-design/references/motion-interaction.md), [accessibility-performance.md](skills/architech-ui-ux-design/references/accessibility-performance.md) | Calm motion, reduced motion, contrast and page speed |
@@ -626,16 +631,16 @@ architech-creative-skills/
 ├── shared/architech-house.md          rules every skill shares (copied into each skill)
 ├── skills/                            14 self-contained skills
 │   ├── architech-creative/             4 references, 1 script
-│   ├── architech-video-editor/         15 references, 14 scripts
+│   ├── architech-video-editor/         16 references, 14 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   3 references, 1 script
 │   ├── architech-3d-animation/         5 references, 2 scripts
-│   ├── architech-2d-3d-render/         6 references, 3 scripts
+│   ├── architech-2d-3d-render/         7 references, 3 scripts
 │   ├── architech-shot-direction/       2 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
 │   ├── architech-presentations/        3 references, 1 script
-│   ├── architech-ui-ux-design/         11 references
+│   ├── architech-ui-ux-design/         12 references
 │   ├── architech-app-design/           2 references, 1 script
 │   ├── architech-frontend-build/       2 references, 2 scripts
 │   └── architech-readme-demos/         2 references, 2 scripts
@@ -691,13 +696,13 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 37 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 40 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 
 The [extended reference library](docs/extended-reference-library.md) maps upstream references to the newer diagram, deck, breakdown and preflight methods, and notes where not to add a dependency. Open the downloaded [editorial diagram](skills/architech-explainer-diagrams/examples/editorial-diagram.html) or [browser deck](skills/architech-presentations/examples/browser-deck.html) locally. With Playwright Core and Chromium, `CHROME_PATH=/path/to/chromium node evals/browser_artifacts.mjs` checks both examples.
 
-See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging inspiration, and the [design skill review](docs/design-skill-review.md) for the first public shortlist. Optional CPU-first rendering may use Prisma under Apache-2.0; it is not bundled. The workflows, templates, examples and graphics in this repository are original. The nine craft passes in the UI/UX skill are adapted from Unslop under CC BY 4.0. No private files, client or employer work, media, fonts or component code are included.
+See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging inspiration, and the [design skill review](docs/design-skill-review.md) for the first public shortlist. Optional CPU-first rendering may use Prisma under Apache-2.0; it is not bundled. Human-voice copy cleanup is informed by Humanizer, and the keep-the-helper-small rule is informed by Ponytail, both MIT. The workflows, templates, examples and graphics in this repository are original. The nine craft passes in the UI/UX skill are adapted from Unslop under CC BY 4.0. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 
