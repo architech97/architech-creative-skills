@@ -16,6 +16,7 @@ The dependency-free handoff checker has its own local success and failure tests:
 Run `python3 evals/test_chart_inputs.py` to verify date spacing and invalid chart input handling.
 
 Run `python3 evals/test_export_qa.py` to synthesise tiny MP4s and check export QA PASS/FAIL cases plus the review evidence pack (ffmpeg, numpy and Pillow).
+Run `python3 evals/test_mesh_audit.py` to check the map auditor on synthetic PNGs and, when Blender is installed, the mesh, hard-surface and print auditors on a factory cube.
 
 ## Behaviour evals (scored)
 
@@ -34,3 +35,4 @@ Add two evals for every new skill (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
 
 - With Playwright Core and Chromium available, run `CHROME_PATH=/path/to/chromium node evals/browser_artifacts.mjs`. An optional output directory saves screenshots and a print PDF. It verifies both examples at two widths, a keyboard path, print visibility and no-script fallbacks with networking disabled. This is not a device or assistive technology matrix.
 - Run `python3 evals/test_render_comparison.py` to exercise unequal and equal crop ratios and guard against stale overlays (Pillow required).
+- Run `python3 evals/test_mesh_audit.py` for the PNG map checks and the optional Blender mesh audits.

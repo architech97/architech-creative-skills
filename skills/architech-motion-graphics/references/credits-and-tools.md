@@ -13,6 +13,7 @@ This skill is original writing and code. The projects below informed it; none of
 | An interactive canvas editor | Konva | Hit testing, dragging, layers |
 | Exact geometry, graphs, dimension builds | Manim | See the explainer diagrams skill |
 | Real 3D, lit buildings, fly-throughs | Blender | See the 2D/3D Render skill |
+| A parametric fixture or fabrication solid | CadQuery, or the CAD tool already in the project | Keep the CAD app external. A mesh preview is not a fabrication release |
 | Small looping demo for a README | gifenc | See the README demos skill |
 
 ## Credits
@@ -28,6 +29,8 @@ This skill is original writing and code. The projects below informed it; none of
 | [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | Naming motion-design looks, the idea of a written look brief and review rubric, and drawing any frame from a single time value | MIT |
 | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Examples of short films written entirely as code from one prompt, behind the code-made films section | MIT |
 | [adrianhajdin/award-winning-website](https://github.com/adrianhajdin/award-winning-website) | Clip-path and scale scene changes, re-thought for frame progress | No licence file found; credited link only, nothing reused |
+| [@ElevenCreative](https://x.com/ElevenCreative) | The idea of a labelled frame grid, and of patching only the span a note names | Public posts, no licence stated; wording in this skill is original |
+| [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | The idea of starting with a small tool set, checking each tool licence, and keeping upstream apps unvendored | LICENSE file is MIT for that repository's own scripts and docs, with a note that bundled tools keep mixed licences; GitHub labels the licence NOASSERTION. Credited as a reference link only; nothing copied |
 
 ## Considered and skipped
 

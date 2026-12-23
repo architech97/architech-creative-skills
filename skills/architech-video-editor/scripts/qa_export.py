@@ -5,7 +5,7 @@ Usage:
   python3 qa_export.py INPUT.mp4 [--preset reel|loop|strict] [--json]
                        [--max-freeze SEC] [--max-black SEC]
                        [--lufs TARGET] [--lufs-tol TOL] [--peak MAX]
-                       [--expect-duration SEC] [--expect-fps FPS]
+                       [--expect-duration SEC] [--expect-fps FPS] [--expect-aspect W:H]
                        [--freeze-diff N] [--black-mean N] [--seam]
                        [--allow-silent]
 
@@ -94,7 +94,7 @@ def probe(path):
         "ffprobe", "-v", "error", "-count_frames",
         "-show_entries",
         "stream=index,codec_type,width,height,avg_frame_rate,r_frame_rate,"
-        "nb_read_frames,nb_frames,duration:format=duration",
+        "nb_read_frames,nb_frames,duration,sample_aspect_ratio:stream_side_data=rotation:format=duration",
         "-of", "json", path,
     ])
     if result.returncode != 0:
@@ -114,13 +114,15 @@ def probe(path):
         "frames": int(frames) if frames not in (None, "N/A") else None,
         "duration": float(duration) if duration not in (None, "N/A") else None,
         "has_audio": audio is not None,
+        "sar": video.get("sample_aspect_ratio") or "1:1",
+        "rotation": next((x.get("rotation", 0) for x in video.get("side_data_list", []) if "rotation" in x), 0),
     }
 
 
 def measure_picture(path, width, height, fps, freeze_diff, black_mean):
     frame_size = width * height * 3
     proc = subprocess.Popen(
-        ["ffmpeg", "-v", "error", "-i", path, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+        ["ffmpeg", "-v", "error", "-xerror", "-noautorotate", "-i", path, "-map", "0:v:0", "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
         stdout=subprocess.PIPE, stderr=subprocess.PIPE,
     )
     prev = None
@@ -167,7 +169,7 @@ def measure_picture(path, width, height, fps, freeze_diff, black_mean):
         proc.stdout.close()
         err = proc.stderr.read().decode("utf-8", "replace")
         proc.wait()
-    if proc.returncode not in (0, None) and decoded == 0:
+    if proc.returncode != 0 or decoded == 0:
         sys.exit("ffmpeg could not decode %s:\n%s" % (path, err.strip()))
     if decoded and longest_freeze_frames == 0:
         longest_freeze_frames = 1
@@ -242,11 +244,23 @@ def main():
     ap.add_argument("--peak", type=float)
     ap.add_argument("--expect-duration", type=float)
     ap.add_argument("--expect-fps", type=float)
+    ap.add_argument("--expect-aspect", help="required display ratio W:H; defaults to 9:16 for reel")
     ap.add_argument("--freeze-diff", type=int)
     ap.add_argument("--black-mean", type=float)
     ap.add_argument("--seam", action="store_true", help="also check the last-to-first loop seam")
     ap.add_argument("--allow-silent", action="store_true", help="skip loudness checks when the file has no audio")
     args = ap.parse_args()
+    for name in ("expect_fps", "expect_duration"):
+        value = getattr(args, name)
+        if value is not None and (not math.isfinite(value) or value <= 0):
+            ap.error(name.replace("_", "-") + " must be finite and positive")
+    expected_aspect = args.expect_aspect or ("9:16" if args.preset == "reel" else None)
+    ar = None
+    if expected_aspect is not None:
+        match = re.fullmatch(r"([1-9]\d*):([1-9]\d*)", expected_aspect)
+        if not match:
+            ap.error("--expect-aspect must be two positive integers W:H")
+        ar = tuple(map(int, match.groups()))
 
     need_tool("ffmpeg")
     need_tool("ffprobe")
@@ -272,23 +286,37 @@ def main():
         cfg["require_audio"] = False
 
     info = probe(args.src)
-    fps = args.expect_fps or info["fps"]
+    fps = info["fps"]
     if not fps:
         sys.exit("could not read frame rate from %s" % args.src)
     picture = measure_picture(
         args.src, info["width"], info["height"], fps, cfg["freeze_diff"], cfg["black_mean"]
     )
-    frames = picture["decoded"] or info["frames"] or 0
+    frames = picture["decoded"]
     duration = info["duration"] if info["duration"] is not None else (frames / fps if fps else 0.0)
     expected_frames = int(round(duration * fps)) if duration is not None else None
     if args.expect_duration is not None:
-        expected_frames = int(round(args.expect_duration * fps))
+        expected_frames = int(round(args.expect_duration * (args.expect_fps or fps)))
         duration_for_frames = args.expect_duration
     else:
         duration_for_frames = duration
 
     checks = []
-    frame_ok = expected_frames is not None and abs(frames - expected_frames) <= 1
+    if args.expect_fps is not None:
+        checks.append(check("fps", abs(fps - args.expect_fps) <= 0.01,
+                            "%s fps" % fmt_num(fps, 3),
+                            "%s fps ± 0.01" % fmt_num(args.expect_fps, 3)))
+    if ar is not None:
+        # Delivery masters use square pixels with upright pixels, not rotation metadata.
+        aspect_ok = (info["width"] * ar[1] == info["height"] * ar[0]
+                     and info["sar"] in ("1:1", "N/A", "0:1")
+                     and info["rotation"] % 360 == 0)
+        checks.append(check("aspect", aspect_ok,
+                            "%dx%d; SAR %s; rotation %s" %
+                            (info["width"], info["height"], info["sar"], info["rotation"]),
+                            expected_aspect + "; upright square pixels"))
+    frame_ok = (expected_frames is not None and abs(frames - expected_frames) <= 1
+                and (info["frames"] is None or frames == info["frames"]))
     checks.append(check(
         "frames",
         frame_ok,
@@ -366,6 +394,8 @@ def main():
         "width": info["width"],
         "height": info["height"],
         "fps": fps,
+        "expected_fps": args.expect_fps,
+        "expected_aspect": expected_aspect,
         "frames": frames,
         "duration": duration,
         "pass": passed,

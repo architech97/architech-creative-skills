@@ -1,6 +1,6 @@
 ---
 name: architech-2d-3d-render
-description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; photo-to-blueprint concept studies with guessed dimensions labelled as guesses; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; optional CPU-first scripted stills; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
+description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; photo-to-blueprint concept studies with guessed dimensions labelled as guesses; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; optional CPU-first scripted stills, mesh audits and hard-surface fixtures; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
 ---
 
 # ArchiTECH 2D/3D Render
@@ -23,8 +23,10 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | A sketch, line drawing or elevation | A rendered view that keeps the drawn lines | Edit with a strict line lock |
 | A CAD plan or section | A rendered, minimalist or zoning drawing | 2D templates over the CAD underlay |
 | An approved render | Light, materials, furniture, weather, people, construction stage | One-variable edit of that render |
-| A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) |
+| A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) and [architectural scenes](references/architectural-blender-scenes.md) |
 | A locked GLB and a CPU-only machine | Scripted stills, finish sweeps, four-view review | [CPU-first scripted rendering](references/cpu-scripted-render.md) |
+| A Blender mesh for render, interchange or print | Manifold, normals, n-gons, maps, print walls | [Mesh audit](references/mesh-audit.md) |
+| A fixture, stair, mullion or shop fitting | Booleans, bevels, assembly gaps, optional CAD | [Hard-surface and CAD](references/hardsurface-and-cad.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
 | One interior photograph | A layered plan-like study, a redesigned still, an SVG top view | [Photo to blueprint concept](references/photo-to-blueprint-concept.md); never a working drawing |
 
@@ -45,11 +47,15 @@ Set view scale, orientation, crop, cut plane or depth, linked visibility and pha
 5. Post-process lightly: exposure, white balance, verticals, a low-creativity upscale, fine grain last. Recheck the facade after upscaling.
 6. Compare against the source with `scripts/side_by_side.py` and run [qa-checklist.md](references/qa-checklist.md). Log the prompt, references, tool, settings, seed and the change that helped.
 
-## 6. Verify model exchange before rendering
+## 6. Audit the mesh, then review the views
+
+When the deliverable depends on the Blender mesh, save a copy in Object Mode and run the matching check in [mesh-audit.md](references/mesh-audit.md). Keep that technical result apart from the visual review in [mesh-review.md](references/mesh-review.md). Curved linings and fittings that need a quad cage follow [quad-topology.md](references/quad-topology.md). A physical print follows [print-prep.md](references/print-prep.md). Edit the open file with undoable, localized changes as described in the Blender pipeline. A technical pass is not a claim that the building looks right.
+
+## 7. Verify model exchange before rendering
 
 Document units, axes, handedness, origin and linked transforms. When reading raw Revit API lengths, account for internal feet without double-converting exports that already converted units. Test an asymmetric subset in the destination: one known length, one vertical height, an off-origin landmark and the handedness. Check linked offsets, normals, materials and missing dependencies. If BIM properties matter, verify them in the receiver; a mesh does not prove a semantic round trip. Fix unexplained mismatch at the export/import boundary, not by eyeballing offsets.
 
-## 7. Motion and export
+## 8. Motion and export
 
 For a walkthrough, document path, eye height, speed, frame rate and duration, and preview the whole route at low resolution before committing. Inspect clearances, clipping, roll, exposure and continuity at thresholds, turns and cuts. Verify the reopened final files; missing validation means preview, not verified final. Moving shots and AI clips go on to the `architech-video-editor` skill. Four-angle comparison against a reference, with the three largest percentage differences, is in [stills-lighting-gate.md](references/stills-lighting-gate.md).
 
@@ -60,3 +66,7 @@ For a walkthrough, document path, eye height, speed, frame rate and duration, an
 | `side_by_side.py` | Labelled source and result side by side, a 50% blend overlay, and source edges over the result, overlays only for equal aspect ratios; same crop and camera still need verification (Python 3.9+, Pillow) |
 | `blender_mcp_headless.sh` | Starts Blender's UI on a virtual display so the MCP add-on can listen on localhost on a headless Linux machine (needs Blender, xvfb and the add-on installed) |
 | `blender_mcp_client.py` | Minimal localhost client for smoke-testing the MCP add-on |
+| `check_quad_mesh.py` | Read-only Blender audit of cage and evaluated mesh: non-manifold edges, boundaries, winding, n-gons, self-intersection |
+| `check_hardsurface.py` | Read-only hard-surface and assembly audit: scale, buried faces, curved n-gons, optional clearance rules |
+| `check_print_mesh.py` | Read-only print audit: millimetre scale, watertight shells, wall thickness, overhangs |
+| `check_maps.py` | Pure-Python PNG, tangent-normal and Nyquist check for exported maps |

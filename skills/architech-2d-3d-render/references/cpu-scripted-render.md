@@ -39,3 +39,19 @@ Open every check view at full size. Compare against the approved model or drawin
 ## Honesty
 
 Label the output as a visualisation. Measure from the approved model or drawing. If the tracer drops animation, compression or a texture format, say so and continue in Blender. Record the engine, version, samples and camera with the delivery. Building the engine needs a C++20 compiler and Python 3.9+; ask before installing either.
+
+## Reproducible CPU pilot
+
+**Upstream commands; runtime verification is required.** In a reviewed checkout with the commit recorded, run a small preview and still of the bundled dial study:
+
+```bash
+make build/studio
+mkdir -p out/architech-pilot
+./prisma render examples/studio/dial.json --device cpu --width 256 --spp 8 --out out/architech-pilot/fast.png
+./prisma render examples/studio/dial.json --photo examples/studio/tabletop.json --device cpu --width 256 --spp 8 --out out/architech-pilot/photoreal.png
+./prisma export examples/studio/dial.json --out out/architech-pilot/dial.glb
+````
+
+Verify the CLI options against the selected revision. Reopen all three outputs, inspect the same-camera silhouette and visible part boundaries, log elapsed time, resolution, samples, device and peak memory if measurable. Resolve errors before increasing resolution. For a custom fixture, use named parts with source-linked dimensions; alter just one authored material value, keeping geometry and camera fixed. Inspect the JSON diff and render comparison. A synthetic demo is not a verified client deliverable.
+
+For architectural interchange, export a small authorized Blender GLB with known landmarks first. Confirm units, transforms, normals, material assignments and camera alignment in the destination. GLB does not preserve every procedural shader or photographic lighting setup; retain the model, lighting JSON and dependency manifest. Never treat a polygon export as a native editable BIM family, or use visual similarity as dimensional proof. If benchmarking Cycles, match geometry, camera, lighting, CPU thread budget, resolution and output quality; report measured wall time and image differences, not universal speed claims.

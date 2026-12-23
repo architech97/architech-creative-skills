@@ -1,6 +1,6 @@
 # Sources
 
-This file credits the specifications, tools and public projects that informed ArchiTECH Creative Skills. It does not republish third-party skills, prompts, data or code. Each skill keeps its own licence notes. The pack itself is MIT; see [LICENSE](LICENSE).
+This file credits the specifications, tools and public projects that informed ArchiTECH Creative Skills. It does not republish third-party skill bundles or media. Four mesh-audit helpers are adapted under MIT with the upstream copyright and permission notice retained in each file. Each skill keeps its own licence notes. The pack itself is MIT; see [LICENSE](LICENSE).
 
 ## Specifications and installers
 
@@ -20,6 +20,8 @@ The [design skill review](docs/design-skill-review.md) records the first public 
 
 - [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): the nine craft passes in the UI/UX skill are adapted from this work.
 - [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [Hallmark](https://github.com/Nutlope/hallmark), [ibelick/skills](https://github.com/ibelick/skills), [Emil Kowalski skills](https://github.com/emilkowalski/skills), [Hairline](https://github.com/lucasmarkes/hairline), [Anatomy](https://github.com/wheresryan22/anatomy), [Astryx](https://github.com/meta/astryx) and [21st.dev Magic](https://github.com/21st-dev/magic-mcp): method references for the design review. No text, themes or assets from those projects are included.
+
+The Blender mesh checks are adapted from [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) (MIT); see the individual helper headers. The [spatial workflow credits](skills/architech-creative/references/routes.md#reference-credits) identify the public making-of notes, not bundled implementations.
 
 ## Motion, media and production tools
 

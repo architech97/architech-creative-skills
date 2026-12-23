@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/architech97/architech-creative-skills/actions/workflows/test.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/architech97/architech-creative-skills/test.yml?branch=main&amp;label=tests"></a>
   <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
-  <img alt="35 helper scripts" src="https://img.shields.io/badge/helper%20scripts-35-2a2420">
+  <img alt="39 helper scripts" src="https://img.shields.io/badge/helper%20scripts-39-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills spec" src="https://img.shields.io/badge/Agent%20Skills-spec-795333"></a>
   <a href="https://github.com/architech97/architech-creative-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/architech97/architech-creative-skills?label=stars"></a>
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
@@ -90,7 +90,9 @@ One router and thirteen specialists. Each folder installs on its own.
 | Critique a page that still feels generic | [Critique and taste](skills/architech-ui-ux-design/references/critique-and-taste.md): composition, named review words and the token-to-page hierarchy. |
 | Clean a hook, script or project description | [Human-voice copy](skills/architech-video-editor/references/human-voice-copy.md): strip machine cadence from narration, captions and post copy without adding facts. |
 | Study a room from one photograph | [Photo to blueprint concept](skills/architech-2d-3d-render/references/photo-to-blueprint-concept.md): layered study and SVG top view, with guessed sizes labelled as guesses. |
+| Explore a building online with realistic interiors | [Hybrid spatial experiences](skills/architech-creative/references/routes.md#hybrid-architectural-spatial-experiences): live model selection, matched panoramic viewpoints, explicit navigation and device-specific quality checks. |
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
+| Plan a Blender still or a short architectural film | [Architectural scenes](skills/architech-2d-3d-render/references/architectural-blender-scenes.md) and [cinematic render planning](skills/architech-3d-animation/references/cinematic-render-planning.md): greybox camera and sun first, then full-size review. |
 
 The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
 
@@ -156,7 +158,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>35</b> helper scripts &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>40</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>39</b> helper scripts &nbsp;·&nbsp; <b>80</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>46</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -195,7 +197,7 @@ Show a real workflow without bloating the README.
 Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
-<summary><b>Inside 2D/3D Render</b>: 7 references, 3 scripts</summary>
+<summary><b>Inside 2D/3D Render</b>: 13 references, 7 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -207,8 +209,10 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 | [stills-lighting-gate.md](skills/architech-2d-3d-render/references/stills-lighting-gate.md) | Approve beat stills and three labelled lights before animation; four-angle comparison with percentage differences |
 | [cpu-scripted-render.md](skills/architech-2d-3d-render/references/cpu-scripted-render.md) | Optional CPU path tracing for locked GLB stills, JSON finish sweeps and four-view review |
 | [photo-to-blueprint-concept.md](skills/architech-2d-3d-render/references/photo-to-blueprint-concept.md) | One photo to a layered concept study and SVG top view, with guessed sizes and scan-glitch QA |
+| [Mesh audit](skills/architech-2d-3d-render/references/mesh-audit.md), [hard-surface and CAD](skills/architech-2d-3d-render/references/hardsurface-and-cad.md), [quad topology](skills/architech-2d-3d-render/references/quad-topology.md), [print prep](skills/architech-2d-3d-render/references/print-prep.md), [mesh review](skills/architech-2d-3d-render/references/mesh-review.md), [architectural scenes](skills/architech-2d-3d-render/references/architectural-blender-scenes.md) | Technical review and scene workflows |
 | [side_by_side.py](skills/architech-2d-3d-render/scripts/side_by_side.py) | Side by side, a 50% overlay and an edge check to spot drift |
 | [blender_mcp_headless.sh](skills/architech-2d-3d-render/scripts/blender_mcp_headless.sh), [blender_mcp_client.py](skills/architech-2d-3d-render/scripts/blender_mcp_client.py) | Drive a local Blender without opening its window |
+| [check_quad_mesh.py](skills/architech-2d-3d-render/scripts/check_quad_mesh.py), [check_hardsurface.py](skills/architech-2d-3d-render/scripts/check_hardsurface.py), [check_print_mesh.py](skills/architech-2d-3d-render/scripts/check_print_mesh.py), [check_maps.py](skills/architech-2d-3d-render/scripts/check_maps.py) | Read-only audits for mesh topology, hard-surface assembly, print solids and PNG maps |
 
 </details>
 
@@ -310,7 +314,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 
 | File | What it gives the agent |
 | --- | --- |
-| [tokens-and-components.md](skills/architech-frontend-build/references/tokens-and-components.md), [build-checks.md](skills/architech-frontend-build/references/build-checks.md) | A token file format, build order and component states; checks before a draft pull request |
+| [tokens-and-components.md](skills/architech-frontend-build/references/tokens-and-components.md), [build-checks.md](skills/architech-frontend-build/references/build-checks.md), [browser-3d-presentation.md](skills/architech-frontend-build/references/browser-3d-presentation.md) | A token file format, build order and component states; checks before a draft pull request; loading, lighting and fallbacks for a model on a page |
 | [tokens_to_css.py](skills/architech-frontend-build/scripts/tokens_to_css.py), [tokens.json](skills/architech-frontend-build/examples/tokens.json) | Tokens to CSS custom properties for light and dark, with an optional Tailwind theme and a contrast check |
 | [design_qa.mjs](skills/architech-frontend-build/scripts/design_qa.mjs), [qa-sample.html](skills/architech-frontend-build/examples/qa-sample.html) | Headless-browser QA at phone and desktop widths: contrast, targets, overflow, type scale and generic-look tells |
 
@@ -354,7 +358,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 </details>
 
 <details>
-<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 7 references, 4 scripts</summary>
+<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 8 references, 4 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -634,15 +638,15 @@ architech-creative-skills/
 │   ├── architech-video-editor/         16 references, 14 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   3 references, 1 script
-│   ├── architech-3d-animation/         5 references, 2 scripts
-│   ├── architech-2d-3d-render/         7 references, 3 scripts
-│   ├── architech-shot-direction/       2 references, 1 script
+│   ├── architech-3d-animation/         7 references, 2 scripts
+│   ├── architech-2d-3d-render/         13 references, 7 scripts
+│   ├── architech-shot-direction/       3 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
 │   ├── architech-presentations/        3 references, 1 script
 │   ├── architech-ui-ux-design/         12 references
 │   ├── architech-app-design/           2 references, 1 script
-│   ├── architech-frontend-build/       2 references, 2 scripts
+│   ├── architech-frontend-build/       4 references, 2 scripts
 │   └── architech-readme-demos/         2 references, 2 scripts
 ├── evals/                             behaviour evals and a smoke test for the scripts
 ├── scripts/
@@ -696,13 +700,13 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 40 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 46 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 
 The [extended reference library](docs/extended-reference-library.md) maps upstream references to the newer diagram, deck, breakdown and preflight methods, and notes where not to add a dependency. Open the downloaded [editorial diagram](skills/architech-explainer-diagrams/examples/editorial-diagram.html) or [browser deck](skills/architech-presentations/examples/browser-deck.html) locally. With Playwright Core and Chromium, `CHROME_PATH=/path/to/chromium node evals/browser_artifacts.mjs` checks both examples.
 
-See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging inspiration, and the [design skill review](docs/design-skill-review.md) for the first public shortlist. Optional CPU-first rendering may use Prisma under Apache-2.0; it is not bundled. Human-voice copy cleanup is informed by Humanizer, and the keep-the-helper-small rule is informed by Ponytail, both MIT. The workflows, templates, examples and graphics in this repository are original. The nine craft passes in the UI/UX skill are adapted from Unslop under CC BY 4.0. No private files, client or employer work, media, fonts or component code are included.
+See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging inspiration, and the [design skill review](docs/design-skill-review.md) for the first public shortlist. Optional CPU-first rendering may use Prisma under Apache-2.0; it is not bundled. Human-voice copy cleanup is informed by Humanizer, and the keep-the-helper-small rule is informed by Ponytail, both MIT. The creative workflow text, templates and graphics are original except for credited adapted material. The four adapted mesh-audit helpers retain their upstream MIT notices. The nine craft passes in the UI/UX skill are adapted from Unslop under CC BY 4.0. No private files, client or employer work, media, fonts or component code are included.
 
 ## Licence
 
