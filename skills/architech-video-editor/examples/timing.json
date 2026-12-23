@@ -1,0 +1,13 @@
+{
+  "fps": 30,
+  "duration": 30.0,
+  "aspect": "9:16",
+  "events": [
+    {"t": 0.0, "kind": "cut", "name": "hook"},
+    {"t": 1.2, "kind": "caption", "name": "line-1"},
+    {"t": 4.0, "kind": "doodle", "name": "circle-window"},
+    {"t": 4.033, "kind": "sfx", "name": "whoosh"},
+    {"t": 12.0, "kind": "cut", "name": "courtyard"},
+    {"t": 28.5, "kind": "caption", "name": "end-card"}
+  ]
+}

@@ -15,7 +15,11 @@ jobs:
       - name: Bundle, manifests, frontmatter, links and counts
         run: python3 scripts/check_bundle.py
       - name: Helper smoke checks
-        run: python3 evals/run_smoke.py
+        run: |
+          python3 -m pip install --quiet numpy pillow
+          python3 evals/run_smoke.py
+      - name: Export QA tests
+        run: python3 evals/test_export_qa.py
       - name: Handoff checker tests
         run: python3 evals/test_handoff.py
       - name: Chart input tests

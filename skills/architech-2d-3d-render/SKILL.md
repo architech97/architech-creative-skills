@@ -1,6 +1,6 @@
 ---
 name: architech-2d-3d-render
-description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
+description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; optional CPU-first scripted stills; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
 ---
 
 # ArchiTECH 2D/3D Render
@@ -24,6 +24,7 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | A CAD plan or section | A rendered, minimalist or zoning drawing | 2D templates over the CAD underlay |
 | An approved render | Light, materials, furniture, weather, people, construction stage | One-variable edit of that render |
 | A model export, or nothing yet | Exact cameras, axonos, sections, exploded views, walkthroughs | [Blender pipeline](references/blender-3d-pipeline.md) |
+| A locked GLB and a CPU-only machine | Scripted stills, finish sweeps, four-view review | [CPU-first scripted rendering](references/cpu-scripted-render.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
 
 ## 3. Lock the source
@@ -38,7 +39,7 @@ Set view scale, orientation, crop, cut plane or depth, linked visibility and pha
 
 1. Build the prompt from the blocks in [prompt-framework.md](references/prompt-framework.md), starting from the closest template in [prompt-library.md](references/prompt-library.md). Fill every placeholder with project facts; mark unknowns as proposed.
 2. The original source is always image 1. References come after it, each with one named role. Never use an earlier AI edit as the base: it carries its drift forward.
-3. Change one variable per iteration, keeping camera and materials fixed while testing light, and light fixed while testing materials.
+3. Change one variable per iteration, keeping camera and materials fixed while testing light, and light fixed while testing materials. Before animation or a long sequence, approve stills and three labelled lighting options as in [stills-lighting-gate.md](references/stills-lighting-gate.md).
 4. Fix locally with a masked or "change only X" edit on the approved image instead of regenerating the frame.
 5. Post-process lightly: exposure, white balance, verticals, a low-creativity upscale, fine grain last. Recheck the facade after upscaling.
 6. Compare against the source with `scripts/side_by_side.py` and run [qa-checklist.md](references/qa-checklist.md). Log the prompt, references, tool, settings, seed and the change that helped.
@@ -49,7 +50,7 @@ Document units, axes, handedness, origin and linked transforms. When reading raw
 
 ## 7. Motion and export
 
-For a walkthrough, document path, eye height, speed, frame rate and duration, and preview the whole route at low resolution before committing. Inspect clearances, clipping, roll, exposure and continuity at thresholds, turns and cuts. Verify the reopened final files; missing validation means preview, not verified final. Moving shots and AI clips go on to the `architech-video-editor` skill.
+For a walkthrough, document path, eye height, speed, frame rate and duration, and preview the whole route at low resolution before committing. Inspect clearances, clipping, roll, exposure and continuity at thresholds, turns and cuts. Verify the reopened final files; missing validation means preview, not verified final. Moving shots and AI clips go on to the `architech-video-editor` skill. Four-angle comparison against a reference, with the three largest percentage differences, is in [stills-lighting-gate.md](references/stills-lighting-gate.md).
 
 ## Scripts
 
