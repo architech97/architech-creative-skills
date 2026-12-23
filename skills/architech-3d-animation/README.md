@@ -19,4 +19,4 @@ shot list, generate the camera paths with a plan preview, and render a low-sampl
 
 ## Credits
 
-Original writing and code. Blender is GPL-licensed software by the Blender Foundation; this skill only drives it through its Python API. Inspiration for agent-driven Blender work: [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and the community list [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender).
+Original writing and code. Blender is GPL-licensed software by the Blender Foundation; this skill only drives it through its Python API. Inspiration for agent-driven Blender work: [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and the community list [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender). The twelve Three.js look passes in the viewer reference were informed by [this public lighting checklist](https://gist.github.com/vk8242428/d8465ebaa9b65f905c9fd278484e10d2); the architectural inspection rules are original.

@@ -264,7 +264,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 | File | What it gives the agent |
 | --- | --- |
 | [camera-moves.md](skills/architech-3d-animation/references/camera-moves.md), [numeric-motion.md](skills/architech-3d-animation/references/numeric-motion.md), [blender-animation-pipeline.md](skills/architech-3d-animation/references/blender-animation-pipeline.md) | Shot lists, camera moves, numeric damping and lenses; scene setup, render passes and encoding |
-| [interactive-viewer.md](skills/architech-3d-animation/references/interactive-viewer.md) | Optional Three.js viewer with `renderAt(t)` capture; the model stays the source of truth |
+| [interactive-viewer.md](skills/architech-3d-animation/references/interactive-viewer.md) | Optional Three.js viewer with `renderAt(t)` capture, plus twelve look passes applied one at a time |
 | [camera_path.py](skills/architech-3d-animation/scripts/camera_path.py), [turntable_blender.py](skills/architech-3d-animation/scripts/turntable_blender.py) | Eased orbit, walk, crane and dolly keyframes with a plan preview; a headless Blender turntable |
 
 </details>
