@@ -24,6 +24,8 @@ Motion should explain something: where content came from, what changed, what is 
 
 Use ease-out for entrances and feedback. For scroll-scrubbed animation, `linear` is correct because scroll position maps directly to progress.
 
+Tactile feedback stays small. A press may scale a control by a few percent and return; a hover may change colour or surface. Do not bounce a card, overshoot a menu, or animate a keyboard shortcut. If a motion does not explain origin, change or next step, remove it.
+
 ## Choosing a tool
 
 | Job | Tool |

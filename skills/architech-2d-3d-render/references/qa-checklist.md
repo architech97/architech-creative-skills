@@ -31,6 +31,7 @@ Record each item with the status words in the house rules, a short note and a lo
 - [ ] Furniture layout matches the plan or model unless a swap was requested.
 - [ ] Stairs have consistent risers and plausible geometry.
 - [ ] No duplicated or floating furniture; legs meet the floor with contact shadows.
+- [ ] Photo-derived blueprint studies: no doubled consoles, flipped seating or invented openings; sizes stay labelled as guesses. See [photo-to-blueprint-concept.md](photo-to-blueprint-concept.md).
 
 ## 4. Camera, framing and aspect
 

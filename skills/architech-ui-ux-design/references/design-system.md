@@ -111,4 +111,4 @@ Don't: <sales phrases>; name AI or rendering tools in public copy; show empty pl
 - Publishing: changes go through a draft PR; merging to main needs the owner's approval each time.
 ```
 
-Tips: write each owner decision as a decision ("The tools section stays blue. That is the owner's decision.") and give every rule its reason, because a rule without one gets broken by the first person who disagrees. Keep the file under about 250 lines. Audits check against it with Pass 0 in [anti-slop-audit.md](anti-slop-audit.md).
+Tips: write each owner decision as a decision ("The tools section stays blue. That is the owner's decision.") and give every rule its reason, because a rule without one gets broken by the first person who disagrees. Keep the file under about 250 lines. Audits check against it with Pass 0 in [anti-slop-audit.md](anti-slop-audit.md). Build order from tokens to pages is in [critique-and-taste.md](critique-and-taste.md).

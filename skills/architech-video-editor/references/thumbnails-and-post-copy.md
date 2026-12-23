@@ -16,6 +16,7 @@
 - **Blank lines between paragraphs.** Deliver each caption in a copyable block so spacing survives pasting.
 - Credit creators, projects and licences where required.
 - Emoji and tool names follow the house rules.
+- Run the human-voice cleanup on the cover line and the post copy before delivery.
 - Platform fit: YouTube Shorts gets a title; X stays within its character limit; Instagram carries the fuller caption.
 
 ## Template: YouTube Shorts

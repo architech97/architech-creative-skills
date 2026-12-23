@@ -1,6 +1,6 @@
 # ArchiTECH Video Editor
 
-Short vertical reels, Shorts, explainers and walkthroughs, from script and voiceover to a checked master and a review copy. Start with [SKILL.md](SKILL.md).
+Short vertical reels, Shorts, explainers and walkthroughs, from script and voiceover to a checked master and a review copy. Hooks, narration, captions and post copy go through a human-voice cleanup. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -11,6 +11,10 @@ Short vertical reels, Shorts, explainers and walkthroughs, from script and voice
 - Optional: Remotion for kinetic type and motion-graphic cards, Lottie doodles (`@remotion/lottie`) and self-drawing strokes.
 - Optional: Manim Community in its own virtual environment for explainer beats.
 - Optional: Node 18+ with gifenc and pngjs for README demo GIFs, or the ffmpeg `palettegen` fallback; your own video, avatar, voice and image tools for new footage, which may cost credits.
+
+## Credits
+
+Original writing and helpers. The human-voice cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT); none of its pattern list is reused. Helper scripts stay small: write only what the delivery needs, and do not add a framework for a one-off check. That restraint is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT).
 
 ## Example prompt
 

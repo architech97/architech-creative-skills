@@ -28,6 +28,7 @@ The reel preset allows a hold of about 1.25 s and a dark beat of about 0.20 s, s
 - [ ] Voice joins smooth: no clicks, level jumps, clipped word starts or ends, room-tone changes.
 - [ ] Script said correctly; names, acronyms and numbers as planned.
 - [ ] Hook in the first 1-2 s; the ending delivers what the opening promised; one call to action or none.
+- [ ] Hook, narration, captions and post copy passed the human-voice cleanup; no machine cadence or invented claim remains.
 - [ ] Every fact on screen and in the voice matches the claim table; counts match; comparisons controlled or caveated.
 
 ## 2. Speech hygiene
@@ -69,7 +70,7 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 ## 6. Deliverables
 
 - [ ] Master and review copy match the export table in ffmpeg-recipes.md (check with ffprobe).
-- [ ] Thumbnail and post copy follow thumbnails-and-post-copy.md.
+- [ ] Thumbnail and post copy follow thumbnails-and-post-copy.md and the human-voice cleanup.
 - [ ] Rights, labels and credits in place; nothing uploaded, posted or scheduled.
 
 Keep with the delivery: the export QA report, the evidence pack, the contact sheet, key stills (transitions, doodles, corners), the speech report, the loudness reading, ffprobe output for both exports, and a short list of what was checked and what is still open.

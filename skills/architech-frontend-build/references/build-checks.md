@@ -28,6 +28,7 @@ Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items bel
 - [ ] Hero image in a modern format at the displayed size, preloaded; others lazy-loaded.
 - [ ] Fonts: self-hosted, subset, `font-display: swap`, at most two families.
 - [ ] JavaScript only where it earns its place; no animation library for a hover.
+- [ ] No new helper, wrapper or dependency unless the approved design cannot be built without it. Keep validation, error handling and accessibility when cutting code.
 
 ## Code
 

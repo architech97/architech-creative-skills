@@ -1,6 +1,6 @@
 # ArchiTECH UI/UX Design
 
-Design, redesign and audit websites, portfolios, product sites, dashboards and app UIs so they look deliberately designed. Interactive building pages follow the showcase note. Start with [SKILL.md](SKILL.md).
+Design, redesign and audit websites, portfolios, product sites, dashboards and app UIs so they look deliberately designed. Interactive building pages follow the showcase note. Critique words, composition and the design-system hierarchy are in the critique note. Start with [SKILL.md](SKILL.md).
 
 ## Requirements
 
@@ -24,4 +24,4 @@ Draft a DESIGN.md for this studio site from the existing styles and logo, and sh
 
 ## Credits
 
-The nine craft passes are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The interactive showcase note is original page guidance informed by public making-of notes that keep client source private. All sources and licences are in the credits reference.
+The nine craft passes are adapted from [Unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Composition, critique vocabulary and hierarchy notes are original writing informed by [taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT), [impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), [hallmark](https://github.com/Nutlope/hallmark) (MIT), [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) and [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT). The interactive showcase note is original page guidance informed by public making-of notes that keep client source private. All sources and licences are in the credits reference.
