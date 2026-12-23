@@ -4,15 +4,29 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Hardened export QA to measure actual FPS, enforce the expected upright square-pixel aspect, detect partial decoding failures, and test mismatches with synthetic MP4 fixtures.
+
+- Added hybrid live geometry and fixed-panorama viewer guidance, source-linked destinations and fallback checks. Consolidated Prisma pilot commands into the CPU rendering reference.
+
+- Added a brief lock, a measurable-feedback table and an optional creative-director pass to the shared house rules, with short pointers in the edit, motion, 3D, shot, graphic, UI, presentation and frontend skills.
+- Added a labelled preview grid and a patch-only rule for coded animation, plus state snapshots for interactive scenes.
+- Added two single-file interactive 3D web templates and an optional clay-blockout motion reference for photoreal shots.
+
+- Improved README discovery with a pick-a-skill table, a compact index of all 14 skills, install prompts for `npx skills`, Codex and Claude, a ChatGPT skill-picker badge, and current CI badges. Kept the newer editorial-diagram, browser-deck, matched-breakdown and tool-preflight routes from main.
+- Added a short `AGENTS.md` routing block, `SOURCES.md` credits, a portable `plugin.json`, a Claude plugin manifest, and a Codex marketplace catalog. Plugin descriptions now count 14 skills.
+- Added GitHub Actions checks for manifests, skill frontmatter, internal links, and exact skill and helper-script counts.
 - Added a UI/UX critique note for composition, named review words and token-to-page hierarchy, plus tactile motion restraint. Informed by Taste Skill (MIT), Impeccable (Apache-2.0), Hallmark (MIT), Emil Kowalski skills (MIT) and UI UX Pro Max (MIT); Anthropic skills are a packaging link only.
 - Added a human-voice copy checklist for hooks, narration, captions and post copy, informed by Humanizer (MIT), and a keep-the-helper-small rule informed by Ponytail (MIT).
 - Added a photo-to-blueprint concept note: layered study, promptless move, lasso spot-edit and SVG top view, with guessed dimensions, no mesh export, and visual QA for scan glitches.
 
+- Added cutaway review checks for interactive building showcases: open lids, a readable floor-and-lift frame, phone fog and dock clearance, and a preloader that stays visible until the canvas starts.
 - Added export QA (`qa_export.py`) and a visual-review evidence pack (`review_evidence.py`) for finished reels, plus a single `timing.json` clock for cuts, captions, doodles and effects.
 - Documented a stills-first lighting approval gate, four-angle reference comparison, numeric motion specs, and a deterministic Three.js viewer capture pattern that keeps the model as the source of truth.
 - Added an ordered twelve-pass Three.js lighting and shader checklist for architectural viewers, with core versus situational passes and an inspect-after-each-pass rule.
 - Added an interactive architectural web-showcase playbook (visitor journey, ordered prompts, public playbook with private source) and a UI/UX page note for the same journey.
 - Documented optional CPU-first scripted rendering with Apache-2.0 Prisma beside Blender: GLB stills, JSON finish sweeps and a four-view create/review/challenge loop.
+- Added English mesh-audit helpers and modelling notes adapted from Somiona/OpenVibeModel (MIT): technical checks for non-manifold edges, normals, n-gons, maps and print readiness; hard-surface and CAD guidance; quad topology; live Blender edits; and separate visual versus technical review. Character, costume and example-image material was not included.
+- Added architectural Blender scene notes, short-film render planning, and browser 3D presentation notes, rewritten from public references and credited with their licences.
 
 - Added elapsed-date spacing for line charts and strict CSV validation so extra bar series, missing cells and non-finite numbers are not silently charted.
 

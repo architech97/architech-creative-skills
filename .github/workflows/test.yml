@@ -1,0 +1,39 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bundle, manifests, frontmatter, links and counts
+        run: python3 scripts/check_bundle.py
+      - name: Helper smoke checks
+        run: |
+          python3 -m pip install --quiet numpy pillow python-pptx
+          npm install --no-save --no-package-lock playwright-core
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -x "$CHROME_PATH"
+          python3 evals/run_smoke.py
+          node evals/browser_artifacts.mjs
+          node skills/architech-frontend-build/scripts/design_qa.mjs skills/architech-frontend-build/examples/qa-sample.html --out "$RUNNER_TEMP/design-qa"
+      - name: Export QA tests
+        run: python3 evals/test_export_qa.py
+      - name: Handoff checker tests
+        run: python3 evals/test_handoff.py
+      - name: Chart input tests
+        run: python3 evals/test_chart_inputs.py
+      - name: Render comparison tests
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 evals/test_render_comparison.py
+      - name: Mesh map audit fixtures
+        run: python3 evals/test_mesh_audit.py MapAuditTest
+      - name: README media
+        run: python3 skills/architech-readme-demos/scripts/check_readme_media.py README.md

@@ -21,19 +21,21 @@ Thanks for helping. This pack aims for a few excellent skills rather than many t
    ```
 
 3. Name every script in `SKILL.md` and link every reference file.
-4. Add the skill to `NAMES` in `scripts/check_bundle.py` and to the `skills` list in `.claude-plugin/marketplace.json`.
+4. Add the skill to `NAMES` in `scripts/check_bundle.py`, to the routing list in `AGENTS.md`, and keep the plugin manifests pointed at `./skills/`.
 5. Add two behaviour evals to `evals/evals.json` and, if the skill has a script, a smoke check in `evals/run_smoke.py`.
-6. Update the skill table and counts in the README, and add a line to `CHANGELOG.md`.
+6. Update the pick-a-skill table, the All 14 skills table, helper-script counts and `CHANGELOG.md`. Credit new sources in `SOURCES.md`.
 
 ## Before you open a pull request
 
 ```bash
-python3 scripts/check_bundle.py     # structure, links, manifests, shared-rule copies, no repeated lines
+python3 scripts/check_bundle.py     # structure, links, manifests, counts, shared-rule copies, no repeated lines
 python3 evals/run_smoke.py          # runs the helpers on the bundled examples
+python3 evals/test_handoff.py
+python3 evals/test_chart_inputs.py
 python3 skills/architech-readme-demos/scripts/check_readme_media.py README.md
 ```
 
-All three must pass. Open the pull request as a draft and describe what you tested and what you could not test.
+All of these must pass. Open the pull request as a draft and describe what you tested and what you could not test.
 
 ## Licence
 

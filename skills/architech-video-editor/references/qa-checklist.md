@@ -5,13 +5,15 @@ Run it on the exact export before anything goes for review, and again after ever
 ## Export measurements
 
 ```bash
-python3 scripts/qa_export.py final.mp4                  # reel preset (default)
+python3 scripts/qa_export.py final.mp4 --expect-fps 30 --expect-aspect 9:16  # example delivery spec
 python3 scripts/qa_export.py final.mp4 --preset loop --seam
 python3 scripts/qa_export.py final.mp4 --json
 python3 scripts/qa_export.py final.mp4 --max-freeze 1.5 --max-black 0.25
 ```
 
 The reel preset allows a hold of about 1.25 s and a dark beat of about 0.20 s, so a narrated pause or a short night cut does not false-fail. A stuck picture, a blackout, a missing frame, loudness outside -14 ± 1.0 LUFS, or true peak above -1.0 dBTP still fails. Use `--preset loop` for silent-style loops with a seam check, and `--preset strict` when every hold must be justified by hand.
+
+Supply the actual delivery specification, including the intended duration and frame rate. The reel preset checks upright square-pixel 9:16 by default; use an explicit ratio for other formats. A passing automated check still does not verify audio sync, visual quality or captions.
 
 ## Per clip, before it goes into the cut
 

@@ -19,7 +19,7 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 
 ## Workflow
 
-1. **Brief.** Audience, one takeaway, platform, aspect ratio, length, look, voice, and any reference reel (break it down shot by shot first and mark guesses as unconfirmed). Keep a claim table: every factual line with its source and the date checked. Inventory footage, drawings, model revisions and asset rights; if evidence is missing, deliver a capture plan or narrow the claim.
+1. **Brief.** Audience, one takeaway, platform, aspect ratio, length, look, voice, and any reference reel (break it down shot by shot first and mark guesses as unconfirmed). Keep a claim table: every factual line with its source and the date checked. Inventory footage, drawings, model revisions and asset rights; if evidence is missing, deliver a capture plan or narrow the claim. Confirm missing timing, look or footage through the house brief lock.
 2. **Script.** Pick the structure and length from [script-and-formats.md](references/script-and-formats.md). Pitch three hook pairs (result, concrete problem, a question-raising action) and choose the one the footage can pay off within 1-2 seconds. Clean the draft with [human-voice-copy.md](references/human-voice-copy.md) before the voice is locked. One idea per video; end on one call to action or none.
 3. **Voiceover.** Record or generate with the approved voice, line by line; keep rejected takes until the cut is approved. Joins, pauses and the voice chain are in [audio-and-sound.md](references/audio-and-sound.md). Run `scripts/words_qa.py` for word timestamps.
 4. **Shot plan and generation**, only if clips are needed. Time a shot list to the word timestamps with source, line, environment and outfit. Prompts, the scale check and per-clip QA are in [generation-prompts.md](references/generation-prompts.md).
@@ -27,7 +27,7 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 6. **Captions and doodles.** Captions follow [captions.md](references/captions.md) (`scripts/captions_ass.py`); doodles follow [doodle-style-guide.md](references/doodle-style-guide.md) (`scripts/doodle_overlay.py`). At most one or two graphic elements besides captions. Optional animated graphics (Lottie doodles, self-drawing strokes timed to word timestamps, Manim explainer beats) are in [animation-extensions.md](references/animation-extensions.md).
 7. **Speech hygiene.** Run `scripts/words_qa.py` on the finished audio, listen to every flagged repeat and script difference, trim the real ones, and re-run.
 8. **Sound.** Music bed, effects and loudness per audio-and-sound.md (`scripts/loudnorm_2pass.sh`, `scripts/loudness_check.sh`).
-9. **QA.** Watch the whole export at 1.0×, once muted and once with sound, then run `scripts/qa_export.py` and work through [qa-checklist.md](references/qa-checklist.md). Build the reviewer pack with `scripts/review_evidence.py` and fill the numbered-fix table in [visual-review.md](references/visual-review.md). A contact sheet (`scripts/contact_sheet.sh`) is still useful for a denser time sample.
+9. **QA.** Watch the whole export at 1.0×, once muted and once with sound, then run `scripts/qa_export.py` and work through [qa-checklist.md](references/qa-checklist.md). Build the reviewer pack with `scripts/review_evidence.py` and fill the numbered-fix table in [visual-review.md](references/visual-review.md). A contact sheet (`scripts/contact_sheet.sh`) is still useful for a denser time sample. Record exact timecodes and durations for pacing or grade changes before recutting.
 10. **Deliver.** Master and review copy with `scripts/export_delivery.sh`; recipes in [ffmpeg-recipes.md](references/ffmpeg-recipes.md). Thumbnails and post copy follow [thumbnails-and-post-copy.md](references/thumbnails-and-post-copy.md) and the human-voice pass. For supplied references, matched model-to-render films or lag triage, use [reference and breakdown](references/reference-and-breakdown.md). Libraries worth studying are in [reference-libraries.md](references/reference-libraries.md).
 
 ## Scripts
@@ -40,7 +40,7 @@ All need ffmpeg and ffprobe; the Python ones need Python 3.9+ and, except `qa_ex
 | `captions_ass.py` | Kinetic ASS captions from `words.json`, active word in the accent, house looks via `--look`, optional `--band` |
 | `doodle_overlay.py` | White-pen doodle overlay (ProRes 4444 with alpha) from a JSON spec, with an optional preview (needs numpy) |
 | `contact_sheet.sh` | Time-stamped contact sheets for visual QA |
-| `qa_export.py` | Measures a finished MP4: frame count, longest freeze, black runs, LUFS and true peak, with PASS/FAIL and numbers (needs numpy) |
+| `qa_export.py` | Measures a finished MP4: actual FPS, target aspect, frame count, longest freeze, black runs, LUFS and true peak, with PASS/FAIL and numbers (needs numpy) |
 | `review_evidence.py` | Contact sheet, 160 px greyscale squint strip, corner and safe-zone stills, optional loop-seam and model-outline overlays, plus a numbered-fix review table |
 | `loudness_check.sh` | EBU R128 loudness and true-peak report |
 | `loudnorm_2pass.sh` | Two-pass normalisation to -14 LUFS, picture untouched |
