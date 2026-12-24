@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/architech97/architech-creative-skills/actions/workflows/test.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/architech97/architech-creative-skills/test.yml?branch=main&amp;label=tests"></a>
   <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
-  <img alt="39 helper scripts" src="https://img.shields.io/badge/helper%20scripts-39-2a2420">
+  <img alt="40 helper scripts" src="https://img.shields.io/badge/helper%20scripts-40-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills spec" src="https://img.shields.io/badge/Agent%20Skills-spec-795333"></a>
   <a href="https://github.com/architech97/architech-creative-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/architech97/architech-creative-skills?label=stars"></a>
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
@@ -94,6 +94,11 @@ One router and thirteen specialists. Each folder installs on its own.
 | Decide whether to use an external tool | [Tool preflight](skills/architech-creative/references/tool-preflight.md): check where inputs go, rights, compatibility and cost before running it. |
 | Plan a Blender still or a short architectural film | [Architectural scenes](skills/architech-2d-3d-render/references/architectural-blender-scenes.md) and [cinematic render planning](skills/architech-3d-animation/references/cinematic-render-planning.md): greybox camera and sun first, then full-size review. |
 
+| Create an edit that reflects approved examples | [Measured editing profile](skills/architech-video-editor/references/measured-edit-style.md): measure manually annotated cut/pacing/caption observations separately by format. |
+| Build an editable model from a plan and produce matched shots | [Plan to model](skills/architech-2d-3d-render/references/plan-to-editable-model.md): dimensional ledger, native file validation and source-matched camera handoff. |
+
+The [production reference guide](docs/production-reference-guide.md) maps eight curated reference themes to original workflows and a synthetic residential example.
+
 The [extended reference library](docs/extended-reference-library.md) explains what informed these methods and what remains optional. No new runtime dependencies were added.
 
 ## All skills
@@ -158,7 +163,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>39</b> helper scripts &nbsp;·&nbsp; <b>80</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>46</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>40</b> helper scripts &nbsp;·&nbsp; <b>82</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>53</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -197,7 +202,7 @@ Show a real workflow without bloating the README.
 Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
-<summary><b>Inside 2D/3D Render</b>: 13 references, 7 scripts</summary>
+<summary><b>Inside 2D/3D Render</b>: 14 references, 7 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -217,7 +222,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </details>
 
 <details>
-<summary><b>Inside Video Editor</b>: 16 references, 14 scripts</summary>
+<summary><b>Inside Video Editor</b>: 17 references, 15 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -635,11 +640,11 @@ architech-creative-skills/
 ├── shared/architech-house.md          rules every skill shares (copied into each skill)
 ├── skills/                            14 self-contained skills
 │   ├── architech-creative/             4 references, 1 script
-│   ├── architech-video-editor/         16 references, 14 scripts
+│   ├── architech-video-editor/         17 references, 15 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   3 references, 1 script
 │   ├── architech-3d-animation/         7 references, 2 scripts
-│   ├── architech-2d-3d-render/         13 references, 7 scripts
+│   ├── architech-2d-3d-render/         14 references, 7 scripts
 │   ├── architech-shot-direction/       3 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
@@ -700,7 +705,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 46 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 53 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 

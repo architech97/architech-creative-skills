@@ -33,3 +33,7 @@ Each beat is one build. Times are typical at 30 fps; fit them to the narration.
 - Labels in the house sans, figures in a mono face, units always shown ("4.20 m", "15.1 m²").
 - Ease with `smooth` for builds; `linear` only for steady rotation or a counter.
 - Leave the bottom fifth and top eighth of a vertical frame empty for captions and platform buttons.
+
+## Teach, then test the idea
+
+Give the learner a simple visual question before showing the transformation. Reveal a real example in two or three causal steps: an annotated plan, a correctly located section, then a visible consequence. End with one recall question and its answer in the notes; use the exact source values. A labelled mechanism, assembly or process animation is pedagogical only unless engineering dependencies and construction order were verified.

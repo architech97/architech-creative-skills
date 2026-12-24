@@ -28,6 +28,7 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | A Blender mesh for render, interchange or print | Manifold, normals, n-gons, maps, print walls | [Mesh audit](references/mesh-audit.md) |
 | A fixture, stair, mullion or shop fitting | Booleans, bevels, assembly gaps, optional CAD | [Hard-surface and CAD](references/hardsurface-and-cad.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
+| A dimensioned floor plan or rough plan image | An editable model and matched visualisation | [Plan to editable model](references/plan-to-editable-model.md); unresolved dimensions stay concept-only |
 | One interior photograph | A layered plan-like study, a redesigned still, an SVG top view | [Photo to blueprint concept](references/photo-to-blueprint-concept.md); never a working drawing |
 
 ## 3. Lock the source

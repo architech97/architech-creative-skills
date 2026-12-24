@@ -64,3 +64,7 @@ One continuous camera: approach, rise to the main feature, enter, move to the he
 ## End card
 
 After the last word, about 1.5 s or less: logo or title, one line, one pointer, the honesty label in small type when it applies. Optionally loop the ending back to the opening frame.
+
+## Audience evidence before scripting
+
+For a public educational or launch video, document one recent audience question or credible engagement signal with source and date. Compare post metrics within the same platform, format and similar elapsed time; when using a channel's median, state the sample and exclude unavailable values rather than converting them to zero. Tie the opening to the demonstrated payoff. Draft alternate hooks and cover copy, then judge them against the actual script and evidence. Keep publication commitments separate from the content plan.

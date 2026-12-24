@@ -4,6 +4,8 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added measured editing-profile annotations and a dependency-free calculator, floor-plan-to-native-model guidance, audience evidence, art-direction comparison, diagram teaching checks and traceable agent handoffs. Added five automated unit cases and seven behavior fixtures; the research links are optional.
+
 - Hardened export QA to measure actual FPS, enforce the expected upright square-pixel aspect, detect partial decoding failures, and test mismatches with synthetic MP4 fixtures.
 
 - Added hybrid live geometry and fixed-panorama viewer guidance, source-linked destinations and fallback checks. Consolidated Prisma pilot commands into the CPU rendering reference.
