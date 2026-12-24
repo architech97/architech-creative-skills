@@ -1,0 +1,12 @@
+{
+  "note": "Synthetic example; not observed video or a target style.",
+  "clips": [
+    {"id": "sample-film-A", "format": "architecture-film", "status": "approved", "duration_s": 6, "fps": 30,
+     "beats": [{"start_s": 0, "end_s": 2, "caption_words": 3, "motion": "orbit"}, {"start_s": 2, "end_s": 6, "caption_words": null, "motion": "push"}]},
+    {"id": "sample-film-B", "format": "architecture-film", "status": "approved", "duration_s": 4, "fps": 30,
+     "beats": [{"start_s": 0, "end_s": 1, "caption_words": 0, "motion": "cut"}, {"start_s": 1, "end_s": 4, "caption_words": 5, "motion": "push"}]},
+    {"id": "sample-demo-A", "format": "product-demo", "status": "approved", "duration_s": 3, "fps": 30,
+     "beats": [{"start_s": 0, "end_s": 3, "caption_words": 4, "motion": "static"}]},
+    {"id": "sample-rejection", "format": "architecture-film", "status": "rejected"}
+  ]
+}

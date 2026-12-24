@@ -40,3 +40,7 @@ Searchable design data, critique vocabulary, tactile motion and automated anti-g
 Human-voice copy cleanup is informed by [Humanizer](https://github.com/blader/humanizer) (MIT). The keep-the-helper-small rule is informed by [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT). The [Anthropic skills](https://github.com/anthropics/skills) repository root is a packaging link only.
 
 No private files, client work, personal paths, credentials or third-party skill folders are included.
+
+## Curated production methods
+
+[Maverick AI public resources](https://mavgpt.ai/resources) informed the [production reference guide](docs/production-reference-guide.md) and original scenario guidance for motion, editable models, style observation, alternative art direction, instructional visuals and scoped work orders. The linked guide catalogue and third-party products are references only; no prompt collections, installers, footage or upstream source code are redistributed.

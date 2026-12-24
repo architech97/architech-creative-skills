@@ -20,3 +20,7 @@ The blockout is the camera. Style, time of day and materials belong in the promp
 ## Hand-off
 
 Send the blockout, the photoreal clip, the prompt, the provider settings, and whether the clip is a design film or labelled Concept or Illustrative. Record geometry as Pass or Fail against the blockout.
+
+## Map-led shot planning
+
+A flight path drawn on an authorised map is a visual hint to a generative model, not a frame-accurate trajectory. Draw the intended traversal and its direction, pick verified start/end landmarks, and record which geometry must be visible. Use deterministic camera positions for a factual location sequence. A synthetic pass with invented geography, implausible banking or discontinuous landmarks is illustrative at best; it cannot replace model-based movement.

@@ -36,3 +36,5 @@ Add two evals for every new skill (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
 - With Playwright Core and Chromium available, run `CHROME_PATH=/path/to/chromium node evals/browser_artifacts.mjs`. An optional output directory saves screenshots and a print PDF. It verifies both examples at two widths, a keyboard path, print visibility and no-script fallbacks with networking disabled. This is not a device or assistive technology matrix.
 - Run `python3 evals/test_render_comparison.py` to exercise unequal and equal crop ratios and guard against stale overlays (Pillow required).
 - Run `python3 evals/test_mesh_audit.py` for the PNG map checks and the optional Blender mesh audits.
+
+Run `python3 evals/test_edit_style.py` for the manual annotation summarizer, including format separation, missing caption values, invalid ranges and exclusion of rejected clips.

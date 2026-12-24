@@ -27,3 +27,7 @@ Export the actual PDF, check every page for clipping, missing fonts, bad breaks,
 For a deck, compare speaker and handout versions. Open the exact editable file and test a text edit and the important reveals; an image-only slide can look correct while losing editability. For a chart, use consistent measures, time windows and scales across comparisons or label the difference; distinguish missing values from zero. Provide the key finding in words and a readable data alternative when viewers need the actual values.
 
 When a source revision changes, find the affected derivatives by their recorded source IDs and rerun only their required checks. If the supplied export already has Content Credentials, check preservation when supported. Do not treat an integrity hash or a valid signature as proof of accuracy, rights or release permission.
+
+## Reviewable agent-to-agent work
+
+Use a concise work order with the audience, expected artifact, authorised source revision, exclusions and explicit acceptance checks. Each producer records version, inputs, decisions, open risks and result location. At review, separate the producer's claims from observed evidence; ask for the smallest corrective change and the affected test. A handoff is complete only when the recipient can open the exact version; publishing, external account actions and new costs require the owner's explicit authorization. Preserve the previous accepted version for comparison.

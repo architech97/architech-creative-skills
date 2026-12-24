@@ -59,3 +59,7 @@ When a catalogue of styles or palettes is available, use it to compare options a
 ## What stays optional
 
 Browser evidence, crop studies and a scored critique are methods. They are not a reason to add a CLI, a hook, a remote design service or a component library. Keep the project's stack. Ask before any install, upload or paid generation.
+
+## Compare alternative art directions
+
+For a requested redesign, use two or three low-cost style frames with the same heading, real asset and content order. Change a deliberate axis such as editorial density or image framing, not the product's identity. Ask the reviewer to compare readability, trust, distinctiveness and the primary action; document the selected option and its reason. For a locked design contract, only vary what that contract permits. Build one selected direction, then replay actual states and reduced-motion behavior.

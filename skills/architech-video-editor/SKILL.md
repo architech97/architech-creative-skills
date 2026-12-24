@@ -30,12 +30,15 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 9. **QA.** Watch the whole export at 1.0×, once muted and once with sound, then run `scripts/qa_export.py` and work through [qa-checklist.md](references/qa-checklist.md). Build the reviewer pack with `scripts/review_evidence.py` and fill the numbered-fix table in [visual-review.md](references/visual-review.md). A contact sheet (`scripts/contact_sheet.sh`) is still useful for a denser time sample. Record exact timecodes and durations for pacing or grade changes before recutting.
 10. **Deliver.** Master and review copy with `scripts/export_delivery.sh`; recipes in [ffmpeg-recipes.md](references/ffmpeg-recipes.md). Thumbnails and post copy follow [thumbnails-and-post-copy.md](references/thumbnails-and-post-copy.md) and the human-voice pass. For supplied references, matched model-to-render films or lag triage, use [reference and breakdown](references/reference-and-breakdown.md). Libraries worth studying are in [reference-libraries.md](references/reference-libraries.md).
 
+For a repeatable creator-specific style, use [measured editing style](references/measured-edit-style.md) before planning the first cut.
+
 ## Scripts
 
 All need ffmpeg and ffprobe; the Python ones need Python 3.9+ and, except `qa_export.py`, Pillow. `qa_export.py` needs numpy. They write only to the output paths you give them.
 
 | Script | Does |
 |---|---|
+| `measure_edit_style.py` | Summarizes approved manual cut/caption annotations by format; requires no media or external dependency |
 | `words_qa.py` | Word timestamps aligned to the locked script; flags repeats, stutters, long pauses and script differences (needs numpy and faster-whisper, which downloads a speech model on first run) |
 | `captions_ass.py` | Kinetic ASS captions from `words.json`, active word in the accent, house looks via `--look`, optional `--band` |
 | `doodle_overlay.py` | White-pen doodle overlay (ProRes 4444 with alpha) from a JSON spec, with an optional preview (needs numpy) |

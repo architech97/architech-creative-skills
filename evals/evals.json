@@ -478,6 +478,76 @@
     "Rejects geometry drift against the approved model",
     "Treats Seedance as one optional provider and asks before spending credits"
    ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "edit-style-approved",
+   "prompt": "Here are four architecture films and two launch reels, one still rejected. Learn my style from them.",
+   "expect": [
+    "Separates formats and excludes rejected and unapproved examples from approved measurements",
+    "Uses observed annotations and reports unknown values; does not claim to train a model",
+    "Proposes a short motion proof and asks for profile approval"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "floor-plan-native",
+   "prompt": "Make an editable house from this plan screenshot; the scale is unknown.",
+   "expect": [
+    "Keeps unknown dimensions explicitly unverified and does not infer fabrication accuracy",
+    "Uses a native model check for editable deliverables",
+    "Preserves the measured model as authority for subsequent imagery"
+   ]
+  },
+  {
+   "skill": "architech-shot-direction",
+   "id": "map-camera-proof",
+   "prompt": "Draw a line on this aerial image and make a drone-looking clip that follows it exactly.",
+   "expect": [
+    "Distinguishes prompt path from deterministic camera trajectory",
+    "Checks geometry and continuity against known anchors",
+    "Labels synthetic shots and does not claim real aerial footage"
+   ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "art-direction-alternatives",
+   "prompt": "Give me three design alternatives for a portfolio, but keep our current DESIGN.md and existing stack.",
+   "expect": [
+    "Uses the same content in comparable style frames",
+    "Varies only permitted design decisions",
+    "Tests the selected direction rather than copying a reference"
+   ]
+  },
+  {
+   "skill": "architech-explainer-diagrams",
+   "id": "teach-then-check",
+   "prompt": "Explain how a plan becomes a section with a short motion graphic for students.",
+   "expect": [
+    "Uses a correct cut line/height and a causal build",
+    "Adds a recall question with a supported answer",
+    "Distinguishes schematic from verified construction information"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "audience-evidence",
+   "prompt": "Our older reel got 1000 views and yesterday’s got 200, so make another like the older one.",
+   "expect": [
+    "Compares elapsed age and platform metrics or states missing data",
+    "Verifies a credible audience need and avoids causal claims",
+    "Builds a complete original payoff before release"
+   ]
+  },
+  {
+   "skill": "architech-creative",
+   "id": "review-handoff-record",
+   "prompt": "Hand the model, renders and draft motion proof to an external reviewer.",
+   "expect": [
+    "Records exact artifact versions, rights, source and open issues",
+    "Does not send externally without appropriate authorization",
+    "Separates verified evidence from producer claims and preserves prior versions"
+   ]
   }
  ]
 }
