@@ -53,3 +53,7 @@ All need ffmpeg and ffprobe; the Python ones need Python 3.9+ and, except `qa_ex
 | `remotion/DrawOnStroke.tsx` | Self-drawing SVG strokes and dotted lines driven by `useCurrentFrame()`, started from word timestamps (needs Remotion and React) |
 | `manim_explainer.py` | Manim Community template scenes for vertical explainer beats with a transparent background (needs Manim in a venv) |
 | `make_demo_gif.mjs` | Small README demo GIF with gifenc and one shared palette (needs Node, gifenc and pngjs; ffmpeg fallback in animation-extensions.md) |
+
+## Optional workflow
+
+For projects that combine separately produced picture, voice and music, follow [multimodal assembly](references/multimodal-assembly.md).

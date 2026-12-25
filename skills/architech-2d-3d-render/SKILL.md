@@ -71,3 +71,7 @@ For a walkthrough, document path, eye height, speed, frame rate and duration, an
 | `check_hardsurface.py` | Read-only hard-surface and assembly audit: scale, buried faces, curved n-gons, optional clearance rules |
 | `check_print_mesh.py` | Read-only print audit: millimetre scale, watertight shells, wall thickness, overhangs |
 | `check_maps.py` | Pure-Python PNG, tangent-normal and Nyquist check for exported maps |
+
+## Optional workflow
+
+For an AI-enhanced still, use [generated-image discipline](references/generated-image-discipline.md) for targeted edits, source locks and finishing.

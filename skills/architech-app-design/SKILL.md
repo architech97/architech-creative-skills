@@ -32,3 +32,7 @@ An app is a set of jobs done with one thumb. Design the flow before the screens 
 | Script | What it does |
 |---|---|
 | `scripts/screen_spec_check.py` | Lints a JSON screen spec: touch target and text sizes per platform, contrast of text pairs, more than one primary action, and missing loading, empty, error or offline states |
+
+## Optional workflow
+
+For a prompt-only brief, derive [a checkable screen spec](references/prompt-to-screen.md) before drawing.
