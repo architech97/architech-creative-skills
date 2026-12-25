@@ -36,8 +36,11 @@ def ease(t, kind, ramp=0.2):
 
 
 def vec(s, n):
-    v = [float(x) for x in s.split(",")]
-    if len(v) != n:
+    try:
+        v = [float(x) for x in s.split(",")]
+    except ValueError:
+        raise SystemExit(f"expected numeric coordinates, got {s!r}")
+    if len(v) != n or not all(math.isfinite(x) for x in v):
         raise SystemExit(f"expected {n} comma-separated numbers, got {s!r}")
     return v
 
@@ -46,8 +49,11 @@ def lerp(a, b, t):
     return [x + (y - x) * t for x, y in zip(a, b)]
 
 
-def frames_for(seconds, fps):
-    return max(2, int(round(seconds * fps)) + 1)
+def frames_for(seconds, fps, ceiling=False):
+    count = seconds * fps
+    if not math.isfinite(count) or count > 1_000_000:
+        raise SystemExit("camera path exceeds one million frame intervals; split the shot")
+    return max(2, (math.ceil(count) if ceiling else round(count)) + 1)
 
 
 def orbit(a):
@@ -66,9 +72,11 @@ def walk(a):
         raise SystemExit("walk needs at least two points")
     seg = [math.dist(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
     total = sum(seg)
-    cruise_share = 0.8 if a.ease == "ramp" else (2 / 3 if a.ease in ("smoothstep", "sine") else 1.0)
+    if not math.isfinite(total) or total <= 0 or any(length == 0 for length in seg):
+        raise SystemExit("walk points must form nonzero finite segments")
+    cruise_share = {"ramp": 0.8, "smoothstep": 2 / 3, "sine": 2 / math.pi, "linear": 1.0}[a.ease]
     seconds = a.seconds or total / (a.speed * cruise_share)
-    n = frames_for(seconds, a.fps)
+    n = frames_for(seconds, a.fps, ceiling=not a.seconds)
 
     def at(d):
         d = min(max(d, 0.0), total)
@@ -103,16 +111,18 @@ def dolly(a):
     return [(lerp(s, e, ease(i / (n - 1), a.ease)), tgt) for i in range(n)]
 
 
-def heading(p, t):
-    return math.degrees(math.atan2(t[1] - p[1], t[0] - p[0]))
-
-
 def comfort(keys, fps):
     vmax = rmax = 0.0
     for (p0, t0), (p1, t1) in zip(keys, keys[1:]):
         vmax = max(vmax, math.dist(p0, p1) * fps)
-        dh = (heading(p1, t1) - heading(p0, t0) + 180) % 360 - 180
-        rmax = max(rmax, abs(dh) * fps)
+        d0 = [t - p for p, t in zip(p0, t0)]
+        d1 = [t - p for p, t in zip(p1, t1)]
+        length0, length1 = math.hypot(*d0), math.hypot(*d1)
+        if not length0 or not length1:
+            raise ValueError("coincident camera and target")
+        cosine = sum((u/length0)*(v/length1) for u,v in zip(d0,d1))
+        angular_step = math.degrees(math.acos(max(-1.0, min(1.0, cosine))))
+        rmax = max(rmax, angular_step * fps)
     return vmax, rmax
 
 
@@ -188,13 +198,30 @@ def main():
     d.add_argument("--seconds", type=float, default=4.0)
     a = ap.parse_args()
 
+    for name, value in vars(a).items():
+        if isinstance(value, (int, float)) and not math.isfinite(value):
+            ap.error(f"{name} must be finite")
+    if a.fps <= 0 or a.lens <= 0:
+        ap.error("fps and lens must be positive")
+    if a.move == "walk":
+        if a.seconds < 0 or a.speed <= 0 or a.look_ahead <= 0:
+            ap.error("walk needs nonnegative duration and positive speed/look-ahead")
+    elif a.seconds <= 0:
+        ap.error("duration must be positive")
+    if a.move == "orbit" and a.radius <= 0:
+        ap.error("orbit radius must be positive")
+
     keys = {"orbit": orbit, "walk": walk, "crane": crane, "dolly": dolly}[a.move](a)
     data = {"move": a.move, "fps": a.fps, "units": "m", "up": "z",
             "frames": [{"frame": i + 1, "position": [round(v, 4) for v in p],
                         "target": [round(v, 4) for v in t], "lens": a.lens} for i, (p, t) in enumerate(keys)]}
+    if any(not all(math.isfinite(v) for v in p + t) or math.dist(p, t) < 1e-9
+           for p, t in keys) or any(f["position"] == f["target"] for f in data["frames"]):
+        ap.error("camera path has a non-finite position or coincident camera and target")
+    # Report speeds on the coordinates actually delivered, including output rounding.
+    vmax, rmax = comfort([(f["position"], f["target"]) for f in data["frames"]], a.fps)
     with open(a.out, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=1)
-    vmax, rmax = comfort(keys, a.fps)
+        json.dump(data, f, indent=1, allow_nan=False)
     print(f"{a.move}: {len(keys)} frames at {a.fps} fps ({(len(keys) - 1) / a.fps:.1f} s); "
           f"peak speed {vmax:.2f} m/s; peak rotation {rmax:.1f} deg/s")
     if rmax > 20:
