@@ -51,6 +51,7 @@ def main():
         ("camera path", [py, os.path.join(SK, "architech-3d-animation", "scripts", "camera_path.py"), "orbit", "--target", "0,0,1",
                          "--radius", "12", "--height", "6", "--degrees", "60", "--out", os.path.join(out, "orbit.json"),
                          "--svg", os.path.join(out, "orbit.svg")], 0, "peak rotation", None),
+        ("structured design token regressions", [py, os.path.join(ROOT, "evals", "test_design_md.py")], 0, "OK", None),
         ("motion input regressions", [py, os.path.join(ROOT, "evals", "test_motion_inputs.py")], 0, "OK", None),
         ("edit style fixtures", [py, os.path.join(ROOT, "evals", "test_edit_style.py")], 0, "OK", None),
         ("export QA fixtures", [py, os.path.join(ROOT, "evals", "test_export_qa.py")], 0, "OK", None),

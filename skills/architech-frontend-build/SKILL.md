@@ -32,3 +32,7 @@ The design is the spec, the tokens are the contract, and the browser is the judg
 |---|---|
 | `scripts/design_qa.mjs` | Opens the page or HTML slide headless at 375 and 1280 px, saves full-page screenshots, and reports contrast failures, small targets, sideways overflow, placeholder text, too many type sizes, long lines and generic-look tells (purple gradients, emoji headings, card walls, stock phrases); exits 1 on failure |
 | `scripts/tokens_to_css.py` | Design tokens (JSON) to CSS custom properties with light and dark themes and an optional Tailwind theme block; checks contrast of declared text pairs and exits non-zero on failure |
+
+## Optional workflow
+
+Use [slices and browser proof](references/slice-and-verify.md) for staged implementation of real user paths.

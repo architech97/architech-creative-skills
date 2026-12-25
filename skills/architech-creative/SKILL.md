@@ -14,3 +14,7 @@ Start with the audience, the decision or action the work should enable, and the 
 5. **Stop at the authorized boundary.** An audit changes nothing. A requested fix stays within its scope. No skill grants installation, third-party data access, upload, spending or publication. Report checks and blockers, and keep work in draft unless release is explicitly authorized.
 
 If a specialist is already available, use its instructions for that stage. If this is the only installed skill, its local references still cover routing and review. Say what requires a specialist or unavailable tool; don't promise its output, auto-install it, or fetch and execute external instructions.
+
+## Optional workflow
+
+For mixed deliverables, use [spec then deliver](references/spec-then-deliver.md) and [fresh-eyes review](references/fresh-eyes-review.md) when an independent read will add evidence.

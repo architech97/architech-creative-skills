@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/hero-demo.svg" width="100%" alt="Animated loop: the ArchiTECH Creative Skills title, then real outputs made by the pack's own scripts (a line chart, two generated slides, two camera-path plans and word-timed motion frames), then a grid of the 14 skills and the one-line install command.">
+  <img src="assets/readme/studio-hero.svg" width="100%" alt="ArchiTECH Creative Skills: 14 skills, 41 helpers and 91 references. Illustrative architectural axonometric drawing in charcoal and brass.">
 </p>
 
 <h1 align="center">ArchiTECH Creative Skills</h1>
 
-<p align="center"><b>One open pack of design skills for AI agents: video, motion, 3D, rendering, graphics, charts, slides, UI, apps and frontend.</b><br>The pack includes tested helpers and worked examples, with checks tailored to each job.</p>
+<p align="center"><b>One open pack of design skills for AI agents: video, motion, 3D, rendering, graphics, charts, slides, UI, apps and frontend.</b><br>The pack includes tested helpers and worked examples, with checks tailored to each job. See the [PR reconciliation](docs/pr-reconciliation-2026-12-25.md) for the latest integration review.</p>
 
 <p align="center">
   <a href="https://github.com/architech97/architech-creative-skills/actions/workflows/test.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/architech97/architech-creative-skills/test.yml?branch=main&amp;label=tests"></a>
   <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
-  <img alt="40 helper scripts" src="https://img.shields.io/badge/helper%20scripts-40-2a2420">
+  <img alt="41 helper scripts" src="https://img.shields.io/badge/helper%20scripts-41-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills spec" src="https://img.shields.io/badge/Agent%20Skills-spec-795333"></a>
   <a href="https://github.com/architech97/architech-creative-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/architech97/architech-creative-skills?label=stars"></a>
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
@@ -37,6 +37,8 @@ npx skills add architech97/architech-creative-skills
 </p>
 
 ## Pick a skill
+
+<p align="center"><img src="assets/readme/skill-atlas.svg" width="100%" alt="Skill atlas: one router and thirteen specialists across architecture, film, digital experiences and visual communication."></p>
 
 | You want to… | Use this skill |
 | --- | --- |
@@ -77,6 +79,8 @@ One router and thirteen specialists. Each folder installs on its own.
 | [architech-readme-demos](skills/architech-readme-demos/SKILL.md) | Make small, labelled demo media for a repository or docs page. |
 
 ## What's new
+
+New optional workflows: [structured design tokens](skills/architech-ui-ux-design/references/design-md-tokens.md), [fresh-eyes review](skills/architech-creative/references/fresh-eyes-review.md), [clip modes](skills/architech-shot-direction/references/clip-modes.md), and [provider preflight](skills/architech-creative/references/tool-preflight.md).
 
 Motion helpers now reject malformed shot specs and impossible camera inputs before generating output; they also calculate look-direction changes in 3D and preserve per-beat light cues.
 
@@ -167,7 +171,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>40</b> helper scripts &nbsp;·&nbsp; <b>82</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>53</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>41</b> helper scripts &nbsp;·&nbsp; <b>91</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>69</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
@@ -186,17 +190,17 @@ Show a real workflow without bloating the README.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="skills/architech-2d-3d-render/SKILL.md"><img src="assets/card-render.svg" width="100%" alt="2D/3D Render card: a white massing model draws in and takes on stone and glass."></a>
+      <a href="skills/architech-2d-3d-render/SKILL.md"><img src="assets/readme/practice-render.svg" width="100%" alt="Illustrative architectural massing diagram for the 2D/3D Render skill."></a>
       <p><b>2D/3D Render</b><br>Faithful photoreal and presentation renders, rendered plans, sections, axonometric and exploded views, boards, and a free Blender pipeline. 67 prompt templates, a source-versus-render checklist and a comparison script.</p>
       <p><a href="skills/architech-2d-3d-render/SKILL.md">Open the skill →</a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="skills/architech-video-editor/SKILL.md"><img src="assets/card-video.svg" width="100%" alt="Video Editor card: a phone frame plays a reel with a progress line, a white pen circle and captions lighting up word by word."></a>
+      <a href="skills/architech-video-editor/SKILL.md"><img src="assets/readme/practice-video.svg" width="100%" alt="Illustrative video frame and editing timeline for the Video Editor skill."></a>
       <p><b>Video Editor</b><br>Narrated reels, Shorts, explainers and walkthroughs cut to the words: speech QA, kinetic captions, white-pen doodles, three house looks, sound at -14 LUFS, export measurements and delivery copies, with tested helpers.</p>
       <p><a href="skills/architech-video-editor/SKILL.md">Open the skill →</a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="skills/architech-ui-ux-design/SKILL.md"><img src="assets/card-ui.svg" width="100%" alt="UI/UX Design card: a page wireframe fills in while a brass underline moves between navigation links."></a>
+      <a href="skills/architech-ui-ux-design/SKILL.md"><img src="assets/readme/practice-ui.svg" width="100%" alt="Illustrative editorial website layout for the UI/UX Design skill."></a>
       <p><b>UI/UX Design</b><br>Sites, portfolios, product pages and apps that look designed on purpose: a locked DESIGN.md, an audit-first review with nine craft passes, page playbooks, motion, accessibility and a draft-PR workflow.</p>
       <p><a href="skills/architech-ui-ux-design/SKILL.md">Open the skill →</a></p>
     </td>
@@ -206,7 +210,7 @@ Show a real workflow without bloating the README.
 Rules every skill shares (consent, truth and labelling, voice, colour and type, the verification record, human scale) are written once in [shared/architech-house.md](shared/architech-house.md) and copied into each skill's `references/` folder by `scripts/sync_shared.py`, so every skill installs on its own. Each skill folder also has a README with its requirements and example prompts.
 
 <details>
-<summary><b>Inside 2D/3D Render</b>: 14 references, 7 scripts</summary>
+<summary><b>Inside 2D/3D Render</b>: 15 references, 7 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -226,7 +230,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </details>
 
 <details>
-<summary><b>Inside Video Editor</b>: 17 references, 15 scripts</summary>
+<summary><b>Inside Video Editor</b>: 18 references, 15 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -250,7 +254,7 @@ Rules every skill shares (consent, truth and labelling, voice, colour and type, 
 </details>
 
 <details>
-<summary><b>Inside UI/UX Design</b>: 12 references</summary>
+<summary><b>Inside UI/UX Design</b>: 14 references, 1 script</summary>
 <br>
 
 | File | What it gives the agent |
@@ -367,7 +371,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 </details>
 
 <details>
-<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 8 references, 4 scripts</summary>
+<summary><b>Inside Explainer Diagrams, Shot Direction and README Demos</b>: 9 references, 4 scripts</summary>
 <br>
 
 | File | What it gives the agent |
@@ -401,7 +405,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 
 ## Gallery
 
-Every image below was made by the pack's own scripts from the sample data in each skill's `examples/` folder. Sample data is illustrative.
+The charts, slides, camera paths and explainer below come from the bundled sample workflows. Sample data is illustrative; the editorial cover is an original schematic graphic.
 
 <table>
   <tr>
@@ -414,7 +418,7 @@ Every image below was made by the pack's own scripts from the sample data in eac
   </tr>
   <tr>
     <td valign="top"><img src="assets/gallery/explainer-frame.svg" width="40%" alt="Vertical explainer frame: a room outline with 4.20 m and 3.60 m dimensions and the computed area 15.1 square metres in brass, labelled schematic."><br><sub><b>Explainer Diagrams.</b> Manim beat with the area computed in the scene</sub></td>
-    <td valign="top"><img src="assets/hero-demo.svg" width="100%" alt="The animated overview loop from the top of this page."><br><sub><b>README Demos.</b> This page's hero: animated SVG built from the renders above</sub></td>
+    <td valign="top"><img src="assets/readme/studio-hero.svg" width="100%" alt="Original illustrated architectural cover, with a brass outline reveal."><br><sub><b>README Demos.</b> Original schematic cover for this repository; illustrative, not a generated project render.</sub></td>
   </tr>
 </table>
 
@@ -424,7 +428,7 @@ Use [UI/UX Design](skills/architech-ui-ux-design/SKILL.md) to diagnose presentat
 
 ## How they work together
 
-<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="From source to final. Render, edit and design with evidence at every hand-off. Render, Edit, Design."></p>
+<p align="center"><img src="assets/readme/production-method.svg" width="100%" alt="Production method: lock the source, create the work, verify the actual result and review with the owner."></p>
 
 <details>
 <summary>Original Render → Video → Site diagram</summary>
@@ -643,19 +647,19 @@ architech-creative-skills/
 ├── SOURCES.md                          specifications, tools and inspiration credits
 ├── shared/architech-house.md          rules every skill shares (copied into each skill)
 ├── skills/                            14 self-contained skills
-│   ├── architech-creative/             4 references, 1 script
-│   ├── architech-video-editor/         17 references, 15 scripts
+│   ├── architech-creative/             6 references, 1 script
+│   ├── architech-video-editor/         18 references, 15 scripts
 │   ├── architech-motion-graphics/      6 references, 3 scripts
 │   ├── architech-explainer-diagrams/   3 references, 1 script
 │   ├── architech-3d-animation/         7 references, 2 scripts
-│   ├── architech-2d-3d-render/         14 references, 7 scripts
-│   ├── architech-shot-direction/       3 references, 1 script
+│   ├── architech-2d-3d-render/         15 references, 7 scripts
+│   ├── architech-shot-direction/       4 references, 1 script
 │   ├── architech-graphic-design/       3 references, 3 scripts
 │   ├── architech-data-visualisation/   2 references, 1 script
 │   ├── architech-presentations/        3 references, 1 script
-│   ├── architech-ui-ux-design/         12 references
-│   ├── architech-app-design/           2 references, 1 script
-│   ├── architech-frontend-build/       4 references, 2 scripts
+│   ├── architech-ui-ux-design/         14 references, 1 script
+│   ├── architech-app-design/           3 references, 1 script
+│   ├── architech-frontend-build/       5 references, 2 scripts
 │   └── architech-readme-demos/         2 references, 2 scripts
 ├── evals/                             behaviour evals and a smoke test for the scripts
 ├── scripts/
@@ -709,7 +713,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 56 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 69 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 
@@ -721,7 +725,7 @@ See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging i
 
 MIT for this repository's own text, code and graphics. See [LICENSE](LICENSE).
 
-<p align="center"><sub>Made by ArchiTECH Design. The graphics on this page are plain animated SVG and stay still when your system asks for reduced motion.</sub></p>
+<p align="center"><sub>Made by ArchiTECH Design. The new editorial graphics use lightweight SVG; their line animations respect reduced motion.</sub></p>
 
 <!-- architech-readme-brand -->
 <p align="center"><a href="https://architechdesign.in/"><img src=".github/architech-brand/architech-brass.png" alt="ArchiTECH Design" width="146"></a><br><a href="https://architechdesign.in/">architechdesign.in</a></p>

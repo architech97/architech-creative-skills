@@ -46,3 +46,7 @@ The brand is the source of truth, not the tool. Make the next useful action clea
 ## Targeted evidence on a risky interaction
 
 Replay the same real task during zoom and an async refresh, and with a soft keyboard on a real device when available. Watch for fixed controls blocking input, input loss and broken focus or return state. Report what was simulated. Compare the longest real or localized heading with loaded and fallback fonts. Keep styling preferences separate from reproducible usability or accessibility failures; record a reason and review date for any waived style-only warning.
+
+## Optional workflow
+
+For a requested structured token exchange, use [DESIGN.md tokens](references/design-md-tokens.md) and the optional `scripts/check_design_md.py` helper. A plain approved DESIGN.md is valid without this checker. For a new or underspecified layout, use [screen briefs](references/screen-from-prompt.md).

@@ -43,3 +43,7 @@ Run `node scripts/design_qa.mjs <url>` first; it covers the measurable items bel
 - [ ] Check that the location list still works with disabled WebGL, a failed panorama request and limited bandwidth. A fixed 360-degree image cannot support free movement; label that mode separately.
 - [ ] Compare steady-state and transition frame times on the target device. Keep document scrolling functional outside the canvas, release old scene resources and provide an accessible control for returning to the overview.
 - [ ] Record a visual capture in a real rendering browser; a text/DOM smoke test alone cannot check material appearance or spatial continuity.
+
+## Optional Chrome DevTools diagnosis
+
+[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) can record console, network and performance evidence from an approved test browser. Begin with the bundled QA checks; use a trace for the actual reproduced fault, not as a substitute for visual inspection. Record route, viewport, input sequence, cache and throttling. For stutter, examine main-thread work, animation timing and layout/paint; for a content jump, measure the actual shift and identify the responsible element. Re-run under matched conditions after the patch and check keyboard and reduced-motion behavior. Report any unavailable device or trace. Do not attach a personal browser profile or include authentication material in exported evidence.

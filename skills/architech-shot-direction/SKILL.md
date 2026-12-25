@@ -29,3 +29,7 @@ One shot, one job, written like a camera report: what is in frame, what moves, w
 ## Scope
 
 Directing generated shots. Cutting, captions and sound belong to the Video Editor skill; faithful stills to the 2D/3D Render skill; code-drawn graphics to the Motion Graphics skill.
+
+## Optional workflow
+
+Select [clip mode and length](references/clip-modes.md) before writing timed beats.
