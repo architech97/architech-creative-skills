@@ -2,6 +2,7 @@
 
 | The work needs | Lead specialist | Hand off or verify |
 | --- | --- | --- |
+| Measured-scene study from permitted phone footage | ArchiTECH 2D/3D Render | Camera solve, source ledger, independent lengths and unresolved geometry; no survey or BIM claim |
 | Faithful still, clay render or rendered drawing | ArchiTECH 2D/3D Render | Source revision, camera, material/geometry locks and a checked image pair |
 | Governed camera motion, orbit, exploded or build sequence | ArchiTECH 3D Animation | Scale, path, clipping checks, frame rate and review clip |
 | Generated shot that must match a model or person | ArchiTECH Shot Direction | Approved control image, identity locks, time-coded beats, provenance and failed-shot notes |

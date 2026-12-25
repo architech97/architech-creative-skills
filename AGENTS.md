@@ -14,7 +14,7 @@ Short routing rules. Agents read this file often, so keep it brief. Copy the blo
   - generated shot or time-coded prompt: architech-shot-direction
   - animated titles, strokes or overlays: architech-motion-graphics
   - timed technical diagram: architech-explainer-diagrams
-  - architectural still, drawing or photoreal render: architech-2d-3d-render
+  - architectural still, drawing, phone-video reconstruction or photoreal render: architech-2d-3d-render
   - camera move, orbit, fly-through or exploded view: architech-3d-animation
   - poster, cover, carousel or brand graphic: architech-graphic-design
   - chart or data figure: architech-data-visualisation

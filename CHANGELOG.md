@@ -4,6 +4,8 @@ All notable changes to this pack. The format follows [Keep a Changelog](https://
 
 ## [Unreleased]
 
+- Added measurement-led phone-to-Blender reconstruction guidance, independent dimension ledger checks and synthetic fixtures; transcript-led footage editing with cut-level review; optional HyperFrames HTML motion inserts and storyboard cost tracking. No new provider dependency or survey-grade claim.
+
 - Reconciled the outstanding editorial graphics and optional structured design, shot-mode, staged implementation and provider workflows without reverting prior motion fixes. Fixed the structured DESIGN.md checker’s malformed pairs, duplicate keys, invalid tokens and transparent-color false passes.
 
 - Fixed malformed shot specifications falsely passing validation, per-beat lighting being dropped, invalid camera parameters producing files, sine-eased walks exceeding the requested cruise speed, and vertical camera rotations not raising comfort warnings. Added adversarial regression tests and strengthened the existing realism and visual-pattern review guidance.

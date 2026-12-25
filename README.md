@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme/studio-hero.svg" width="100%" alt="ArchiTECH Creative Skills: 14 skills, 41 helpers and 91 references. Illustrative architectural axonometric drawing in charcoal and brass.">
+  <img src="assets/readme/studio-hero.svg" width="100%" alt="ArchiTECH Creative Skills: 14 skills, 42 helpers and 94 references. Illustrative architectural axonometric drawing in charcoal and brass.">
 </p>
 
 <h1 align="center">ArchiTECH Creative Skills</h1>
@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/architech97/architech-creative-skills/actions/workflows/test.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/architech97/architech-creative-skills/test.yml?branch=main&amp;label=tests"></a>
   <img alt="14 skills" src="https://img.shields.io/badge/skills-14-2a2420">
-  <img alt="41 helper scripts" src="https://img.shields.io/badge/helper%20scripts-41-2a2420">
+  <img alt="42 helper scripts" src="https://img.shields.io/badge/helper%20scripts-42-2a2420">
   <a href="https://agentskills.io/specification"><img alt="Agent Skills spec" src="https://img.shields.io/badge/Agent%20Skills-spec-795333"></a>
   <a href="https://github.com/architech97/architech-creative-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/architech97/architech-creative-skills?label=stars"></a>
   <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-c9a36a"></a>
@@ -50,7 +50,7 @@ npx skills add architech97/architech-creative-skills
 | Direct a generated shot with time-coded locks | [Shot Direction](skills/architech-shot-direction/SKILL.md) |
 | Make animated titles, pen strokes or overlays | [Motion Graphics](skills/architech-motion-graphics/SKILL.md) |
 | Explain a plan, section or workflow as a still, HTML page or timed diagram | [Explainer Diagrams](skills/architech-explainer-diagrams/SKILL.md) |
-| Make a faithful still, drawing, photoreal render or CPU-first still | [2D/3D Render](skills/architech-2d-3d-render/SKILL.md) |
+| Make a faithful still, drawing, phone-video reconstruction study or CPU-first render | [2D/3D Render](skills/architech-2d-3d-render/SKILL.md) |
 | Plan a fly-through, orbit, exploded view or web showcase | [3D Animation](skills/architech-3d-animation/SKILL.md) |
 | Design a poster, cover, carousel or brand graphic | [Graphic Design](skills/architech-graphic-design/SKILL.md) |
 | Turn numbers into an honest chart | [Data Visualisation](skills/architech-data-visualisation/SKILL.md) |
@@ -79,6 +79,10 @@ One router and thirteen specialists. Each folder installs on its own.
 | [architech-readme-demos](skills/architech-readme-demos/SKILL.md) | Make small, labelled demo media for a repository or docs page. |
 
 ## What's new
+
+- [Phone footage to editable scene](skills/architech-2d-3d-render/references/video-to-measured-scene.md): camera and scale evidence, independent dimension checks, and labeled uncertainties.
+- [Evidence-led footage editing](skills/architech-video-editor/references/evidence-led-footage-edit.md): indexed shots, source-trim decisions, cut-boundary playback and a production board.
+- [HTML-to-video inserts](skills/architech-motion-graphics/references/html-to-video.md): optional HyperFrames motion from source-locked layouts and repeatable timeline checks.
 
 New optional workflows: [structured design tokens](skills/architech-ui-ux-design/references/design-md-tokens.md), [fresh-eyes review](skills/architech-creative/references/fresh-eyes-review.md), [clip modes](skills/architech-shot-direction/references/clip-modes.md), and [provider preflight](skills/architech-creative/references/tool-preflight.md).
 
@@ -171,7 +175,7 @@ Show a real workflow without bloating the README.
 - [README Demos](skills/architech-readme-demos/SKILL.md): Compact GIFs, animated SVGs, posters and fallback images.
 
 <p align="center">
-  <b>14</b> skills &nbsp;·&nbsp; <b>41</b> helper scripts &nbsp;·&nbsp; <b>91</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>69</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
+  <b>14</b> skills &nbsp;·&nbsp; <b>42</b> helper scripts &nbsp;·&nbsp; <b>94</b> references &nbsp;·&nbsp; <b>67</b> render prompt templates &nbsp;·&nbsp; <b>72</b> behaviour fixtures &nbsp;·&nbsp; <b>0</b> trackers
 </p>
 
 ## Why this pack
