@@ -44,3 +44,8 @@ No private files, client work, personal paths, credentials or third-party skill 
 ## Curated production methods
 
 [Maverick AI public resources](https://mavgpt.ai/resources) informed the [production reference guide](docs/production-reference-guide.md) and original scenario guidance for motion, editable models, style observation, alternative art direction, instructional visuals and scoped work orders. The linked guide catalogue and third-party products are references only; no prompt collections, installers, footage or upstream source code are redistributed.
+
+## Visual realism and pattern-stacking references
+
+- [Mina Sato](https://www.instagram.com/reel/DhWQbNsoSfY/): visual critique of recurring interface patterns. Used as a prompt for evidence-based review, not a rule to abandon a brand's palette or typography.
+- [Ali](https://www.instagram.com/reel/DhVKMwOzeMP/): a visual demonstration of material, lighting and camera effects. Informs conditional applicability and motion checks; no footage, prompts or shader code imported.
