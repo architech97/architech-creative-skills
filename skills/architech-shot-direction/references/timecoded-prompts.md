@@ -48,4 +48,4 @@ Warped or melting lines, flickering windows, extra floors, changing materials, s
 }
 ```
 
-`python3 scripts/beat_prompt.py spec.json` checks the beats and prints the prompt; `--json` prints it with the checks as data.
+`python3 scripts/beat_prompt.py spec.json` checks finite timing, required text, locks and beat boundaries; optionally supply a separate light cue per beat. It prints the prompt only for valid input; `--json` prints it with the checks as data.
