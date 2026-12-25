@@ -78,6 +78,8 @@ One router and thirteen specialists. Each folder installs on its own.
 
 ## What's new
 
+Motion helpers now reject malformed shot specs and impossible camera inputs before generating output; they also calculate look-direction changes in 3D and preserve per-beat light cues.
+
 | If you need to… | Start here |
 | --- | --- |
 | Make a render or moving shot more believable | [Physical realism checks](skills/architech-2d-3d-render/references/qa-checklist.md#physically-grounded-realism-pass): scale-correct materials, coherent light, conditional optical effects and matched crops; verify temporal continuity in the encoded clip. |
