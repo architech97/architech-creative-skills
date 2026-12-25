@@ -59,6 +59,20 @@ Record each item with the status words in the house rules, a short note and a lo
 - [ ] Weather effects are consistent (wet ground only when rain is intended).
 - [ ] Vegetation is regionally plausible, varied and not cloned.
 
+### Physically grounded realism pass
+
+For a planned render, hold the source revision, camera, resolution and lighting option steady; test each material or light change with a matched crop. For AI image enhancement, describe the intended physical appearance instead of pretending the generator exposes shader controls.
+
+| Concern | Render or prompt direction | Reject when |
+| --- | --- | --- |
+| Texture | Use scale-correct, stable colour variation; use normal mapping for shallow grain and separate roughness variation for specular response. | Repeated tiles, oversized grain, deformed edges or uniformly glossy stone. |
+| Contact and illumination | Use coherent sky/key light, plausible bounced light and soft shadows; add subtle occlusion only where needed. | Floating furniture, muddy corners, shadows pointing in incompatible directions. |
+| Material response | Apply translucency or subsurface scattering only to appropriate materials; glass refraction/transmission is not subsurface scattering. Reflections and Fresnel response depend on surface and view angle. | Opaque stone glows, mirrors disagree with the scene, or bright artificial rim outlines appear. |
+| Environment | Use water caustics only with the relevant water and light path; use volume scattering only if atmospheric conditions justify it. | Decorative fog conceals details, pools project light onto unrelated surfaces. |
+| Image formation | Select a documented tone-mapping/display transform suited to the renderer, tune exposure and retain highlight detail. Use emissive bloom sparingly for bright sources. | Blown windows, haloed edges, heavy colour casts or excessive HDR contrast. |
+
+Do a neutral baseline and a revised same-camera still; inspect a material detail, a contact edge, a reflective surface if present and a bright/dark transition at native size. Record which changes are actually supported by the renderer and which are visual approximations. For animation, confirm those details do not shimmer or shift when the camera moves. A stronger look never excuses altered geometry. The interactive Three.js implementation has a separate twelve-pass guide in the 3D Animation skill.
+
 ## 7. 2D outputs (plans, sections, elevations, axonos, boards)
 
 - [ ] Plan/section geometry matches the CAD underlay: walls, thicknesses, openings, stairs, fixtures.
