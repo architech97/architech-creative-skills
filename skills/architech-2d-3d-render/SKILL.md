@@ -1,6 +1,6 @@
 ---
 name: architech-2d-3d-render
-description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; photo-to-blueprint concept studies with guessed dimensions labelled as guesses; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; optional CPU-first scripted stills, mesh audits and hard-surface fixtures; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
+description: ArchiTECH 2D/3D Render. Produce or review architectural images and drawings that stay faithful to the source design. Covers model screenshots, clay renders, sketches, elevations, CAD plans and photos turned into photoreal or presentation renders; photo-to-blueprint studies and measured phone-video scene reconstruction with labelled uncertainty; relighting and day/dusk twins; materials, furniture, weather, context, people at true scale and construction stages; rendered and zoning plans, sections, axonometric and exploded views, moodboards and boards; a free Blender pipeline with MCP and CC0 assets; Revit to Blender interchange; optional CPU-first scripted stills, mesh audits and hard-surface fixtures; and source-versus-render QA with a comparison script. Use it for any architecture image prompt, archviz still or walkthrough, CAD or BIM drawing output, or when an AI render drifts from the design, looks fake or gets human scale wrong.
 ---
 
 # ArchiTECH 2D/3D Render
@@ -13,7 +13,7 @@ The source design is fixed; AI adds only realism, light, materials and atmospher
 - **Model-faithful visualization:** a still or walkthrough of an approved model. Presentation changes; geometry, openings, fixtures and camera cannot. **Only surfaces, light and air change.**
 - **Concept:** exploration from incomplete references or a brief, labelled concept and never substituted for a verified deliverable.
 
-AI images and photo-derived meshes are visualisation only: never measure, scale or take quantities from them. If a render and the drawings disagree, the drawings win; fix the render and report the discrepancy. A view no source shows (a rear side, a roof, an aerial) is built from the model in 3D or labelled speculative.
+AI images and unvalidated photo-derived meshes are visualisation only: never treat their apparent dimensions as real-world measurements or take quantities from them. A reconstruction study may compare model-space lengths with independently measured site dimensions; this is a validation exercise, not measurement from an image. If a render and the drawings disagree, the drawings win; fix the render and report the discrepancy. A view no source shows (a rear side, a roof, an aerial) is built from the model in 3D or labelled speculative.
 
 ## 2. Choose the route
 
@@ -29,6 +29,7 @@ AI images and photo-derived meshes are visualisation only: never measure, scale 
 | A fixture, stair, mullion or shop fitting | Booleans, bevels, assembly gaps, optional CAD | [Hard-surface and CAD](references/hardsurface-and-cad.md) |
 | Photos of a real space or object | A rough mesh for context | Optional GPU tools in the Blender pipeline, visualisation only |
 | A dimensioned floor plan or rough plan image | An editable model and matched visualisation | [Plan to editable model](references/plan-to-editable-model.md); unresolved dimensions stay concept-only |
+| Phone footage of an existing space | Editable reconstruction with measurement provenance | [Video to measured scene](references/video-to-measured-scene.md); study only until separately validated |
 | One interior photograph | A layered plan-like study, a redesigned still, an SVG top view | [Photo to blueprint concept](references/photo-to-blueprint-concept.md); never a working drawing |
 
 ## 3. Lock the source
@@ -70,6 +71,7 @@ For a walkthrough, document path, eye height, speed, frame rate and duration, an
 | `check_quad_mesh.py` | Read-only Blender audit of cage and evaluated mesh: non-manifold edges, boundaries, winding, n-gons, self-intersection |
 | `check_hardsurface.py` | Read-only hard-surface and assembly audit: scale, buried faces, curved n-gons, optional clearance rules |
 | `check_print_mesh.py` | Read-only print audit: millimetre scale, watertight shells, wall thickness, overhangs |
+| `check_reconstruction.py` | Validate a supplied dimension ledger against explicit independent check lengths; no camera solve or survey certification |
 | `check_maps.py` | Pure-Python PNG, tangent-normal and Nyquist check for exported maps |
 
 ## Optional workflow

@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic example, not survey data or a real reconstruction",
+  "units": "m",
+  "tolerance_mm": 20,
+  "dimensions": [
+    {"id":"room-width","status":"measured","role":"anchor","source":"synthetic tape A","reference":4.0,"model":4.0},
+    {"id":"room-depth","status":"measured","role":"holdout","source":"synthetic tape B","reference":3.0,"model":3.01},
+    {"id":"back-of-cabinet","status":"unseen","role":"context","source":"not visible in sample footage"}
+  ]
+}

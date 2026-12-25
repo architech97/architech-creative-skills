@@ -64,3 +64,11 @@ Public repositories below were read for method. Guidance in this pack is origina
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (Apache-2.0): fresh-eyes review of a written artifact without the drafting conversation. The plugin, reviewer personas and software-spec standards are not included.
 
 The [optional tool routing review](skills/architech-creative/references/tool-preflight.md#google-ecosystem-choose-one-route-not-all-integrations) also credits design, browser, media and business documentation by task. No live integration was exercised.
+
+## Reconstruction and footage-editing methods
+
+- [Blender Anything](https://github.com/TiElixir/blender-anything) (MIT): multi-view marks, scale anchors, uncertainty labels and matched camera review. The original ArchiTECH ledger checker validates supplied numbers only; it does not implement the upstream solve.
+- [Video Use](https://github.com/browser-use/video-use) (MIT): phrase indexing, decision-point filmstrips/waveforms and cut review; no upstream code, hosted Scribe credentials or install scripts included.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache-2.0): optional local HTML-to-video backend, distinct from hosted model credits.
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage): storyboard review and per-shot costs as workflow reference only; no code or provider integration copied.
+- [Alma](https://github.com/yetone/alma) (MIT): separate multi-agent coordination candidate, not bundled as a creative specialist.

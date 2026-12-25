@@ -1,6 +1,6 @@
 ---
 name: architech-video-editor
-description: ArchiTECH Video Editor. Plan, edit, caption and check short vertical reels, Shorts and explainers (20 to 60 seconds) and 16:9 walkthroughs, from script and voiceover to a verified master. Covers result-first hooks, human-voice script cleanup, word-timed editing, script-aligned speech QA, kinetic captions, hand-drawn white-pen doodles, three house looks, transitions, sound and loudness, AI avatar, B-roll and architecture clips that keep the building exact, automated export QA, visual-review evidence packs, thumbnails, post copy and delivery exports, with tested ffmpeg and Python helpers. Use it whenever someone wants a reel, short, explainer, walkthrough, captions, doodles, a cover or post copy about a building, model, render or tool, even if they only say "edit this video".
+description: ArchiTECH Video Editor. Plan, edit, caption and check short vertical reels, Shorts and explainers (20 to 60 seconds) and 16:9 walkthroughs, from script and voiceover to a verified master. Covers result-first hooks, human-voice script cleanup, word-timed editing, raw take indexing, cut-boundary review, script-aligned speech QA, kinetic captions, hand-drawn white-pen doodles, three house looks, transitions, sound and loudness, AI avatar, B-roll and architecture clips that keep the building exact, automated export QA, visual-review evidence packs, thumbnails, post copy and delivery exports, with tested ffmpeg and Python helpers. Use it whenever someone wants a reel, short, explainer, walkthrough, captions, doodles, a cover or post copy about a building, model, render or tool, even if they only say "edit this video".
 ---
 
 # ArchiTECH Video Editor
@@ -9,7 +9,7 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 
 ## Rules
 
-1. **Narration first.** Every reel has a voiceover unless the owner asks for a captions-only cut. Lock the voice before cutting picture, and never swap in a different voice without asking.
+1. **Narration first.** A narrated reel has a voiceover; use a silent, captions-only or music-led format only where requested or approved. Lock the voice before cutting picture, and never swap in a different voice without asking.
 2. **Fix it in the edit.** Trim, cover, re-time or replace before regenerating anything; generation spends credits.
 3. **Natural speed.** Play clips at 1.0×. Re-cut to hit a length; never speed footage up.
 4. **Evidence holds.** Match action, screen state, identity, geometry and sound across cuts. For architecture, levels, proportions, openings and paths match the approved model; a clip or transition that changes the design is cut.
@@ -29,6 +29,8 @@ A narrated story, cut to the words, that a stranger understands in one watch and
 8. **Sound.** Music bed, effects and loudness per audio-and-sound.md (`scripts/loudnorm_2pass.sh`, `scripts/loudness_check.sh`).
 9. **QA.** Watch the whole export at 1.0×, once muted and once with sound, then run `scripts/qa_export.py` and work through [qa-checklist.md](references/qa-checklist.md). Build the reviewer pack with `scripts/review_evidence.py` and fill the numbered-fix table in [visual-review.md](references/visual-review.md). A contact sheet (`scripts/contact_sheet.sh`) is still useful for a denser time sample. Record exact timecodes and durations for pacing or grade changes before recutting.
 10. **Deliver.** Master and review copy with `scripts/export_delivery.sh`; recipes in [ffmpeg-recipes.md](references/ffmpeg-recipes.md). Thumbnails and post copy follow [thumbnails-and-post-copy.md](references/thumbnails-and-post-copy.md) and the human-voice pass. For supplied references, matched model-to-render films or lag triage, use [reference and breakdown](references/reference-and-breakdown.md). Libraries worth studying are in [reference-libraries.md](references/reference-libraries.md).
+
+For supplied raw takes, follow [evidence-led footage editing](references/evidence-led-footage-edit.md) for a source index, cut decisions and boundary review.
 
 For a repeatable creator-specific style, use [measured editing style](references/measured-edit-style.md) before planning the first cut.
 

@@ -1,6 +1,6 @@
 ---
 name: architech-motion-graphics
-description: ArchiTECH Motion Graphics. Build code-made motion graphics that render identically on every run, for reels, explainers and walkthrough inserts. Covers choosing the tool, frame-driven timing and springs, self-drawing pen strokes cued to spoken words, Lottie overlays played frame by frame, scene transitions written in code, title, label and data cards, motion-design looks, transparent overlay exports and a frame-level QA pass, with Remotion as the main renderer and two tested helpers. Use it whenever someone wants animated graphics, a line that draws itself, an animated icon, a lower third, a transition or a motion-design look for a video, even if they only say "animate this".
+description: ArchiTECH Motion Graphics. Build code-made motion graphics that render identically on every run, for reels, explainers and walkthrough inserts. Covers choosing the tool, frame-driven timing and springs, self-drawing pen strokes cued to spoken words, Lottie overlays played frame by frame, scene transitions written in code, title, label and data cards, motion-design looks, transparent overlay exports and a frame-level QA pass, with Remotion as the main renderer, optional HyperFrames for HTML-based inserts and two tested helpers. Use it whenever someone wants animated graphics, a line that draws itself, an animated icon, a lower third, a transition or a motion-design look for a video, even if they only say "animate this".
 ---
 
 # ArchiTECH Motion Graphics
@@ -19,7 +19,7 @@ Graphics that explain, timed to the voice and drawn by code, so the same frame n
 ## Workflow
 
 1. **Brief.** What the graphic must explain in one sentence, the house look (Monograph, Grid or the white-pen Doodle style), the output (full frame or a transparent overlay for another edit), and the frame rate and size of the edit it joins. Use the four-part look brief in [style-presets.md](references/style-presets.md) when a new look is needed. If that sentence still needs a guess, send the house brief lock and wait.
-2. **Pick the tool** from [credits-and-tools.md](references/credits-and-tools.md): Remotion for anything that ends as video, Lottie for designer-made vector loops, Manim (the explainer diagrams skill) for exact geometry, Blender (the render skill) for real 3D.
+2. **Pick the tool** from [credits-and-tools.md](references/credits-and-tools.md): Remotion for existing React/video compositions; [HTML-to-video](references/html-to-video.md) for optional HyperFrames inserts from HTML/SVG layouts, Lottie for designer-made vector loops, Manim (the explainer diagrams skill) for exact geometry, Blender (the render skill) for real 3D.
 3. **Word cues.** Run `scripts/word_cues.py` on the voiceover's word timestamps with the cue words and graphic types. Fix every missing or too-close cue it reports before animating.
 4. **Animate.** Build from the patterns in [frame-driven-animation.md](references/frame-driven-animation.md). Pen strokes use `scripts/StrokeWord.tsx` and [word-timed-strokes.md](references/word-timed-strokes.md); Lottie overlays use `scripts/LottieCue.tsx` and [lottie-overlays.md](references/lottie-overlays.md).
 5. **Transitions.** Pick one from [scene-transitions.md](references/scene-transitions.md) per scene change, on a phrase boundary, and vary them.

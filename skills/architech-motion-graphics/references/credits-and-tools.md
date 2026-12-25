@@ -7,6 +7,7 @@ This skill is original writing and code. The projects below informed it; none of
 | Need | Use | Why |
 |---|---|---|
 | Graphics that end up as video | Remotion | React components rendered frame by frame; every value comes from the frame number |
+| HTML/SVG motion with seekable timelines | [HyperFrames](https://github.com/heygen-com/hyperframes) | Optional Apache-2.0 renderer; hosted generation separate |
 | Designer-made vector marks and icons | Lottie via `@remotion/lottie` | Vector, small files, plays frame-exact inside a render |
 | A line that draws on a word | SVG path with `evolvePath` | No extra dependency; exact dash values |
 | A standalone web figure that must also draw | two.js | One drawing API for SVG, Canvas and WebGL |

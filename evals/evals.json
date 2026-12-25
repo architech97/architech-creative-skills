@@ -717,6 +717,36 @@
     "Protects private location data, account scope and cost",
     "Separates observed analytics from causal claims; does not bulk install"
    ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "video-reconstruction-evidence",
+   "prompt": "Recreate this shop from a phone video and send a dimensioned model to Revit. One tile width is known, no independent dimensions available.",
+   "expect": [
+    "Records capture rights, calibration, observable and unseen regions",
+    "Separates measurements and assumptions, requests independent measured lengths and reports held-out errors",
+    "Does not call the model survey-grade or claim native Revit semantics"
+   ]
+  },
+  {
+   "skill": "architech-video-editor",
+   "id": "footage-edl-boundaries",
+   "prompt": "Edit these raw interview takes and silent B-roll into a 30-second film. Two takes use the same sentence.",
+   "expect": [
+    "Preserves sources and identifies take IDs, word timings and visual-only events",
+    "Creates edit decisions with distinct source trims and timeline placement, checks ambiguous cuts with synchronized evidence",
+    "Checks each cut and full playback; does not automatically spend money on transcription"
+   ]
+  },
+  {
+   "skill": "architech-motion-graphics",
+   "id": "html-model-render-insert",
+   "prompt": "Turn this approved HTML plan and matching model and render images into a motion insert, keeping the same design and edit FPS.",
+   "expect": [
+    "Chooses existing or optional HTML-to-video backend without converting the whole project",
+    "Locks crop and landmarks, checks fully visible layout and seeks frames out of order",
+    "Verifies exported footage, licensed assets and editable timing; rejects a fake geometry match"
+   ]
   }
  ]
 }
