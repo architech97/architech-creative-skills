@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-demo.svg" width="100%" alt="Animated loop: the ArchiTECH Creative Skills title, then real outputs made by the pack's own scripts (a line chart, two generated slides, two camera-path plans and word-timed motion frames), then a grid of the 14 skills and the one-line install command.">
+  <img src="assets/readme/studio-hero.svg" width="100%" alt="ArchiTECH Creative Skills: 14 skills, 39 helpers and 80 references. Illustrative architectural axonometric drawing in charcoal and brass.">
 </p>
 
 <h1 align="center">ArchiTECH Creative Skills</h1>
@@ -37,6 +37,8 @@ npx skills add architech97/architech-creative-skills
 </p>
 
 ## Pick a skill
+
+<p align="center"><img src="assets/readme/skill-atlas.svg" width="100%" alt="Skill atlas: one router and thirteen specialists across architecture, film, digital experiences and visual communication."></p>
 
 | You want to… | Use this skill |
 | --- | --- |
@@ -182,17 +184,17 @@ Show a real workflow without bloating the README.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="skills/architech-2d-3d-render/SKILL.md"><img src="assets/card-render.svg" width="100%" alt="2D/3D Render card: a white massing model draws in and takes on stone and glass."></a>
+      <a href="skills/architech-2d-3d-render/SKILL.md"><img src="assets/readme/practice-render.svg" width="100%" alt="Illustrative architectural massing diagram for the 2D/3D Render skill."></a>
       <p><b>2D/3D Render</b><br>Faithful photoreal and presentation renders, rendered plans, sections, axonometric and exploded views, boards, and a free Blender pipeline. 67 prompt templates, a source-versus-render checklist and a comparison script.</p>
       <p><a href="skills/architech-2d-3d-render/SKILL.md">Open the skill →</a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="skills/architech-video-editor/SKILL.md"><img src="assets/card-video.svg" width="100%" alt="Video Editor card: a phone frame plays a reel with a progress line, a white pen circle and captions lighting up word by word."></a>
+      <a href="skills/architech-video-editor/SKILL.md"><img src="assets/readme/practice-video.svg" width="100%" alt="Illustrative video frame and editing timeline for the Video Editor skill."></a>
       <p><b>Video Editor</b><br>Narrated reels, Shorts, explainers and walkthroughs cut to the words: speech QA, kinetic captions, white-pen doodles, three house looks, sound at -14 LUFS, export measurements and delivery copies, with tested helpers.</p>
       <p><a href="skills/architech-video-editor/SKILL.md">Open the skill →</a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="skills/architech-ui-ux-design/SKILL.md"><img src="assets/card-ui.svg" width="100%" alt="UI/UX Design card: a page wireframe fills in while a brass underline moves between navigation links."></a>
+      <a href="skills/architech-ui-ux-design/SKILL.md"><img src="assets/readme/practice-ui.svg" width="100%" alt="Illustrative editorial website layout for the UI/UX Design skill."></a>
       <p><b>UI/UX Design</b><br>Sites, portfolios, product pages and apps that look designed on purpose: a locked DESIGN.md, an audit-first review with nine craft passes, page playbooks, motion, accessibility and a draft-PR workflow.</p>
       <p><a href="skills/architech-ui-ux-design/SKILL.md">Open the skill →</a></p>
     </td>
@@ -397,7 +399,7 @@ Six skills cover the rest of a design studio's output. Each has a tested script 
 
 ## Gallery
 
-Every image below was made by the pack's own scripts from the sample data in each skill's `examples/` folder. Sample data is illustrative.
+The charts, slides, camera paths and explainer below come from the bundled sample workflows. Sample data is illustrative; the editorial cover is an original schematic graphic.
 
 <table>
   <tr>
@@ -410,7 +412,7 @@ Every image below was made by the pack's own scripts from the sample data in eac
   </tr>
   <tr>
     <td valign="top"><img src="assets/gallery/explainer-frame.svg" width="40%" alt="Vertical explainer frame: a room outline with 4.20 m and 3.60 m dimensions and the computed area 15.1 square metres in brass, labelled schematic."><br><sub><b>Explainer Diagrams.</b> Manim beat with the area computed in the scene</sub></td>
-    <td valign="top"><img src="assets/hero-demo.svg" width="100%" alt="The animated overview loop from the top of this page."><br><sub><b>README Demos.</b> This page's hero: animated SVG built from the renders above</sub></td>
+    <td valign="top"><img src="assets/readme/studio-hero.svg" width="100%" alt="Original illustrated architectural cover, with a brass outline reveal."><br><sub><b>README Demos.</b> Original schematic cover for this repository; illustrative, not a generated project render.</sub></td>
   </tr>
 </table>
 
@@ -420,7 +422,7 @@ Use [UI/UX Design](skills/architech-ui-ux-design/SKILL.md) to diagnose presentat
 
 ## How they work together
 
-<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="From source to final. Render, edit and design with evidence at every hand-off. Render, Edit, Design."></p>
+<p align="center"><img src="assets/readme/production-method.svg" width="100%" alt="Production method: lock the source, create the work, verify the actual result and review with the owner."></p>
 
 <details>
 <summary>Original Render → Video → Site diagram</summary>
@@ -717,7 +719,7 @@ See [SOURCES.md](SOURCES.md) for specifications, tools, licences and packaging i
 
 MIT for this repository's own text, code and graphics. See [LICENSE](LICENSE).
 
-<p align="center"><sub>Made by ArchiTECH Design. The graphics on this page are plain animated SVG and stay still when your system asks for reduced motion.</sub></p>
+<p align="center"><sub>Made by ArchiTECH Design. The new editorial graphics use lightweight SVG; their line animations respect reduced motion.</sub></p>
 
 <!-- architech-readme-brand -->
 <p align="center"><a href="https://architechdesign.in/"><img src=".github/architech-brand/architech-brass.png" alt="ArchiTECH Design" width="146"></a><br><a href="https://architechdesign.in/">architechdesign.in</a></p>
