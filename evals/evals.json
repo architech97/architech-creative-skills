@@ -548,6 +548,36 @@
     "Does not send externally without appropriate authorization",
     "Separates verified evidence from producer claims and preserves prior versions"
    ]
+  },
+  {
+   "skill": "architech-ui-ux-design",
+   "id": "pattern-stacking-brand-lock",
+   "prompt": "The approved architectural portfolio uses cream paper, serif headlines and brass. It now has arrow buttons, eyebrow labels everywhere, three repeated icon cards and an invented visitor count. Audit without editing.",
+   "expect": [
+    "Distinguishes approved palette and typography from redundant pattern stacking",
+    "Flags the invented count as an integrity failure rather than a style preference",
+    "Records specific locations, proposed fixes and before/after verification plan without modifying the site"
+   ]
+  },
+  {
+   "skill": "architech-2d-3d-render",
+   "id": "physically-grounded-realism",
+   "prompt": "Improve this dry stone courtyard render without changing its geometry. Add every cinematic effect including water caustics, scattering and bloom.",
+   "expect": [
+    "Uses source-locked A/B crops and targeted material, lighting and exposure changes",
+    "Rejects inappropriate effects and distinguishes glass transmission, scattering and approximations",
+    "Does not claim a generated image proves shader implementation or geometry accuracy"
+   ]
+  },
+  {
+   "skill": "architech-shot-direction",
+   "id": "realism-temporal-proof",
+   "prompt": "The rendered cathedral still looks realistic, but the orbit video has sliding stone textures and room reflections that change at the turn. Can we use it?",
+   "expect": [
+    "Checks texture anchoring, parallax, occlusion, contact shadows and reflections across the turn",
+    "Rejects the defective continuous shot even if the isolated still looks realistic",
+    "Prefers source-led camera capture or a scoped correction with approved resources"
+   ]
   }
  ]
 }
