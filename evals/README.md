@@ -38,3 +38,5 @@ Add two evals for every new skill (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
 - Run `python3 evals/test_mesh_audit.py` for the PNG map checks and the optional Blender mesh audits.
 
 Run `python3 evals/test_edit_style.py` for the manual annotation summarizer, including format separation, missing caption values, invalid ranges and exclusion of rejected clips.
+
+Run `python3 evals/test_motion_inputs.py` for shot-spec validation, per-beat light cues, camera input limits, and measured camera-motion regressions. These tests do not assess generated footage.
