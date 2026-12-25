@@ -80,6 +80,8 @@ One router and thirteen specialists. Each folder installs on its own.
 
 | If you need to… | Start here |
 | --- | --- |
+| Make a render or moving shot more believable | [Physical realism checks](skills/architech-2d-3d-render/references/qa-checklist.md#physically-grounded-realism-pass): scale-correct materials, coherent light, conditional optical effects and matched crops; verify temporal continuity in the encoded clip. |
+| Remove generic design patterns without losing brand identity | [Pattern-stacking audit](skills/architech-ui-ux-design/references/anti-slop-audit.md#pattern-stacking-audit-the-composition-not-the-ingredients): inspect combinations of visual clichés, preserve deliberate choices and flag invented claims. |
 | Explain a workflow, plan or section | [Editorial diagrams](skills/architech-explainer-diagrams/references/editorial-diagrams.md): use static SVG, offline HTML or a timed video. The [HTML example](skills/architech-explainer-diagrams/examples/editorial-diagram.html) keeps every relationship readable without JavaScript. |
 | Present without a slide app or network | [Browser decks](skills/architech-presentations/references/browser-decks.md): use keyboard controls and an all-slides print view. Keep PPTX when editable slides matter. [Open the example source](skills/architech-presentations/examples/browser-deck.html), then download the HTML to try it locally. |
 | Show how a model became a render or film | [Matched breakdowns](skills/architech-video-editor/references/reference-and-breakdown.md): lock the camera and crop, check landmarks, and separate visible evidence from guesses. The render helper skips overlays that would stretch either image. |
@@ -705,7 +707,7 @@ They respect your system's reduced-motion setting. Turn it off to see them move.
 
 ## Verification
 
-`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 53 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
+`python3 scripts/check_bundle.py` (Python 3.9+) checks the folders, metadata, linked references and scripts, that each skill's copy of the shared rules matches the original, the plugin manifests, local links, README skill links, exact skill and helper-script counts, and that no substantial line appears twice anywhere in the bundle. GitHub Actions runs that checker with the smoke tests on every push and pull request. `python3 evals/run_smoke.py` runs representative helper checks on the bundled examples, and [evals/evals.json](evals/evals.json) holds 56 behaviour evals, including creative routing and design-review scenarios, to score an agent's answers by hand or with your own harness. It doesn't run an assistant or judge a produced video, render or site. The synthetic examples inside each skill are test cases, not claims that any tool or project has passed them.
 
 ## Credits
 

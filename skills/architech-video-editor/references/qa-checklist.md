@@ -60,6 +60,8 @@ python3 scripts/words_qa.py final.mp4 --script script.txt --out words.json
 - [ ] Doodles timed to their words, clear of faces, captions and UI text, readable on light and dark scenes; at most one or two at a time.
 - [ ] Check all four corners and edges for stray overlays; never remove required provider provenance.
 - [ ] Colour consistent between shots; skin tones natural; playback at natural speed.
+- [ ] Realism across motion: material grain stays attached to geometry, contact shadows follow contact, lighting and reflections remain coherent, depth changes match parallax, and objects reveal naturally from behind other objects. Inspect moving edges and the frames before and after a turn or crossing; a sharp still does not establish temporal quality.
+- [ ] Design treatment: remove piled-up generic pills, arrows, glows, repeated cards, decorative labels and gratuitous motion; retain the intended palette and any functional visual cues. Check a full-frame preview and actual playback rather than judging individual assets in isolation.
 - [ ] First and last frames intended; no black or frozen frames; nothing cut off on the last frame.
 
 ## 5. Sound

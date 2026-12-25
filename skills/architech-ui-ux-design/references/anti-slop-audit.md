@@ -129,7 +129,21 @@ Run the checks in [accessibility-performance.md](accessibility-performance.md) a
 - "Our team" for a one-person practice
 - Pure white panels laid on a warm or tinted page
 
-A tell is only a finding if it conflicts with the locked brand or with craft. A deliberate brand choice is not slop.
+### Pattern stacking: audit the composition, not the ingredients
+
+Scan the whole page for repeated template choices, especially when several appear together:
+
+| Cluster | Ask before changing |
+| --- | --- |
+| Navigation and metadata | Does every button need an arrow? Are dot separators, repeated overlines, numbered chapters, left-edge rules, headline pills or pulsing status signals actually conveying information? |
+| Typography and language | Do repeated split-italic headlines, Instrument Serif, fashionable words such as "quiet" or "real", and clipped two-word sentences serve the brand or substitute for a specific message? |
+| Composition | Are cream backgrounds, card-wrapped content, three identical icon-led tiles, sparkle symbols and blurred hero glows a deliberate system or simply a generic preset? |
+| Motion and texture | Do scroll-reveal fades, dithering and decorative movement support the reading order or distract from the work? |
+| Credibility | Can every statistic, customer claim, status indicator and demonstration be traced to a real source? |
+
+A tell is only a finding if it conflicts with the locked brand or with craft. A deliberate brand choice is not slop. Count clusters by page and component rather than imposing an arbitrary ban on a font, cream paper or accessible status indicators. Do not change an approved monograph palette just because a popular template uses similar colours. Remove redundant styling first, then make the hierarchy specific to the actual content. Record location, reason, before/after evidence and whether real interaction still works; fabricated claims are failures regardless of visual style.
+
+Reference: [Mina Sato's visual critique](https://www.instagram.com/reel/DhWQbNsoSfY/); original application to design review, not a copied template.
 
 ## Using outside auditors as a second opinion
 

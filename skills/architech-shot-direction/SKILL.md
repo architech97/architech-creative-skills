@@ -23,7 +23,8 @@ One shot, one job, written like a camera report: what is in frame, what moves, w
 3. **Changing existing footage?** Pick the mode (swap, move or restyle) and make a target frame first, per [video-to-video-changes.md](references/video-to-video-changes.md). For a new photoreal move that should follow a real camera, render the clay blockout first, as in [motion-reference.md](references/motion-reference.md).
 4. **Draft** once the owner approves the cost. Keep the prompt, seed, settings and source with each output.
 5. **Check every clip** against the source and the locks at 100%: first, middle and last frame, plus crops of anything locked. Human scale against doors, steps and counters (house rules). Note any provider watermark; use clean exports or replace the clip. A complaint about colour or pace needs a hex or a timestamp from the house feedback table before another paid take. A creative-director list cannot relax a geometry lock.
-6. **Finalise** keepers only, then hand the clips, their prompts and the check results to the Video Editor skill.
+6. **Test physical continuity before accepting a realistic shot.** On a same-camera source and generated draft, compare material scale, roughness, contact shadows, reflection direction, exposure and optical behaviour. In motion, inspect occlusion/disocclusion, stable texture coordinates, reflected movement, parallax and plausible acceleration at the start, turn and stop. An image-to-video prompt can specify these appearances but cannot guarantee a real shader or physically simulated light. Reject geometry drift, temporal warping and unsupported realism claims; request a model-led capture when matching a path exactly is essential.
+7. **Finalise** keepers only, then hand the clips, their prompts and the check results to the Video Editor skill.
 
 ## Scope
 
