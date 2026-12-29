@@ -18,3 +18,5 @@ If a specialist is already available, use its instructions for that stage. If th
 ## Optional workflow
 
 For mixed deliverables, use [spec then deliver](references/spec-then-deliver.md) and [fresh-eyes review](references/fresh-eyes-review.md) when an independent read will add evidence.
+
+For performance or realism techniques in real-time, rendered or filmed work, use the [performance and realism terms](references/performance-realism-terms.md) reference: it maps 22 exact terms to domains and gives a paste-ready prompt per term, with before/after measurement required.
